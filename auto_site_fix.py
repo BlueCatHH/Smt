@@ -19,6 +19,8 @@ import concurrent.futures
 import datetime
 import json
 import os
+import sys
+import traceback
 import urllib.request
 
 from auto import process
@@ -198,6 +200,9 @@ def run(index, mods_dir: str, out_dir: str, base_url: str):
     L.append("")
 
     os.makedirs(out_dir, exist_ok=True)
+    err_file = os.path.join(out_dir, "_last_error.txt")
+    if os.path.exists(err_file):
+        os.remove(err_file)
     with open(os.path.join(out_dir, "INDEX.md"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(L) + "\n")
     with open(os.path.join(out_dir, "status.json"), "w", encoding="utf-8", newline="\n") as f:
@@ -229,4 +234,21 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception:  # noqa: BLE001
+        tb = traceback.format_exc()
+        print(tb)
+        out = "fixed/auto"
+        if "--out" in sys.argv:
+            try:
+                out = sys.argv[sys.argv.index("--out") + 1]
+            except Exception:  # noqa: BLE001
+                pass
+        try:
+            os.makedirs(out, exist_ok=True)
+            with open(os.path.join(out, "_last_error.txt"), "w", encoding="utf-8", newline="\n") as f:
+                f.write(tb)
+        except Exception:  # noqa: BLE001
+            pass
+        # 退出码保持 0，让 Actions 仍能提交 _last_error.txt 供排查
