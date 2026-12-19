@@ -23,7 +23,11 @@ import urllib.request
 from surge_kit.verify import check
 
 INDEX_URL = "https://son.zhiaon.top/data/modules.json"
-UA = {"User-Agent": "surge-module-kit/1.0 (+https://github.com/BlueCatHH)"}
+UA = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "application/json,text/plain,*/*",
+}
 
 # ---------- 来源线索（Loon / Quantumult X） ----------
 

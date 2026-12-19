@@ -27,7 +27,13 @@ from auto import process
 from surge_kit.verify import check
 
 INDEX_URL = "https://son.zhiaon.top/data/modules.json"
-UA = {"User-Agent": "surge-module-kit/1.0 (+https://github.com/BlueCatHH/Smt)"}
+# son.zhiaon.top 在 Cloudflare 后面，对 curl/python 之类 UA 会返回 403；必须用浏览器 UA
+UA = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "application/json,text/plain,*/*",
+    "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+}
 
 
 def http_get(url: str) -> str:
