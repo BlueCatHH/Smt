@@ -1,0 +1,251 @@
+{
+ "checked_at": "2026-12-19 06:43",
+ "total": 1499,
+ "ok": 1485,
+ "problems": [
+  {
+   "slug": "applenewsbilingual",
+   "name": "Hey News！",
+   "author": "Hey-sayiwanna",
+   "source": "https://son.zhiaon.top/m/applenewsbilingual.sgmodule",
+   "original_errors": [
+    "PARAM_DOUBLE_BRACE"
+   ],
+   "changes": [
+    "{{繁体中文}} -> {{{繁体中文}}}",
+    "{{翻译引擎}} -> {{{翻译引擎}}}",
+    "{{翻译出口策略}} -> {{{翻译出口策略}}}",
+    "{{译文样式}} -> {{{译文样式}}}"
+   ],
+   "status": "FIXED",
+   "errors": [],
+   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/applenewsbilingual.fixed.sgmodule",
+   "path": "fixed/auto/applenewsbilingual.fixed.sgmodule"
+  },
+  {
+   "slug": "neteasecloudmusic",
+   "name": "网易云音乐",
+   "author": "奶思",
+   "source": "https://son.zhiaon.top/m/neteasecloudmusic.sgmodule",
+   "original_errors": [
+    "PARAM_SINGLE_BRACE"
+   ],
+   "changes": [],
+   "status": "FAIL",
+   "errors": [
+    "残留 Loon 风格单花括号 {PRGG}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {PRRK}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {PRDRD}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {PRSCVPT}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {PRST}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {PRRR}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {HMPR}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {PRMST}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {PRCN}（Surge 不替换）"
+   ],
+   "install_url": "",
+   "path": "fixed/auto/needs-manual/neteasecloudmusic.sgmodule"
+  },
+  {
+   "slug": "bilibili-4",
+   "name": "哔哩哔哩",
+   "author": "奶思",
+   "source": "https://son.zhiaon.top/m/bilibili-4.sgmodule",
+   "original_errors": [
+    "PARAM_SINGLE_BRACE"
+   ],
+   "changes": [],
+   "status": "FAIL",
+   "errors": [
+    "残留 Loon 风格单花括号 {purifyComment}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {displayUpList}（Surge 不替换）"
+   ],
+   "install_url": "",
+   "path": "fixed/auto/needs-manual/bilibili-4.sgmodule"
+  },
+  {
+   "slug": "all-in-one-2-x",
+   "name": "AD ByeBye+ 2.x",
+   "author": "@hututu0 & Everyone in the community",
+   "source": "https://son.zhiaon.top/m/all-in-one-2-x.sgmodule",
+   "original_errors": [
+    "PARAM_UNDECLARED"
+   ],
+   "changes": [],
+   "status": "FAIL",
+   "errors": [
+    "使用了未声明的占位符: {{{displayUpList}}}, {{{logLevel}}}, {{{optimizeRequest}}}, {{{per_filter_video_thread}}}, {{{purifyComment}}}, {{{sponsorBlock}}}"
+   ],
+   "install_url": "",
+   "path": "fixed/auto/needs-manual/all-in-one-2-x.sgmodule"
+  },
+  {
+   "slug": "appremoveads",
+   "name": "AppRemoveAds",
+   "author": "gys619",
+   "source": "https://son.zhiaon.top/m/appremoveads.sgmodule",
+   "original_errors": [
+    "PARAM_SINGLE_BRACE",
+    "PARAM_UNDECLARED"
+   ],
+   "changes": [],
+   "status": "FAIL",
+   "errors": [
+    "使用了未声明的占位符: {{{displayUpList}}}, {{{logLevel}}}, {{{purifyComment}}}, {{{sponsorBlock}}}",
+    "残留 Loon 风格单花括号 {purifyComment}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {displayUpList}（Surge 不替换）"
+   ],
+   "install_url": "",
+   "path": "fixed/auto/needs-manual/appremoveads.sgmodule"
+  },
+  {
+   "slug": "chipper-usdt",
+   "name": "Chipper 取得入金地址",
+   "author": "Black-Magic-Lab",
+   "source": "https://son.zhiaon.top/m/chipper-usdt.sgmodule",
+   "original_errors": [
+    "SCRIPT_LINE_INVALID"
+   ],
+   "changes": [],
+   "status": "FAIL",
+   "errors": [
+    "脚本行缺少 type= 或 script-path=: [Chipper]取得 USDT 入金地址 = script-path=https://kinta.ma/surge/scripts/chipper_usdt_"
+   ],
+   "install_url": "",
+   "path": "fixed/auto/needs-manual/chipper-usdt.sgmodule"
+  },
+  {
+   "slug": "ozan-fake-uuid",
+   "name": "Ozan 偽造 UUID",
+   "author": "Black-Magic-Lab",
+   "source": "https://son.zhiaon.top/m/ozan-fake-uuid.sgmodule",
+   "original_errors": [
+    "SCRIPT_LINE_INVALID"
+   ],
+   "changes": [],
+   "status": "FAIL",
+   "errors": [
+    "脚本行缺少 type= 或 script-path=: [Ozan]設定新裝置UUID = script-path=https://kinta.ma/surge/scripts/ozan_set_uuid.js"
+   ],
+   "install_url": "",
+   "path": "fixed/auto/needs-manual/ozan-fake-uuid.sgmodule"
+  },
+  {
+   "slug": "mcdonalds-token",
+   "name": "麥當勞取得 token",
+   "author": "Black-Magic-Lab",
+   "source": "https://son.zhiaon.top/m/mcdonalds-token.sgmodule",
+   "original_errors": [
+    "SCRIPT_LINE_INVALID"
+   ],
+   "changes": [],
+   "status": "FAIL",
+   "errors": [
+    "脚本行缺少 type= 或 script-path=: [麥當勞]手動設定token = script-path=https://kinta.ma/surge/scripts/mcdonalds_set_token."
+   ],
+   "install_url": "",
+   "path": "fixed/auto/needs-manual/mcdonalds-token.sgmodule"
+  },
+  {
+   "slug": "shopee-auto-crop",
+   "name": "蝦蝦果園自動搶種子",
+   "author": "Black-Magic-Lab",
+   "source": "https://son.zhiaon.top/m/shopee-auto-crop.sgmodule",
+   "original_errors": [
+    "SCRIPT_LINE_INVALID"
+   ],
+   "changes": [],
+   "status": "FAIL",
+   "errors": [
+    "脚本行缺少 type= 或 script-path=: [蝦蝦果園]設定搶種子名稱 = script-path=https://kinta.ma/surge/scripts/shopee_set_auto_crop_"
+   ],
+   "install_url": "",
+   "path": "fixed/auto/needs-manual/shopee-auto-crop.sgmodule"
+  },
+  {
+   "slug": "vidhub-user-agent",
+   "name": "VidHub替换user-agent",
+   "author": "anyehttp",
+   "source": "https://son.zhiaon.top/m/vidhub-user-agent.sgmodule",
+   "original_errors": [
+    "PARAM_UNDECLARED"
+   ],
+   "changes": [
+    "{{{https://}}} -> {{{添加URL正则}}}（默认值匹配参数名）",
+    "{{{name}}} -> {{{添加hostname}}}（默认值匹配参数名）"
+   ],
+   "status": "FIXED",
+   "errors": [],
+   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/vidhub-user-agent.fixed.sgmodule",
+   "path": "fixed/auto/vidhub-user-agent.fixed.sgmodule"
+  },
+  {
+   "slug": "youtubead",
+   "name": "YouTube去广告",
+   "author": "Maasea",
+   "source": "https://son.zhiaon.top/m/youtubead.sgmodule",
+   "original_errors": [
+    "PARAM_UNDECLARED"
+   ],
+   "changes": [],
+   "status": "FAIL",
+   "errors": [
+    "使用了未声明的占位符: {{{启用调试模式}}}, {{{字幕翻译语言}}}, {{{屏蔽上传按钮}}}, {{{屏蔽选段按钮}}}, {{{歌词翻译语言}}}, {{{脚本执行引擎}}}"
+   ],
+   "install_url": "",
+   "path": "fixed/auto/needs-manual/youtubead.sgmodule"
+  },
+  {
+   "slug": "interface-info-ncompact",
+   "name": "网络接口信息",
+   "author": "@xream https://t.me/zhetengsha",
+   "source": "https://son.zhiaon.top/m/interface-info-ncompact.sgmodule",
+   "original_errors": [
+    "PARAM_HARDCODED"
+   ],
+   "changes": [
+    "icon=wifi.router -> icon={{{ICON}}}",
+    "icon-color=#6699FF -> icon-color={{{ICON-COLOR}}}",
+    "STYLE=ncompact -> STYLE={{{STYLE}}}"
+   ],
+   "status": "FIXED",
+   "errors": [],
+   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/interface-info-ncompact.fixed.sgmodule",
+   "path": "fixed/auto/interface-info-ncompact.fixed.sgmodule"
+  },
+  {
+   "slug": "stream-all",
+   "name": "流媒体解锁检测",
+   "author": "Rabbit-Spec",
+   "source": "https://son.zhiaon.top/m/stream-all.sgmodule",
+   "original_errors": [
+    "PARAM_UNDECLARED"
+   ],
+   "changes": [],
+   "status": "FAIL",
+   "errors": [
+    "使用了未声明的占位符: {{{UPDATE_INTERVAL}}}"
+   ],
+   "install_url": "",
+   "path": "fixed/auto/needs-manual/stream-all.sgmodule"
+  },
+  {
+   "slug": "interface-info-normal",
+   "name": "网络接口信息",
+   "author": "@xream https://t.me/zhetengsha",
+   "source": "https://son.zhiaon.top/m/interface-info-normal.sgmodule",
+   "original_errors": [
+    "PARAM_HARDCODED"
+   ],
+   "changes": [
+    "icon=wifi.router -> icon={{{ICON}}}",
+    "icon-color=#6699FF -> icon-color={{{ICON-COLOR}}}",
+    "STYLE=normal -> STYLE={{{STYLE}}}"
+   ],
+   "status": "FIXED",
+   "errors": [],
+   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/interface-info-normal.fixed.sgmodule",
+   "path": "fixed/auto/interface-info-normal.fixed.sgmodule"
+  }
+ ]
+}
