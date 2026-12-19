@@ -1,0 +1,1233 @@
+{
+ "generatedAt": "2026-12-19 14:14",
+ "total": 1499,
+ "categories": {
+  "广告拦截": 982,
+  "脚本增强": 110,
+  "流媒体": 63,
+  "Apple 服务": 78,
+  "网络工具": 174,
+  "应用净化": 15,
+  "字幕翻译": 19,
+  "应用解锁": 39,
+  "规则分流": 19
+ },
+ "authors_top": [
+  [
+   "奶思",
+   720
+  ],
+  [
+   "bit-kitchen",
+   53
+  ],
+  [
+   "VirgilClyne",
+   49
+  ],
+  [
+   "zqzess",
+   43
+  ],
+  [
+   "NSRingo",
+   41
+  ],
+  [
+   "nuvora-f44c84",
+   35
+  ],
+  [
+   "Black-Magic-Lab",
+   35
+  ],
+  [
+   "Rabbit-Spec",
+   28
+  ],
+  [
+   "gsons",
+   26
+  ],
+  [
+   "mickeu",
+   23
+  ]
+ ],
+ "origins": {
+  "none": 1428,
+  "loon": 19,
+  "qx": 51,
+  "both": 1
+ },
+ "origin_by_author": {
+  "none": [
+   [
+    "奶思",
+    712
+   ],
+   [
+    "bit-kitchen",
+    53
+   ],
+   [
+    "VirgilClyne",
+    49
+   ],
+   [
+    "NSRingo",
+    41
+   ],
+   [
+    "Black-Magic-Lab",
+    35
+   ],
+   [
+    "nuvora-f44c84",
+    34
+   ],
+   [
+    "Rabbit-Spec",
+    28
+   ],
+   [
+    "gsons",
+    26
+   ]
+  ],
+  "loon": [
+   [
+    "奶思",
+    4
+   ],
+   [
+    "6otho (Minis 转换)",
+    2
+   ],
+   [
+    "Hey-sayiwanna",
+    1
+   ],
+   [
+    "devchristian1337 (Minis 转换)",
+    1
+   ],
+   [
+    "6otho, app2smile, 001ProMax (Minis 转换)",
+    1
+   ],
+   [
+    "Minis (移植自 6otho/Loon_tool + chxm1023/Rewrite)",
+    1
+   ],
+   [
+    "6otho",
+    1
+   ],
+   [
+    "Yjwj205 / 许舟（Surge 移植）",
+    1
+   ]
+  ],
+  "qx": [
+   [
+    "zqzess",
+    24
+   ],
+   [
+    "奶思",
+    4
+   ],
+   [
+    "gys619",
+    4
+   ],
+   [
+    "@RuCu6",
+    3
+   ],
+   [
+    "bunizao",
+    2
+   ],
+   [
+    "BlackSpacee",
+    2
+   ],
+   [
+    "综合优化版 v2",
+    1
+   ],
+   [
+    "综合优化版 v3 稳定版",
+    1
+   ]
+  ],
+  "both": [
+   [
+    "6otho / xream (Minis 转换)",
+    1
+   ]
+  ]
+ },
+ "param_modules": 83,
+ "issue_codes": {
+  "PARAM_DOUBLE_BRACE": 4,
+  "PARAM_UNUSED": 78,
+  "PARAM_SINGLE_BRACE": 13,
+  "NO_NAME": 2,
+  "PARAM_UNDECLARED": 5,
+  "LOON_META": 2,
+  "SCRIPT_LINE_INVALID": 4,
+  "PARAM_HARDCODED": 2
+ },
+ "errors": [
+  {
+   "slug": "applenewsbilingual",
+   "name": "Hey News！",
+   "author": "Hey-sayiwanna",
+   "updatedAt": "2026-12-18T05:26:54Z",
+   "errors": [
+    "PARAM_DOUBLE_BRACE"
+   ],
+   "messages": [
+    "占位符写成双花括号 {{繁体中文}}，Surge 只认三花括号 {{{繁体中文}}}",
+    "占位符写成双花括号 {{翻译引擎}}，Surge 只认三花括号 {{{翻译引擎}}}",
+    "占位符写成双花括号 {{翻译出口策略}}，Surge 只认三花括号 {{{翻译出口策略}}}",
+    "占位符写成双花括号 {{译文样式}}，Surge 只认三花括号 {{{译文样式}}}"
+   ],
+   "warns": [
+    "PARAM_UNUSED"
+   ]
+  },
+  {
+   "slug": "neteasecloudmusic",
+   "name": "网易云音乐",
+   "author": "奶思",
+   "updatedAt": "2026-12-09T14:17:12Z",
+   "errors": [
+    "PARAM_SINGLE_BRACE"
+   ],
+   "messages": [
+    "残留 Loon 风格单花括号 {PRGG}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {PRRK}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {PRDRD}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {PRSCVPT}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {PRST}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {PRRR}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {HMPR}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {PRMST}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {PRCN}（Surge 不替换）"
+   ],
+   "warns": [
+    "PARAM_UNUSED"
+   ]
+  },
+  {
+   "slug": "bilibili-4",
+   "name": "哔哩哔哩",
+   "author": "奶思",
+   "updatedAt": "2026-12-09T09:01:52Z",
+   "errors": [
+    "PARAM_SINGLE_BRACE"
+   ],
+   "messages": [
+    "残留 Loon 风格单花括号 {purifyComment}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {displayUpList}（Surge 不替换）"
+   ],
+   "warns": []
+  },
+  {
+   "slug": "all-in-one-2-x",
+   "name": "AD ByeBye+ 2.x",
+   "author": "@hututu0 & Everyone in the community",
+   "updatedAt": "2026-12-09T01:29:28Z",
+   "errors": [
+    "PARAM_UNDECLARED"
+   ],
+   "messages": [
+    "使用了未声明的占位符: {{{displayUpList}}}, {{{logLevel}}}, {{{optimizeRequest}}}, {{{per_filter_video_thread}}}, {{{purifyComment}}}, {{{sponsorBlock}}}"
+   ],
+   "warns": []
+  },
+  {
+   "slug": "appremoveads",
+   "name": "AppRemoveAds",
+   "author": "gys619",
+   "updatedAt": "2026-11-11T13:58:38Z",
+   "errors": [
+    "PARAM_SINGLE_BRACE",
+    "PARAM_UNDECLARED"
+   ],
+   "messages": [
+    "使用了未声明的占位符: {{{displayUpList}}}, {{{logLevel}}}, {{{purifyComment}}}, {{{sponsorBlock}}}",
+    "残留 Loon 风格单花括号 {purifyComment}（Surge 不替换）",
+    "残留 Loon 风格单花括号 {displayUpList}（Surge 不替换）"
+   ],
+   "warns": []
+  },
+  {
+   "slug": "chipper-usdt",
+   "name": "Chipper 取得入金地址",
+   "author": "Black-Magic-Lab",
+   "updatedAt": "2026-11-10T10:49:15Z",
+   "errors": [
+    "SCRIPT_LINE_INVALID"
+   ],
+   "messages": [
+    "脚本行缺少 type= 或 script-path=: [Chipper]取得 USDT 入金地址 = script-path=https://kinta.ma/surge/scripts/chipper_usdt_"
+   ],
+   "warns": []
+  },
+  {
+   "slug": "ozan-fake-uuid",
+   "name": "Ozan 偽造 UUID",
+   "author": "Black-Magic-Lab",
+   "updatedAt": "2026-11-10T10:49:10Z",
+   "errors": [
+    "SCRIPT_LINE_INVALID"
+   ],
+   "messages": [
+    "脚本行缺少 type= 或 script-path=: [Ozan]設定新裝置UUID = script-path=https://kinta.ma/surge/scripts/ozan_set_uuid.js"
+   ],
+   "warns": []
+  },
+  {
+   "slug": "mcdonalds-token",
+   "name": "麥當勞取得 token",
+   "author": "Black-Magic-Lab",
+   "updatedAt": "2026-11-10T10:48:58Z",
+   "errors": [
+    "SCRIPT_LINE_INVALID"
+   ],
+   "messages": [
+    "脚本行缺少 type= 或 script-path=: [麥當勞]手動設定token = script-path=https://kinta.ma/surge/scripts/mcdonalds_set_token."
+   ],
+   "warns": []
+  },
+  {
+   "slug": "shopee-auto-crop",
+   "name": "蝦蝦果園自動搶種子",
+   "author": "Black-Magic-Lab",
+   "updatedAt": "2026-11-10T10:47:16Z",
+   "errors": [
+    "SCRIPT_LINE_INVALID"
+   ],
+   "messages": [
+    "脚本行缺少 type= 或 script-path=: [蝦蝦果園]設定搶種子名稱 = script-path=https://kinta.ma/surge/scripts/shopee_set_auto_crop_"
+   ],
+   "warns": []
+  },
+  {
+   "slug": "vidhub-user-agent",
+   "name": "VidHub替换user-agent",
+   "author": "anyehttp",
+   "updatedAt": "2026-11-10T10:43:28Z",
+   "errors": [
+    "PARAM_UNDECLARED"
+   ],
+   "messages": [
+    "使用了未声明的占位符: {{{https://}}}, {{{name}}}"
+   ],
+   "warns": [
+    "PARAM_UNUSED"
+   ]
+  },
+  {
+   "slug": "youtubead",
+   "name": "YouTube去广告",
+   "author": "Maasea",
+   "updatedAt": "2026-11-10T08:07:11Z",
+   "errors": [
+    "PARAM_UNDECLARED"
+   ],
+   "messages": [
+    "使用了未声明的占位符: {{{启用调试模式}}}, {{{字幕翻译语言}}}, {{{屏蔽上传按钮}}}, {{{屏蔽选段按钮}}}, {{{歌词翻译语言}}}, {{{脚本执行引擎}}}"
+   ],
+   "warns": []
+  },
+  {
+   "slug": "interface-info-ncompact",
+   "name": "网络接口信息",
+   "author": "@xream https://t.me/zhetengsha",
+   "updatedAt": "2026-11-10T07:58:24Z",
+   "errors": [
+    "PARAM_HARDCODED"
+   ],
+   "messages": [
+    "参数 STYLE 在 argument 里被写死为 'ncompact'，改参数不会生效"
+   ],
+   "warns": [
+    "PARAM_UNUSED"
+   ]
+  },
+  {
+   "slug": "stream-all",
+   "name": "流媒体解锁检测",
+   "author": "Rabbit-Spec",
+   "updatedAt": "2026-11-10T07:58:24Z",
+   "errors": [
+    "PARAM_UNDECLARED"
+   ],
+   "messages": [
+    "使用了未声明的占位符: {{{UPDATE_INTERVAL}}}"
+   ],
+   "warns": []
+  },
+  {
+   "slug": "interface-info-normal",
+   "name": "网络接口信息",
+   "author": "@xream https://t.me/zhetengsha",
+   "updatedAt": "2026-11-10T07:58:18Z",
+   "errors": [
+    "PARAM_HARDCODED"
+   ],
+   "messages": [
+    "参数 STYLE 在 argument 里被写死为 'normal'，改参数不会生效"
+   ],
+   "warns": [
+    "PARAM_UNUSED"
+   ]
+  }
+ ],
+ "warns": [
+  {
+   "slug": "zhuanzhuan",
+   "name": "转转",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: vrvr_enable"
+   ]
+  },
+  {
+   "slug": "zhihu-2",
+   "name": "知乎",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: vihu_enable"
+   ]
+  },
+  {
+   "slug": "zhangshanggongjiao",
+   "name": "掌上公交",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: vhuhgsjn_enable"
+   ]
+  },
+  {
+   "slug": "airchina",
+   "name": "中国国际航空",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: vsgogojihhks_enable"
+   ]
+  },
+  {
+   "slug": "youku",
+   "name": "优酷",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: yzku_enable"
+   ]
+  },
+  {
+   "slug": "youxiapp",
+   "name": "悠洗APP",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: yzxiapp_enable"
+   ]
+  },
+  {
+   "slug": "youtube-3",
+   "name": "Youtube (Music) Enhance",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: youtube_enable"
+   ]
+  },
+  {
+   "slug": "xiaomimall",
+   "name": "小米商城",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: xnmiuhig_enable"
+   ]
+  },
+  {
+   "slug": "xiaohongshu",
+   "name": "小红书",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: xhs_enable"
+   ]
+  },
+  {
+   "slug": "xiaotuchongchong",
+   "name": "小兔充充",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: xntuisis_enable"
+   ]
+  },
+  {
+   "slug": "xiaomang",
+   "name": "小芒",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: xnmh_enable"
+   ]
+  },
+  {
+   "slug": "bananaisafruit",
+   "name": "香蕉是一种水果",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: xljnuiyivsuvgo_enable"
+   ]
+  },
+  {
+   "slug": "winnipegstation",
+   "name": "温尼伯站",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: wfnibovj_enable"
+   ]
+  },
+  {
+   "slug": "wechatunlocklinkrestrict",
+   "name": "微信解除链接限制",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: lmjpxmvi_enable"
+   ]
+  },
+  {
+   "slug": "neteaseyoudaodictionary",
+   "name": "网易有道词典",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: whyiyzdccidm_enable"
+   ]
+  },
+  {
+   "slug": "vgtime",
+   "name": "vgTime",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: vgtime_enable"
+   ]
+  },
+  {
+   "slug": "tencentnews",
+   "name": "腾讯新闻",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: tgxyxbwf_enable"
+   ]
+  },
+  {
+   "slug": "taobao-2",
+   "name": "淘宝",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: tcbc_enable"
+   ]
+  },
+  {
+   "slug": "sudaxiaoyuanapp",
+   "name": "苏打校园APP",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: sudaxnyr_enable"
+   ]
+  },
+  {
+   "slug": "soul",
+   "name": "Soul",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: soul_enable"
+   ]
+  },
+  {
+   "slug": "smzdm-2",
+   "name": "什么值得买",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: smzdm_enable"
+   ]
+  },
+  {
+   "slug": "renrenvideo",
+   "name": "人人视频",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: rfrfuipk_enable"
+   ]
+  },
+  {
+   "slug": "reddit",
+   "name": "Reddit",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: reddit_enable"
+   ]
+  },
+  {
+   "slug": "quda",
+   "name": "去哒",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: quda_enable"
+   ]
+  },
+  {
+   "slug": "51job",
+   "name": "前程无忧 51Job",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: 51job_enable"
+   ]
+  },
+  {
+   "slug": "pupusupermarket",
+   "name": "朴朴超市",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: pupuicui_enable"
+   ]
+  },
+  {
+   "slug": "meiyou",
+   "name": "美柚",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: meiyou_enable"
+   ]
+  },
+  {
+   "slug": "mangotv",
+   "name": "芒果TV",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: mhgotv_enable"
+   ]
+  },
+  {
+   "slug": "maimai",
+   "name": "脉脉",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: mdmd_enable"
+   ]
+  },
+  {
+   "slug": "maidanba",
+   "name": "买单吧",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: mddjba_enable"
+   ]
+  },
+  {
+   "slug": "mafengwo",
+   "name": "马蜂窝",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: mafgwo_enable"
+   ]
+  },
+  {
+   "slug": "lvtusuishenting",
+   "name": "旅途随身听",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: lvtusvuftk_enable"
+   ]
+  },
+  {
+   "slug": "luosendiandian",
+   "name": "罗森点点",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: lawson_enable"
+   ]
+  },
+  {
+   "slug": "quark",
+   "name": "夸克",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: kxke_enable"
+   ]
+  },
+  {
+   "slug": "kuwomusic",
+   "name": "酷我音乐",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: kuwoybyt_enable"
+   ]
+  },
+  {
+   "slug": "keep-2",
+   "name": "Keep",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: keep_enable"
+   ]
+  },
+  {
+   "slug": "coolapk-2",
+   "name": "酷安",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: kuan_enable"
+   ]
+  },
+  {
+   "slug": "adalliance",
+   "name": "快手联盟,优量汇,穿山甲「广告联盟」",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: glgclmmg_enable"
+   ]
+  },
+  {
+   "slug": "jingxi",
+   "name": "京喜",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: jkxi_enable"
+   ]
+  },
+  {
+   "slug": "jd-com",
+   "name": "京东",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: jkds_enable"
+   ]
+  },
+  {
+   "slug": "ccblife",
+   "name": "建行生活",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: jhsh_enable"
+   ]
+  },
+  {
+   "slug": "ithome",
+   "name": "IT之家",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: itzj_enable"
+   ]
+  },
+  {
+   "slug": "huifuworld",
+   "name": "汇付天下",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: hftx_enable"
+   ]
+  },
+  {
+   "slug": "hema",
+   "name": "盒马",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: hema_enable"
+   ]
+  },
+  {
+   "slug": "hanglvzongheng",
+   "name": "航旅纵横",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: hlzh_enable"
+   ]
+  },
+  {
+   "slug": "fenbi",
+   "name": "粉笔",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: ffbi_enable"
+   ]
+  },
+  {
+   "slug": "feikechaguan",
+   "name": "飞客茶馆",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: fwke_enable"
+   ]
+  },
+  {
+   "slug": "donghuafeng",
+   "name": "动画疯",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: dshxfg_enable"
+   ]
+  },
+  {
+   "slug": "dingdongmaicai",
+   "name": "叮咚买菜",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: ddmc_enable"
+   ]
+  },
+  {
+   "slug": "dianyinglieshou",
+   "name": "电影猎手",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: dyls_enable"
+   ]
+  },
+  {
+   "slug": "dianping",
+   "name": "大众点评",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: davsdmpk_enable"
+   ]
+  },
+  {
+   "slug": "didichuxing",
+   "name": "滴滴出行",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: didiiuxk_enable"
+   ]
+  },
+  {
+   "slug": "cainiaoguoguo",
+   "name": "菜鸟裹裹",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: cdnngogo_enable"
+   ]
+  },
+  {
+   "slug": "bohehealth",
+   "name": "薄荷健康",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: bohejmkh_enable"
+   ]
+  },
+  {
+   "slug": "blued-2",
+   "name": "Blued",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: blued_enable"
+   ]
+  },
+  {
+   "slug": "bilibilicomics",
+   "name": "哔哩哔哩漫画",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: bilimanhua_enable"
+   ]
+  },
+  {
+   "slug": "baidumaps",
+   "name": "百度地图",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: bdduditu_enable"
+   ]
+  },
+  {
+   "slug": "iqiyi",
+   "name": "爱奇艺",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: aiqiyi_enable"
+   ]
+  },
+  {
+   "slug": "alibabaclouddrive",
+   "name": "阿里云盘",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: alyp_enable"
+   ]
+  },
+  {
+   "slug": "alibaba",
+   "name": "阿里巴巴",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: albb_enable"
+   ]
+  },
+  {
+   "slug": "555yingshi",
+   "name": "555影视",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: 555_enable"
+   ]
+  },
+  {
+   "slug": "51creditcardmanager",
+   "name": "51信用卡管家",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: 51xyk_enable"
+   ]
+  },
+  {
+   "slug": "12306",
+   "name": "12306",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: 12306_enable"
+   ]
+  },
+  {
+   "slug": "rewriteplus",
+   "name": "RewritePLUS",
+   "author": "bunizao",
+   "codes": [
+    "NO_NAME"
+   ],
+   "messages": [
+    "缺少 #!name"
+   ]
+  },
+  {
+   "slug": "pro-2",
+   "name": "网络速度优化Pro",
+   "author": "ty7817",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: DNS优化, GeoIP自动更新, QUIC全局屏蔽, TCP加速, 测试超时优化"
+   ]
+  },
+  {
+   "slug": "pro",
+   "name": "全局速度优化Pro v6",
+   "author": "ty7817",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: B站优化, CDN优化, DNS优化, Discord优化, Emby优化, GitHub优化, Netflix优化, RealIP优化, Spotify优化, Telegram优化, TikTok优化, Twitter优化, YouTube优化, 动漫优化, 基础优化, 微软优化, 游戏优化, 苹果优化, 谷歌优化, 通用优化"
+   ]
+  },
+  {
+   "slug": "surge",
+   "name": "Surge自动测速手动切换优化",
+   "author": "ty7817",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: DNS优化, General优化, 策略组优化"
+   ]
+  },
+  {
+   "slug": "telegram-pro-v2",
+   "name": "Telegram优化Pro v2",
+   "author": "ty7817",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: CDN优化, DCIP直连, 屏蔽QUIC, 更多IP段"
+   ]
+  },
+  {
+   "slug": "telegram-pro",
+   "name": "Telegram优化Pro",
+   "author": "ty7817",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: CDN优化, DCIP直连, 屏蔽QUIC"
+   ]
+  },
+  {
+   "slug": "module-19",
+   "name": "网络信息 𝕏 全开版",
+   "author": "@keywos @xream https://t.me/zhetengsha",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: DNS"
+   ]
+  },
+  {
+   "slug": "module-7",
+   "name": "捷停车去广告",
+   "author": "Androidcn",
+   "codes": [
+    "LOON_META"
+   ],
+   "messages": [
+    "残留 Loon 元数据 #!loon_version"
+   ]
+  },
+  {
+   "slug": "samsclub",
+   "name": "samsclub",
+   "author": "androidcn",
+   "codes": [
+    "NO_NAME"
+   ],
+   "messages": [
+    "缺少 #!name"
+   ]
+  },
+  {
+   "slug": "bilibili-remove-ads",
+   "name": "哔哩哔哩去广告",
+   "author": "kokoryh",
+   "codes": [
+    "LOON_META",
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "残留 Loon 元数据 #!loon_version",
+    "声明了但模块里没用到（开关无效/摆设）: optimizeRequest"
+   ]
+  },
+  {
+   "slug": "caixin",
+   "name": "财新网",
+   "author": "奶思",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: cdxb_enable"
+   ]
+  },
+  {
+   "slug": "network-x",
+   "name": "网络信息 𝕏",
+   "author": "@keywos @xream https://t.me/zhetengsha",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: DNS"
+   ]
+  },
+  {
+   "slug": "net-lsp-x",
+   "name": "网络信息 𝕏",
+   "author": "Rabbit-Spec",
+   "codes": [
+    "PARAM_UNUSED"
+   ],
+   "messages": [
+    "声明了但模块里没用到（开关无效/摆设）: DNS, TIMEOUT"
+   ]
+  }
+ ]
+}
