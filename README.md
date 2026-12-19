@@ -1,5 +1,7 @@
 # Surge Module Toolkit
 
+> 本仓库：<https://github.com/BlueCatHH/Smt> · Actions：<https://github.com/BlueCatHH/Smt/actions>
+
 Surge 模块**验证 + 自动转换/修复**工具集：从 [son.zhiaon.top](https://son.zhiaon.top) 等渠道拿到 `.sgmodule` 后，先验证参数能不能用；不能用就自动转换（Loon/QuanX 残留语法 → Surge）。除了本地跑，还能**完全托管在 GitHub Actions 上使用（不需要自己的服务器，也不需要电脑）**。
 
 ## 托管在 GitHub 上怎么用（手机即可）
@@ -14,7 +16,7 @@ Surge 模块**验证 + 自动转换/修复**工具集：从 [son.zhiaon.top](htt
 | **D. 定时自动刷新** | 无需操作 | 每天 09:40（北京时间）按 `sources.txt` 重跑，作者更新脚本/模块后 `fixed/` 自动跟进 |
 
 - Issue 方式只响应仓库所有者自己发的 Issue（`github.repository_owner`），陌生人发的不跑。
-- 所有成品链接固定为：`https://raw.githubusercontent.com/<你>/<仓库>/main/fixed/<名字>.fixed.sgmodule`，手机复制到 **Surge → 模块 → + → 从 URL 安装**即可；以后点「更新」拿新版。
+- 所有成品链接固定为：`https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/<名字>.fixed.sgmodule`，手机复制到 **Surge → 模块 → + → 从 URL 安装**即可；以后点「更新」拿新版。每个模块最近一次状态见 `fixed/status.json`。
 - 结果分三档：`✅ 验证通过`（无需改）、`🔧 已自动修复`、`❌ 需人工处理`（自动修复搞不定的，输出到 `fixed/needs-manual/`，不提供安装链接）。
 - 每个来源验证一次后进入 `sources.txt` 长期保留，后续定时刷新都会覆盖 `fixed/` 同名成品，**安装链接不变**。
 - 每周一还会由 `scan.yml` 自动扫一遍全站，更新 `reports/latest.md`（分类 / 来源线索 / 问题模块清单）。
