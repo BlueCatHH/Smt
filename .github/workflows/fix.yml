@@ -11,6 +11,10 @@ on:
   push:
     paths:
       - sources.txt
+      - fix_bot.py
+      - auto.py
+      - "surge_kit/**"
+      - ".github/workflows/fix.yml"
   schedule:
     - cron: "40 1 * * *"   # 每天 09:40（北京时间）按 sources.txt 自动刷新
 

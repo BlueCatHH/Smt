@@ -4,5 +4,3 @@ applenewsbilingual
 vidhub-user-agent
 interface-info-normal
 interface-info-ncompact
-
-# trigger test

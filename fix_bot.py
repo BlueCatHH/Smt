@@ -113,18 +113,20 @@ def process_one(src: str, out_dir: str, base_url: str, name: str) -> dict:
     res["errors"] = errs
     res["warns"] = wrns
 
+    out_base = os.path.basename(os.path.normpath(out_dir)) or "fixed"
     if errs:
         rel = os.path.join("needs-manual", name + ".sgmodule")
         status = "FAIL"
     else:
         rel = name + ".fixed.sgmodule"
         status = "FIXED" if changes else "OK"
-        res["install_url"] = base_url.rstrip("/") + "/" + rel.replace(os.sep, "/")
+        rel_url = "/".join((out_base, rel.replace(os.sep, "/")))
+        res["install_url"] = base_url.rstrip("/") + "/" + rel_url
     os.makedirs(os.path.join(out_dir, os.path.dirname(rel)), exist_ok=True)
     with open(os.path.join(out_dir, rel), "w", encoding="utf-8", newline="\n") as f:
         f.write(new_text)
     res["status"] = status
-    res["path"] = "fixed/" + rel.replace(os.sep, "/")
+    res["path"] = "/".join((out_base, rel.replace(os.sep, "/")))
     return res
 
 
