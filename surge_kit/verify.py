@@ -170,8 +170,9 @@ def check(text: str):
             if not s or s.startswith("#") or "=" not in s:
                 continue
             norm = re.sub(r"\s*=\s*", "=", s)
-            if "type=" not in norm or "script-path=" not in norm:
-                issues.append(Issue("ERROR", "SCRIPT_LINE_INVALID", "脚本行缺少 type= 或 script-path=: " + s[:80]))
+            # Surge 官方文档：脚本行不写 type= 时默认按 generic（手动脚本）处理，属于合法写法
+            if "script-path=" not in norm:
+                issues.append(Issue("ERROR", "SCRIPT_LINE_INVALID", "脚本行缺少 script-path=: " + s[:80]))
 
     # 去重保序
     seen, out = set(), []

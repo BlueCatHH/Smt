@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-19 15:29",
+ "checked_at": "2026-12-19 15:45",
  "total": 1903,
- "ok": 1887,
+ "ok": 1891,
  "modules": {
   "wps-checkin-2": [
    "WPS签到",
@@ -7753,70 +7753,6 @@
    ],
    "install_url": "",
    "path": "fixed/auto/needs-manual/appremoveads.sgmodule"
-  },
-  {
-   "slug": "chipper-usdt",
-   "name": "Chipper 取得入金地址",
-   "author": "Black-Magic-Lab",
-   "source": "https://son.zhiaon.top/m/chipper-usdt.sgmodule",
-   "original_errors": [
-    "SCRIPT_LINE_INVALID"
-   ],
-   "changes": [],
-   "status": "FAIL",
-   "errors": [
-    "脚本行缺少 type= 或 script-path=: [Chipper]取得 USDT 入金地址 = script-path=https://kinta.ma/surge/scripts/chipper_usdt_"
-   ],
-   "install_url": "",
-   "path": "fixed/auto/needs-manual/chipper-usdt.sgmodule"
-  },
-  {
-   "slug": "ozan-fake-uuid",
-   "name": "Ozan 偽造 UUID",
-   "author": "Black-Magic-Lab",
-   "source": "https://son.zhiaon.top/m/ozan-fake-uuid.sgmodule",
-   "original_errors": [
-    "SCRIPT_LINE_INVALID"
-   ],
-   "changes": [],
-   "status": "FAIL",
-   "errors": [
-    "脚本行缺少 type= 或 script-path=: [Ozan]設定新裝置UUID = script-path=https://kinta.ma/surge/scripts/ozan_set_uuid.js"
-   ],
-   "install_url": "",
-   "path": "fixed/auto/needs-manual/ozan-fake-uuid.sgmodule"
-  },
-  {
-   "slug": "mcdonalds-token",
-   "name": "麥當勞取得 token",
-   "author": "Black-Magic-Lab",
-   "source": "https://son.zhiaon.top/m/mcdonalds-token.sgmodule",
-   "original_errors": [
-    "SCRIPT_LINE_INVALID"
-   ],
-   "changes": [],
-   "status": "FAIL",
-   "errors": [
-    "脚本行缺少 type= 或 script-path=: [麥當勞]手動設定token = script-path=https://kinta.ma/surge/scripts/mcdonalds_set_token."
-   ],
-   "install_url": "",
-   "path": "fixed/auto/needs-manual/mcdonalds-token.sgmodule"
-  },
-  {
-   "slug": "shopee-auto-crop",
-   "name": "蝦蝦果園自動搶種子",
-   "author": "Black-Magic-Lab",
-   "source": "https://son.zhiaon.top/m/shopee-auto-crop.sgmodule",
-   "original_errors": [
-    "SCRIPT_LINE_INVALID"
-   ],
-   "changes": [],
-   "status": "FAIL",
-   "errors": [
-    "脚本行缺少 type= 或 script-path=: [蝦蝦果園]設定搶種子名稱 = script-path=https://kinta.ma/surge/scripts/shopee_set_auto_crop_"
-   ],
-   "install_url": "",
-   "path": "fixed/auto/needs-manual/shopee-auto-crop.sgmodule"
   },
   {
    "slug": "vidhub-user-agent",
