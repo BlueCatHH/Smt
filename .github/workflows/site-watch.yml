@@ -1,0 +1,53 @@
+name: Daily auto-check all modules
+
+on:
+  schedule:
+    - cron: "40 1 * * *"   # 每天 09:40（北京时间）
+  workflow_dispatch:
+  push:
+    paths:
+      - auto_site_fix.py
+      - .github/workflows/site-watch.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      # 缓存模块原文，按 updatedAt 只下载新增/变化的模块
+      - uses: actions/cache@v4
+        with:
+          path: |
+            cache/mods
+            cache/meta.json
+          key: site-mods-${{ github.run_id }}
+          restore-keys: site-mods-
+
+      - name: Check & auto-fix whole site
+        run: |
+          python auto_site_fix.py --out fixed/auto \
+            --base-url "https://raw.githubusercontent.com/${{ github.repository }}/${{ github.event.repository.default_branch }}"
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fixed/auto
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: daily site check & auto-fix"
+            git push
+          else
+            echo "No changes"
+          fi

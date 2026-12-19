@@ -14,12 +14,21 @@ Surge 模块**验证 + 自动转换/修复**工具集：从 [son.zhiaon.top](htt
 | **B. 手动触发** | 仓库 → Actions → **Verify & fix Surge module** → Run workflow → 填链接/slug | 同上，结果显示在运行摘要里；成品在 `fixed/` 和 Artifact |
 | **C. 直接改 `sources.txt`** | 打开 `sources.txt` 点铅笔，加一行链接，提交 | 提交即自动触发验证/修复并更新 `fixed/` |
 | **D. 定时自动刷新** | 无需操作 | 每天 09:40（北京时间）按 `sources.txt` 重跑，作者更新脚本/模块后 `fixed/` 自动跟进 |
+| **E. 全站每日自动体检（最省事）** | 无需操作 | 每天 09:40 自动检查 son.zhiaon.top **全部模块**（带缓存，只下载新增/更新过的），有问题的自动修复并发布到 `fixed/auto/`；查看 [`fixed/auto/INDEX.md`](fixed/auto/INDEX.md) —— 表里没有的模块=体检通过，表里有的直接装修复链接 |
 
 - Issue 方式只响应仓库所有者自己发的 Issue（`github.repository_owner`），陌生人发的不跑。
 - 所有成品链接固定为：`https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/<名字>.fixed.sgmodule`，手机复制到 **Surge → 模块 → + → 从 URL 安装**即可；以后点「更新」拿新版。每个模块最近一次状态见 `fixed/status.json`。
 - 结果分三档：`✅ 验证通过`（无需改）、`🔧 已自动修复`、`❌ 需人工处理`（自动修复搞不定的，输出到 `fixed/needs-manual/`，不提供安装链接）。
 - 每个来源验证一次后进入 `sources.txt` 长期保留，后续定时刷新都会覆盖 `fixed/` 同名成品，**安装链接不变**。
 - 每周一还会由 `scan.yml` 自动扫一遍全站，更新 `reports/latest.md`（分类 / 来源线索 / 问题模块清单）。
+- **日常推荐流程**：想装 son.zhiaon.top 的某个模块 → 先扫一眼 `fixed/auto/INDEX.md`；没有它 → 直接装原链接；有它 → 装表里的修复链接。全程不需要开 Issue。
+
+### 手机上更快的入口（可选）
+
+- **iOS 快捷指令**：新建快捷指令 → 加「获取剪贴板」→ 加「URL 编码」（对剪贴板文本）→ 加「打开 URL」：
+  `https://github.com/BlueCatHH/Smt/issues/new?title=验证模块&body=<编码后的文本>`。
+  以后复制模块链接 → 点快捷指令 → 在打开的页面点 Submit new issue，就完成提交，不用手动找页面。
+- **不推荐：Surge 里放定时脚本调 GitHub API**。可以写一个 Surge `cron` 脚本每天调 `workflow_dispatch`，但必须在模块里明文存 GitHub Token（谁拿到模块/设备就能拿去用），而且 GitHub 自己的定时已经覆盖了这个需求，所以没做。
 
 ## 本地用法（可选）
 
@@ -82,6 +91,7 @@ python fix_bot.py --sources-file sources.txt --out fixed \
 
 ```
 ├── auto.py                  # 本地：验证 + 自动修复入口
+├── auto_site_fix.py         # 每日全站自动体检 + 自动修复（fixed/auto/）
 ├── fix_bot.py               # GitHub Actions：批量验证/修复 + 生成结果表格
 ├── scan_site.py             # son.zhiaon.top 全站扫描（分类/来源/体检）
 ├── sources.txt              # 长期跟踪的模块来源清单（改这里就触发自动处理）
@@ -91,9 +101,15 @@ python fix_bot.py --sources-file sources.txt --out fixed \
 ├── reports/                 # 最近一次全站扫描报告（Actions 自动更新）
 ├── fixed/                   # 成品模块（Actions 自动更新，raw 链接可直接安装）
 │   ├── status.json          # 每个来源最近一次状态
-│   └── needs-manual/        # 需人工处理的半成品
+│   ├── needs-manual/        # 需人工处理的半成品
+│   └── auto/                # 全站每日自动体检产物
+│       ├── INDEX.md         # 有问题的模块清单 + 修复安装链接
+│       ├── status.json
+│       ├── *.fixed.sgmodule
+│       └── needs-manual/    # 自动修不了、留给人工
 └── .github/workflows/
     ├── fix.yml              # Issue / 手动 / 改 sources.txt / 每日定时 → 验证修复
+    ├── site-watch.yml       # 每日 09:40 全站体检 + 自动修复（带缓存）
     └── scan.yml             # 每周一全站扫描 → 更新 reports/
 ```
 
