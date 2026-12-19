@@ -474,6 +474,7 @@ footer a{color:var(--muted)}
   function renderChips() {
     var chips = [
       { key: 'all', label: '全部', count: DATA.total },
+      { key: 'usable', label: '可使用', count: (DATA.ok || 0) + (DATA.fixed || 0) },
       { key: 'fixed', label: '已转换', count: DATA.fixed },
       { key: 'fail', label: '需人工', count: DATA.fail }
     ];
@@ -547,9 +548,10 @@ footer a{color:var(--muted)}
     var tokens = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
     var f = state.filter;
     filtered = DATA.items.filter(function (it) {
+      if (f === 'usable' && it.status !== 'OK' && it.status !== 'FIXED') return false;
       if (f === 'fixed' && it.status !== 'FIXED') return false;
       if (f === 'fail' && it.status !== 'FAIL') return false;
-      if (f !== 'all' && f !== 'fixed' && f !== 'fail' && it.category !== f) return false;
+      if (f !== 'all' && f !== 'usable' && f !== 'fixed' && f !== 'fail' && it.category !== f) return false;
       if (!tokens.length) return true;
       var hay = DATA._hay[it.slug] || '';
       for (var i = 0; i < tokens.length; i++) {
