@@ -1,0 +1,6 @@
+# 每行一个模块来源：son.zhiaon.top 的 slug，或完整的模块链接
+# 在 GitHub 上编辑并提交本文件，Actions 会自动验证、修复并更新 fixed/ 成品
+applenewsbilingual
+vidhub-user-agent
+interface-info-normal
+interface-info-ncompact
