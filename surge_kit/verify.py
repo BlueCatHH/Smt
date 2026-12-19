@@ -100,6 +100,25 @@ def arg_values(text: str):
     return vals
 
 
+# 加密 DNS 服务器的 Host 映射（只允许这些主机名做 IPv6 清理检查）
+DOH_HOSTS = {
+    "dns.alidns.com", "dns.google", "dns64.dns.google", "cloudflare-dns.com",
+    "1dot1dot1dot1.cloudflare-dns.com", "one.one.one.one", "doh.pub", "dot.pub",
+    "doh.360.cn", "dot.360.cn", "dns.twnic.tw", "ordns.he.net", "dns.quad9.net",
+    "doh.dns.apple.com",
+}
+_IPV4_RE = re.compile(r"^(?:\d{1,3}\.){3}\d{1,3}$")
+_IPV6_RE = re.compile(r"^(?=[0-9a-fA-F:]*:[0-9a-fA-F:]*:)[0-9a-fA-F:]+$")
+
+
+def host_ip_split(value: str):
+    """拆分 Host 行等号右侧的地址与 // 注释，返回 (地址列表, 注释)"""
+    body = value.split("//", 1)
+    addrs = [a.strip() for a in body[0].split(",") if a.strip()]
+    comment = body[1] if len(body) > 1 else None
+    return addrs, comment
+
+
 # 参数名允许中文、字母、数字、下划线、连字符
 _NAME = r"[A-Za-z_\u4e00-\u9fff][A-Za-z0-9_\-\u4e00-\u9fff]*"
 
@@ -163,16 +182,41 @@ def check(text: str):
     # 4) [Script] 行格式
     _, secs = split_sections(text)
     for name, lines in secs:
-        if name.strip().lower() != "script":
-            continue
-        for ln in lines:
-            s = ln.strip()
-            if not s or s.startswith("#") or "=" not in s:
-                continue
-            norm = re.sub(r"\s*=\s*", "=", s)
-            # Surge 官方文档：脚本行不写 type= 时默认按 generic（手动脚本）处理，属于合法写法
-            if "script-path=" not in norm:
-                issues.append(Issue("ERROR", "SCRIPT_LINE_INVALID", "脚本行缺少 script-path=: " + s[:80]))
+        sec = name.strip().lower()
+        if sec == "script":
+            for ln in lines:
+                s = ln.strip()
+                if not s or s.startswith("#") or "=" not in s:
+                    continue
+                norm = re.sub(r"\s*=\s*", "=", s)
+                # Surge 官方文档：脚本行不写 type= 时默认按 generic（手动脚本）处理，属于合法写法
+                if "script-path=" not in norm:
+                    issues.append(Issue("ERROR", "SCRIPT_LINE_INVALID", "脚本行缺少 script-path=: " + s[:80]))
+        elif sec == "url rewrite":
+            # Loon 的 url request-header / url response-header 写在 [URL Rewrite] 里，Surge 整份模块会拒绝加载
+            for ln in lines:
+                s = ln.strip()
+                if not s or s.startswith("#"):
+                    continue
+                if re.search(r"(?i)\surl\s+(?:request|response)-header\b", s):
+                    issues.append(Issue("ERROR", "LOON_URL_HEADER",
+                                        "URL Rewrite 中存在 Loon 写法 url request-header/response-header，Surge 不支持（应移到 [Header Rewrite]）"))
+        elif sec == "host":
+            # DoH 服务器主机映射同时写了 IPv4 + IPv6，在无 IPv6 的网络会反复 No route to host
+            for ln in lines:
+                s = ln.strip()
+                if not s or s.startswith("#") or "=" not in s:
+                    continue
+                key, val = s.split("=", 1)
+                key = key.strip()
+                if key not in DOH_HOSTS:
+                    continue
+                addrs, _comment = host_ip_split(val)
+                v4 = [a for a in addrs if _IPV4_RE.match(a)]
+                v6 = [a for a in addrs if _IPV6_RE.match(a)]
+                if v4 and v6:
+                    issues.append(Issue("ERROR", "DOH_HOST_IPV6",
+                                        "DoH 主机 %s 的 Host 映射同时含 IPv4 与 IPv6，无 IPv6 网络会触发 No route to host" % key))
 
     # 去重保序
     seen, out = set(), []

@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-19 15:45",
+ "checked_at": "2026-12-19 16:21",
  "total": 1903,
- "ok": 1891,
+ "ok": 1886,
  "modules": {
   "wps-checkin-2": [
    "WPS签到",
@@ -7736,6 +7736,54 @@
    "path": "fixed/auto/needs-manual/all-in-one-2-x.sgmodule"
   },
   {
+   "slug": "adblock4limbo",
+   "name": "毒奶特供(2026年12月01日更新)",
+   "author": "elnfnoosm",
+   "source": "https://son.zhiaon.top/m/adblock4limbo.sgmodule",
+   "original_errors": [
+    "LOON_URL_HEADER"
+   ],
+   "changes": [
+    "Loon url request-header/response-header -> Surge [Header Rewrite]（1 条）"
+   ],
+   "status": "FIXED",
+   "errors": [],
+   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/adblock4limbo.fixed.sgmodule",
+   "path": "fixed/auto/adblock4limbo.fixed.sgmodule"
+  },
+  {
+   "slug": "dns-2",
+   "name": "🍟 Fries: 🌐 DNS enhanced",
+   "author": "VirgilClyne",
+   "source": "https://son.zhiaon.top/m/dns-2.sgmodule",
+   "original_errors": [
+    "DOH_HOST_IPV6"
+   ],
+   "changes": [
+    "DoH Host 映射移除 IPv6 地址（dns.google, cloudflare-dns.com, 1dot1dot1dot1.cloudflare-dns.com, one.one.one.one, dns.alidns.com, dns.twnic.tw, ordns.he.net）"
+   ],
+   "status": "FIXED",
+   "errors": [],
+   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/dns-2.fixed.sgmodule",
+   "path": "fixed/auto/dns-2.fixed.sgmodule"
+  },
+  {
+   "slug": "dns-beta",
+   "name": "🍟 Fries: 🌐 DNS enhanced β",
+   "author": "VirgilClyne",
+   "source": "https://son.zhiaon.top/m/dns-beta.sgmodule",
+   "original_errors": [
+    "DOH_HOST_IPV6"
+   ],
+   "changes": [
+    "DoH Host 映射移除 IPv6 地址（dns.google, cloudflare-dns.com, 1dot1dot1dot1.cloudflare-dns.com, one.one.one.one, dns.alidns.com, dns.twnic.tw, ordns.he.net）"
+   ],
+   "status": "FIXED",
+   "errors": [],
+   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/dns-beta.fixed.sgmodule",
+   "path": "fixed/auto/dns-beta.fixed.sgmodule"
+  },
+  {
    "slug": "appremoveads",
    "name": "AppRemoveAds",
    "author": "gys619",
@@ -7753,6 +7801,38 @@
    ],
    "install_url": "",
    "path": "fixed/auto/needs-manual/appremoveads.sgmodule"
+  },
+  {
+   "slug": "local-dns-mapping",
+   "name": "[Sukka] Local DNS Mapping",
+   "author": "BlackSpacee",
+   "source": "https://son.zhiaon.top/m/local-dns-mapping.sgmodule",
+   "original_errors": [
+    "DOH_HOST_IPV6"
+   ],
+   "changes": [
+    "DoH Host 映射移除 IPv6 地址（dns.alidns.com）"
+   ],
+   "status": "FIXED",
+   "errors": [],
+   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/local-dns-mapping.fixed.sgmodule",
+   "path": "fixed/auto/local-dns-mapping.fixed.sgmodule"
+  },
+  {
+   "slug": "generalsettings",
+   "name": "GeneralSettings",
+   "author": "gys619",
+   "source": "https://son.zhiaon.top/m/generalsettings.sgmodule",
+   "original_errors": [
+    "DOH_HOST_IPV6"
+   ],
+   "changes": [
+    "DoH Host 映射移除 IPv6 地址（dns.google, cloudflare-dns.com, 1dot1dot1dot1.cloudflare-dns.com, one.one.one.one, dns.alidns.com, dns.twnic.tw, ordns.he.net）"
+   ],
+   "status": "FIXED",
+   "errors": [],
+   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/generalsettings.fixed.sgmodule",
+   "path": "fixed/auto/generalsettings.fixed.sgmodule"
   },
   {
    "slug": "vidhub-user-agent",

@@ -21,7 +21,8 @@ import re
 import sys
 
 from surge_kit import convert as to_surge
-from surge_kit.verify import check, declared_args, load_text
+from surge_kit.verify import (DOH_HOSTS, _IPV4_RE, _IPV6_RE, check, declared_args,
+                              host_ip_split, load_text)
 
 SON_BASE = "https://son.zhiaon.top/m/%s.sgmodule"
 _PLACEHOLDER = re.compile(r"\{\{\{[^{}]*\}\}\}")
@@ -176,6 +177,102 @@ def repair_params(text: str):
     return new_text, changes
 
 
+_LOON_HDR = re.compile(
+    r"^(?P<pat>.+?)\s+url\s+(?P<dir>request|response)-header\b.*?"
+    r"\b(?:request|response)-header\s+\$\d+(?P<hdr>[A-Za-z0-9-]+):\s*(?P<val>.*?)\$\d+\s*$"
+)
+
+
+def fix_loon_url_header(text: str):
+    """把 [URL Rewrite] 里 Loon 的 url request-header/response-header 行搬到 [Header Rewrite]"""
+    lines = text.splitlines()
+    sec = None
+    out, moved, dropped = [], [], 0
+    for ln in lines:
+        m = re.match(r"^\s*\[([^\]]+)\]\s*$", ln)
+        if m:
+            sec = m.group(1).strip().lower()
+            out.append(ln)
+            continue
+        if sec == "url rewrite" and not ln.lstrip().startswith("#") and re.search(
+                r"(?i)\surl\s+(?:request|response)-header\b", ln):
+            mm = _LOON_HDR.match(ln.strip())
+            if mm:
+                moved.append("http-%s %s header-replace %s %s" % (
+                    mm.group("dir"), mm.group("pat"), mm.group("hdr"), mm.group("val")))
+            else:
+                dropped += 1
+            continue
+        out.append(ln)
+
+    changes = []
+    if moved:
+        changes.append("Loon url request-header/response-header -> Surge [Header Rewrite]（%d 条）" % len(moved))
+    if dropped:
+        changes.append("删除无法转换的 Loon 头部重写行（%d 条）" % dropped)
+    if not (moved or dropped):
+        return text, changes
+
+    # 插入到 [Header Rewrite] 段末尾；没有该段就新建，放在 [Script]/[MITM] 之前
+    idx = None
+    for i, ln in enumerate(out):
+        if re.match(r"^\s*\[Header Rewrite\]\s*$", ln, re.I):
+            idx = i
+            break
+    if idx is not None:
+        end = len(out)
+        for j in range(idx + 1, len(out)):
+            if re.match(r"^\s*\[[^\]]+\]\s*$", out[j]):
+                end = j
+                break
+        # 跳过段尾空行，插在最后一个非空行后
+        while end > idx + 1 and not out[end - 1].strip():
+            end -= 1
+        out[end:end] = moved
+    else:
+        ins = len(out)
+        for j, ln in enumerate(out):
+            if re.match(r"^\s*\[(Script|MITM)\]\s*$", ln, re.I):
+                ins = j
+                break
+        block = ["", "[Header Rewrite]"] + moved
+        out[ins:ins] = block
+    return "\n".join(out) + ("\n" if text.endswith("\n") else ""), changes
+
+
+def fix_doh_host_ipv6(text: str):
+    """移除 DoH 服务器 Host 映射里的 IPv6 地址（保留 IPv4），避免无 IPv6 网络反复 No route to host"""
+    lines = text.splitlines()
+    sec = None
+    changed_hosts = []
+    out = []
+    for ln in lines:
+        m = re.match(r"^\s*\[([^\]]+)\]\s*$", ln)
+        if m:
+            sec = m.group(1).strip().lower()
+            out.append(ln)
+            continue
+        if sec == "host" and not ln.lstrip().startswith("#") and "=" in ln:
+            key, val = ln.split("=", 1)
+            k = key.strip()
+            if k in DOH_HOSTS:
+                addrs, comment = host_ip_split(val)
+                v4 = [a for a in addrs if _IPV4_RE.match(a)]
+                v6 = [a for a in addrs if _IPV6_RE.match(a)]
+                if v4 and v6:
+                    new_val = " " + ", ".join(v4)
+                    if comment is not None:
+                        new_val += " // " + comment.strip()
+                    out.append("%s=%s" % (key, new_val))
+                    changed_hosts.append(k)
+                    continue
+        out.append(ln)
+    changes = []
+    if changed_hosts:
+        changes.append("DoH Host 映射移除 IPv6 地址（%s）" % ", ".join(changed_hosts))
+    return "\n".join(out) + ("\n" if text.endswith("\n") else ""), changes
+
+
 def process(text: str):
     """返回 (修复后的文本, 改动说明列表, 原始issues, 修复后issues)"""
     issues0 = check(text)
@@ -187,6 +284,13 @@ def process(text: str):
         if conv != text:
             text = conv
             changes.append("Loon/QuanX -> Surge 结构转换")
+
+    if any(i.code == "LOON_URL_HEADER" for i in issues0):
+        text, ch = fix_loon_url_header(text)
+        changes.extend(ch)
+    if any(i.code == "DOH_HOST_IPV6" for i in issues0):
+        text, ch = fix_doh_host_ipv6(text)
+        changes.extend(ch)
 
     text, ch = repair_params(text)
     changes.extend(ch)
