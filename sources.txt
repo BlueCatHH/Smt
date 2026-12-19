@@ -4,3 +4,4 @@ applenewsbilingual
 vidhub-user-agent
 interface-info-normal
 interface-info-ncompact
+https://son.zhiaon.top/m/taobao-2.sgmodule
