@@ -7,11 +7,11 @@
    "{{译文样式}} -> {{{译文样式}}}"
   ],
   "errors": [],
-  "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/applenewsbilingual.fixed.sgmodule",
+  "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/applenewsbilingual.fixed.sgmodule",
   "path": "fixed/applenewsbilingual.fixed.sgmodule",
   "source": "applenewsbilingual",
   "status": "FIXED",
-  "updated_at": "2026-12-19 06:30"
+  "updated_at": "2026-12-19 06:31"
  },
  "interface-info-ncompact": {
   "changes": [
@@ -20,11 +20,11 @@
    "STYLE=ncompact -> STYLE={{{STYLE}}}"
   ],
   "errors": [],
-  "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/interface-info-ncompact.fixed.sgmodule",
+  "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/interface-info-ncompact.fixed.sgmodule",
   "path": "fixed/interface-info-ncompact.fixed.sgmodule",
   "source": "interface-info-ncompact",
   "status": "FIXED",
-  "updated_at": "2026-12-19 06:30"
+  "updated_at": "2026-12-19 06:31"
  },
  "interface-info-normal": {
   "changes": [
@@ -33,11 +33,11 @@
    "STYLE=normal -> STYLE={{{STYLE}}}"
   ],
   "errors": [],
-  "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/interface-info-normal.fixed.sgmodule",
+  "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/interface-info-normal.fixed.sgmodule",
   "path": "fixed/interface-info-normal.fixed.sgmodule",
   "source": "interface-info-normal",
   "status": "FIXED",
-  "updated_at": "2026-12-19 06:30"
+  "updated_at": "2026-12-19 06:31"
  },
  "vidhub-user-agent": {
   "changes": [
@@ -45,10 +45,10 @@
    "{{{name}}} -> {{{添加hostname}}}（默认值匹配参数名）"
   ],
   "errors": [],
-  "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/vidhub-user-agent.fixed.sgmodule",
+  "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/vidhub-user-agent.fixed.sgmodule",
   "path": "fixed/vidhub-user-agent.fixed.sgmodule",
   "source": "vidhub-user-agent",
   "status": "FIXED",
-  "updated_at": "2026-12-19 06:30"
+  "updated_at": "2026-12-19 06:31"
  }
 }
