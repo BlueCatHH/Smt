@@ -1,0 +1,54 @@
+{
+ "applenewsbilingual": {
+  "changes": [
+   "{{繁体中文}} -> {{{繁体中文}}}",
+   "{{翻译引擎}} -> {{{翻译引擎}}}",
+   "{{翻译出口策略}} -> {{{翻译出口策略}}}",
+   "{{译文样式}} -> {{{译文样式}}}"
+  ],
+  "errors": [],
+  "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/applenewsbilingual.fixed.sgmodule",
+  "path": "fixed/applenewsbilingual.fixed.sgmodule",
+  "source": "applenewsbilingual",
+  "status": "FIXED",
+  "updated_at": "2026-12-19 06:30"
+ },
+ "interface-info-ncompact": {
+  "changes": [
+   "icon=wifi.router -> icon={{{ICON}}}",
+   "icon-color=#6699FF -> icon-color={{{ICON-COLOR}}}",
+   "STYLE=ncompact -> STYLE={{{STYLE}}}"
+  ],
+  "errors": [],
+  "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/interface-info-ncompact.fixed.sgmodule",
+  "path": "fixed/interface-info-ncompact.fixed.sgmodule",
+  "source": "interface-info-ncompact",
+  "status": "FIXED",
+  "updated_at": "2026-12-19 06:30"
+ },
+ "interface-info-normal": {
+  "changes": [
+   "icon=wifi.router -> icon={{{ICON}}}",
+   "icon-color=#6699FF -> icon-color={{{ICON-COLOR}}}",
+   "STYLE=normal -> STYLE={{{STYLE}}}"
+  ],
+  "errors": [],
+  "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/interface-info-normal.fixed.sgmodule",
+  "path": "fixed/interface-info-normal.fixed.sgmodule",
+  "source": "interface-info-normal",
+  "status": "FIXED",
+  "updated_at": "2026-12-19 06:30"
+ },
+ "vidhub-user-agent": {
+  "changes": [
+   "{{{https://}}} -> {{{添加URL正则}}}（默认值匹配参数名）",
+   "{{{name}}} -> {{{添加hostname}}}（默认值匹配参数名）"
+  ],
+  "errors": [],
+  "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/vidhub-user-agent.fixed.sgmodule",
+  "path": "fixed/vidhub-user-agent.fixed.sgmodule",
+  "source": "vidhub-user-agent",
+  "status": "FIXED",
+  "updated_at": "2026-12-19 06:30"
+ }
+}
