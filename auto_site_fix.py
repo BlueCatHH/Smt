@@ -103,7 +103,8 @@ def esc(s: str) -> str:
 
 
 def run(index, mods_dir: str, out_dir: str, base_url: str):
-    now = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
+    # GitHub runner 是 UTC；页面和 INDEX 面向北京时间，统一按 UTC+8 记录
+    now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M")
     base = base_url.rstrip("/")
     out_base = os.path.basename(os.path.normpath(out_dir)) or "auto"
     # 输出链接前缀要包含 out_dir 相对仓库根的路径（如 fixed/auto）
@@ -113,8 +114,10 @@ def run(index, mods_dir: str, out_dir: str, base_url: str):
 
     problems = []
     ok = 0
+    modules = {}
     for m in index:
         slug = m["slug"]
+        modules[slug] = [m.get("name") or slug, author_of(m)]
         p = os.path.join(mods_dir, slug + ".sgmodule")
         try:
             text = open(p, encoding="utf-8", errors="replace").read()
@@ -213,7 +216,7 @@ def run(index, mods_dir: str, out_dir: str, base_url: str):
         f.write("\n".join(L) + "\n")
     with open(os.path.join(out_dir, "status.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump({"checked_at": now, "total": len(index), "ok": ok,
-                   "problems": problems}, f, ensure_ascii=False, indent=1)
+                   "modules": modules, "problems": problems}, f, ensure_ascii=False, indent=1)
         f.write("\n")
     return {
         "total": len(index), "ok": ok, "problems": len(problems),

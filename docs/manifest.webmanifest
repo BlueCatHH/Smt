@@ -1,0 +1,15 @@
+{
+  "name": "装模块 · Surge / Egern 一键安装",
+  "short_name": "装模块",
+  "description": "粘贴 son.zhiaon.top 模块链接，自动匹配每日体检与修复结果，一键唤起 Surge / Egern 安装。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f6fa",
+  "theme_color": "#0b6bcb",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

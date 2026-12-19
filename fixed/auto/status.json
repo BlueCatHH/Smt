@@ -1,7 +1,6005 @@
 {
- "checked_at": "2026-12-19 06:43",
+ "checked_at": "2026-12-19 14:43",
  "total": 1499,
  "ok": 1485,
+ "modules": {
+  "xiaocanpure": [
+   "Hey小蚕霸王餐！",
+   "Hey-sayiwanna"
+  ],
+  "nodeseek-checkin": [
+   "NodeSeek签到",
+   "zhiaon"
+  ],
+  "xianyupure": [
+   "Hey闲鱼！",
+   "Hey-sayiwanna"
+  ],
+  "tencentvideohd-ipad": [
+   "Hey腾讯视频HD！",
+   "Hey-sayiwanna"
+  ],
+  "tencentvideoadblock": [
+   "Hey腾讯视频！",
+   "Hey-sayiwanna"
+  ],
+  "appledirect": [
+   "Hey苹果直连！",
+   "Hey-sayiwanna"
+  ],
+  "applenewsbilingual": [
+   "Hey News！",
+   "Hey-sayiwanna"
+  ],
+  "po0-firewall-offset": [
+   "po0 防火墙自动加白",
+   "reallinzc"
+  ],
+  "taobaoglobal": [
+   "Hey淘宝Global！",
+   "Hey-sayiwanna"
+  ],
+  "taobaoflashpure-2": [
+   "Hey淘宝闪购！",
+   "Hey-sayiwanna"
+  ],
+  "gongkaoleidapure": [
+   "Hey公考雷达！",
+   "Hey-sayiwanna"
+  ],
+  "pddpure": [
+   "Hey拼多多！",
+   "Hey-sayiwanna"
+  ],
+  "jdpure": [
+   "Hey京东！",
+   "Hey-sayiwanna"
+  ],
+  "siri-llm": [
+   "Siri 大模型",
+   "baby"
+  ],
+  "weibopure": [
+   "Hey微博！",
+   "Hey-sayiwanna"
+  ],
+  "amappure": [
+   "Hey高德地图！",
+   "Hey-sayiwanna"
+  ],
+  "zhangshangjingcai": [
+   "掌上京彩",
+   "奶思"
+  ],
+  "xwebads": [
+   "X(Twitter)网页版去广告",
+   "奶思"
+  ],
+  "quanminshenghuo": [
+   "全民生活",
+   "奶思"
+  ],
+  "thunder": [
+   "迅雷",
+   "奶思"
+  ],
+  "weibo-4": [
+   "微博去广告&净化",
+   "奶思"
+  ],
+  "midu": [
+   "米读",
+   "奶思"
+  ],
+  "miyoushe": [
+   "米游社",
+   "奶思"
+  ],
+  "leke": [
+   "乐刻",
+   "奶思"
+  ],
+  "affiliatemarketing": [
+   "广告联盟",
+   "奶思"
+  ],
+  "benlaishenghuo": [
+   "本来生活",
+   "奶思"
+  ],
+  "gaodingdesign": [
+   "稿定设计",
+   "奶思"
+  ],
+  "iringo-tv": [
+   " iRingo: 📺 TVKit",
+   "VirgilClyne"
+  ],
+  "dualsubs-spotify": [
+   "🍿️ DualSubs: 🎵 Spotify",
+   "VirgilClyne"
+  ],
+  "dualsubs-netflix": [
+   "🍿️ DualSubs: 🇳 Netflix",
+   "VirgilClyne"
+  ],
+  "dualsubs-universal": [
+   "🍿️ DualSubs: 🔣 Universal",
+   "VirgilClyne"
+  ],
+  "dualsubs-youtube": [
+   "🍿️ DualSubs: ▶️ YouTube",
+   "VirgilClyne"
+  ],
+  "bili-checkin": [
+   "B站签到",
+   "zhiaon"
+  ],
+  "chatgpt-status-panel": [
+   "ChatGPT 状态面板",
+   "zhiaon"
+  ],
+  "neteasecloudmusic": [
+   "网易云音乐",
+   "奶思"
+  ],
+  "caiyunweather": [
+   "彩云天气",
+   "奶思"
+  ],
+  "tg-client-jump": [
+   "TG链接跳转客户端",
+   "zhiaon"
+  ],
+  "zuoyebang": [
+   "作业帮",
+   "奶思"
+  ],
+  "ireader": [
+   "掌阅",
+   "奶思"
+  ],
+  "ziru": [
+   "自如",
+   "奶思"
+  ],
+  "zuiyou": [
+   "最右",
+   "奶思"
+  ],
+  "zhuijudaren": [
+   "追剧达人",
+   "奶思"
+  ],
+  "zhuishushenqi": [
+   "追书神器",
+   "奶思"
+  ],
+  "zhuzheer": [
+   "住这儿",
+   "奶思"
+  ],
+  "zhuanzhuan": [
+   "转转",
+   "奶思"
+  ],
+  "zhongguancun": [
+   "中关村",
+   "奶思"
+  ],
+  "zhubajie": [
+   "猪八戒",
+   "奶思"
+  ],
+  "zhongyouyoutu": [
+   "中油优途",
+   "奶思"
+  ],
+  "zhongyuonline": [
+   "中羽在线",
+   "奶思"
+  ],
+  "zhongtongexpress": [
+   "中通快递",
+   "奶思"
+  ],
+  "zhongyouhaokeestation": [
+   "中油好客e站小程序",
+   "奶思"
+  ],
+  "zhongbangbank": [
+   "众邦银行",
+   "奶思"
+  ],
+  "zhonghuawannianli": [
+   "中华万年历",
+   "奶思"
+  ],
+  "zhixingapp": [
+   "智行APP",
+   "奶思"
+  ],
+  "zhihu-2": [
+   "知乎",
+   "奶思"
+  ],
+  "zhidiantianxia": [
+   "指点天下",
+   "奶思"
+  ],
+  "zhigongpuhui": [
+   "职工普惠",
+   "奶思"
+  ],
+  "zhenghaoban": [
+   "郑好办",
+   "奶思"
+  ],
+  "zhengqizhushou": [
+   "正气助手",
+   "奶思"
+  ],
+  "zheliban": [
+   "浙里办",
+   "奶思"
+  ],
+  "zhenbuka": [
+   "真不卡",
+   "奶思"
+  ],
+  "zhaocaimaozhipin": [
+   "招财猫直聘",
+   "奶思"
+  ],
+  "zhangshanglucheng": [
+   "掌上鹿城",
+   "奶思"
+  ],
+  "zhangshangshenghuo": [
+   "掌上生活",
+   "奶思"
+  ],
+  "zhangshanglol": [
+   "掌上英雄联盟",
+   "奶思"
+  ],
+  "zhangshangdaojucheng": [
+   "掌上道具城",
+   "奶思"
+  ],
+  "zhangshanggongjiao": [
+   "掌上公交",
+   "奶思"
+  ],
+  "zol": [
+   "中关村在线",
+   "奶思"
+  ],
+  "zhanglecaifutong": [
+   "涨乐财富通",
+   "奶思"
+  ],
+  "pinganchina": [
+   "中国平安",
+   "奶思"
+  ],
+  "zakernews": [
+   "ZAKER新闻",
+   "奶思"
+  ],
+  "picc": [
+   "中国人保",
+   "奶思"
+  ],
+  "chinaunicom": [
+   "中国联通",
+   "奶思"
+  ],
+  "chinaweathernetwork": [
+   "中国天气网小程序",
+   "奶思"
+  ],
+  "chinamobileclouddrive": [
+   "中国移动云盘",
+   "奶思"
+  ],
+  "chinatelecom": [
+   "中国电信",
+   "奶思"
+  ],
+  "chinamobile": [
+   "中国移动",
+   "奶思"
+  ],
+  "chinamerchantsbank": [
+   "招商银行",
+   "奶思"
+  ],
+  "chinamerchantssecurities": [
+   "招商证券",
+   "奶思"
+  ],
+  "chinadaily": [
+   "中国日报",
+   "奶思"
+  ],
+  "chinalifeinsurance": [
+   "中国人寿",
+   "奶思"
+  ],
+  "chinaciticbank": [
+   "中信银行",
+   "奶思"
+  ],
+  "chinacom": [
+   "中华网",
+   "奶思"
+  ],
+  "chinabroadcastingnetwork": [
+   "中国广电",
+   "奶思"
+  ],
+  "cnki": [
+   "中国知网",
+   "奶思"
+  ],
+  "bankofchina": [
+   "中国银行",
+   "奶思"
+  ],
+  "bytedance": [
+   "字节跳动",
+   "奶思"
+  ],
+  "boc-binfenshenghuo": [
+   "中国银行 缤纷生活",
+   "奶思"
+  ],
+  "boc-crossbordergo": [
+   "中银跨境GO",
+   "奶思"
+  ],
+  "airchina": [
+   "中国国际航空",
+   "奶思"
+  ],
+  "yunmai": [
+   "云麦",
+   "奶思"
+  ],
+  "yunzhijia": [
+   "云之家",
+   "奶思"
+  ],
+  "yunbaobaobigdata": [
+   "云宝宝大数据",
+   "奶思"
+  ],
+  "yunkuaichong": [
+   "云快充",
+   "奶思"
+  ],
+  "yuanfudao": [
+   "猿辅导",
+   "奶思"
+  ],
+  "yuanjunetwork": [
+   "元聚网络（漫画岛，追书神器，甜瓜小说）",
+   "奶思"
+  ],
+  "yoyiinteractive": [
+   "悠易互通",
+   "奶思"
+  ],
+  "yuxueyuan": [
+   "育学园",
+   "奶思"
+  ],
+  "youmi": [
+   "有米",
+   "奶思"
+  ],
+  "youxun": [
+   "游迅网",
+   "奶思"
+  ],
+  "youku": [
+   "优酷",
+   "奶思"
+  ],
+  "youxiapp": [
+   "悠洗APP",
+   "奶思"
+  ],
+  "youtube-3": [
+   "Youtube (Music) Enhance",
+   "奶思"
+  ],
+  "youshu": [
+   "优书",
+   "奶思"
+  ],
+  "youtureading": [
+   "有兔阅读(米兔)",
+   "奶思"
+  ],
+  "yonghui": [
+   "永辉",
+   "奶思"
+  ],
+  "youlinyouke": [
+   "友邻优课",
+   "奶思"
+  ],
+  "yinyuetai": [
+   "音悦Tai",
+   "奶思"
+  ],
+  "yonganxing": [
+   "永安行",
+   "奶思"
+  ],
+  "yingbaosecurities": [
+   "盈宝证券",
+   "奶思"
+  ],
+  "yinglizhitou": [
+   "盈立智投",
+   "奶思"
+  ],
+  "yinshengtong": [
+   "银盛通",
+   "奶思"
+  ],
+  "yinshengxiaoymanager": [
+   "银盛小Y管家",
+   "奶思"
+  ],
+  "yiche": [
+   "易车",
+   "奶思"
+  ],
+  "yidiannews": [
+   "一点资讯",
+   "奶思"
+  ],
+  "yizhifu": [
+   "翼支付",
+   "奶思"
+  ],
+  "yicha": [
+   "易查",
+   "奶思"
+  ],
+  "yitao": [
+   "一淘",
+   "奶思"
+  ],
+  "yixiaoyuan": [
+   "易校园",
+   "奶思"
+  ],
+  "yikealbum": [
+   "一刻相册",
+   "奶思"
+  ],
+  "yiqikaojiaoshi": [
+   "一起考教师",
+   "奶思"
+  ],
+  "yikaobang": [
+   "医考帮",
+   "奶思"
+  ],
+  "yihaodian": [
+   "一号店",
+   "奶思"
+  ],
+  "yijiejiayou": [
+   "易捷加油",
+   "奶思"
+  ],
+  "yahoo": [
+   "Yahoo",
+   "奶思"
+  ],
+  "yaoyingmedical": [
+   "曜影医疗",
+   "奶思"
+  ],
+  "yyliveplatform": [
+   "YY直播平台",
+   "奶思"
+  ],
+  "yanaifei": [
+   "鸭奈飞",
+   "奶思"
+  ],
+  "uusee": [
+   "悠视网",
+   "奶思"
+  ],
+  "unionpaycloudpay": [
+   "云闪付",
+   "奶思"
+  ],
+  "psbc": [
+   "邮储银行",
+   "奶思"
+  ],
+  "u9game": [
+   "游久网",
+   "奶思"
+  ],
+  "gamersky": [
+   "游民星空",
+   "奶思"
+  ],
+  "inkelive": [
+   "映客直播",
+   "奶思"
+  ],
+  "fawvw": [
+   "一汽大众",
+   "奶思"
+  ],
+  "gametime": [
+   "游戏时光",
+   "奶思"
+  ],
+  "evernote": [
+   "印象笔记",
+   "奶思"
+  ],
+  "ezviz": [
+   "萤石",
+   "奶思"
+  ],
+  "elong": [
+   "艺龙",
+   "奶思"
+  ],
+  "elongtravel": [
+   "艺龙旅行网",
+   "奶思"
+  ],
+  "cctv": [
+   "央视网",
+   "奶思"
+  ],
+  "cctvvideo": [
+   "央视频",
+   "奶思"
+  ],
+  "atoursplash": [
+   "亚朵开屏",
+   "奶思"
+  ],
+  "cbox": [
+   "央视影音 (CBox)",
+   "奶思"
+  ],
+  "aia": [
+   "友邦",
+   "奶思"
+  ],
+  "asiainfotechnology": [
+   "亚信科技",
+   "奶思"
+  ],
+  "iflytek": [
+   "讯飞",
+   "奶思"
+  ],
+  "iflytekinputmethod": [
+   "讯飞输入法",
+   "奶思"
+  ],
+  "xunyouaccelerator": [
+   "迅游加速器",
+   "奶思"
+  ],
+  "xueqiu": [
+   "雪球",
+   "奶思"
+  ],
+  "xunyiwenyao": [
+   "寻医问药",
+   "奶思"
+  ],
+  "xinmin": [
+   "新民网",
+   "奶思"
+  ],
+  "xiongmaolive": [
+   "熊猫直播",
+   "奶思"
+  ],
+  "xingyesecurities": [
+   "兴业证券",
+   "奶思"
+  ],
+  "xinhuanet": [
+   "新华网",
+   "奶思"
+  ],
+  "xingcaifu": [
+   "星财富",
+   "奶思"
+  ],
+  "xinghuoenglish": [
+   "星火英语",
+   "奶思"
+  ],
+  "xinpianchang": [
+   "新片场",
+   "奶思"
+  ],
+  "xinyueclub": [
+   "心悦俱乐部",
+   "奶思"
+  ],
+  "xiaomiyoupin": [
+   "小米有品",
+   "奶思"
+  ],
+  "ximalaya-2": [
+   "喜马拉雅",
+   "奶思"
+  ],
+  "xiaomiprint": [
+   "小米打印",
+   "奶思"
+  ],
+  "xiaomisports": [
+   "小米运动",
+   "奶思"
+  ],
+  "xiaomimall": [
+   "小米商城",
+   "奶思"
+  ],
+  "xiaomi": [
+   "小米",
+   "奶思"
+  ],
+  "xiaomifinance": [
+   "小米金融",
+   "奶思"
+  ],
+  "xiaoyuzhou": [
+   "小宇宙",
+   "奶思"
+  ],
+  "xiaohongshu": [
+   "小红书",
+   "奶思"
+  ],
+  "xiaoyi": [
+   "小艺",
+   "奶思"
+  ],
+  "xiaoxiongart": [
+   "小熊艺术",
+   "奶思"
+  ],
+  "xiaoxiongintercept": [
+   "小熊拦截",
+   "奶思"
+  ],
+  "xiaoxiaoyingshi": [
+   "小小影视",
+   "奶思"
+  ],
+  "xiaoxiaoyouxuan": [
+   "晓晓优选",
+   "奶思"
+  ],
+  "xiaoxiangsupermarket": [
+   "小象超市",
+   "奶思"
+  ],
+  "xiaote": [
+   "小特 - 首选特斯拉中文社区",
+   "奶思"
+  ],
+  "xiaotuchongchong": [
+   "小兔充充",
+   "奶思"
+  ],
+  "xiaorongjia": [
+   "笑容加",
+   "奶思"
+  ],
+  "xiaoshuimian": [
+   "小睡眠",
+   "奶思"
+  ],
+  "xiaopeipet": [
+   "小佩宠物",
+   "奶思"
+  ],
+  "xiaomang": [
+   "小芒",
+   "奶思"
+  ],
+  "xiaoniu": [
+   "小牛",
+   "奶思"
+  ],
+  "xiaojutechnology": [
+   "小桔科技",
+   "奶思"
+  ],
+  "xiaolishenghuo": [
+   "小利生活",
+   "奶思"
+  ],
+  "xiaodianchongdian": [
+   "小电充电",
+   "奶思"
+  ],
+  "xiaohetuozhan": [
+   "小合拓展",
+   "奶思"
+  ],
+  "xiaobiusmarthome": [
+   "小Biu智家",
+   "奶思"
+  ],
+  "xiaocanbawangcan": [
+   "小蚕霸王餐",
+   "奶思"
+  ],
+  "xiaoaispeaker": [
+   "小爱音箱",
+   "奶思"
+  ],
+  "xiaobaistudyprinter": [
+   "小白学习打印机",
+   "奶思"
+  ],
+  "xiamimusic": [
+   "虾米音乐",
+   "奶思"
+  ],
+  "xianyu": [
+   "闲鱼",
+   "奶思"
+  ],
+  "xiamenairlines": [
+   "厦门航空",
+   "奶思"
+  ],
+  "xishiyan": [
+   "西施眼",
+   "奶思"
+  ],
+  "xiachufang": [
+   "下厨房",
+   "奶思"
+  ],
+  "xichuangzhu": [
+   "西窗烛",
+   "奶思"
+  ],
+  "xifananime": [
+   "稀饭动漫",
+   "奶思"
+  ],
+  "starway": [
+   "星途 starway",
+   "奶思"
+  ],
+  "sunflower": [
+   "向日葵",
+   "奶思"
+  ],
+  "sina": [
+   "新浪",
+   "奶思"
+  ],
+  "sinanews": [
+   "新浪新闻",
+   "奶思"
+  ],
+  "seewowhiteboard5": [
+   "希沃白板5",
+   "奶思"
+  ],
+  "hilton": [
+   "希尔顿",
+   "奶思"
+  ],
+  "industrialbank": [
+   "兴业银行",
+   "奶思"
+  ],
+  "bananaisafruit": [
+   "香蕉是一种水果",
+   "奶思"
+  ],
+  "ctrip": [
+   "携程",
+   "奶思"
+  ],
+  "wukongremotecontrol": [
+   "悟空遥控器",
+   "奶思"
+  ],
+  "wutacamera": [
+   "无他相机",
+   "奶思"
+  ],
+  "wostore": [
+   "Wostore (联通沃商店)",
+   "奶思"
+  ],
+  "winnipegstation": [
+   "温尼伯站",
+   "奶思"
+  ],
+  "woaikacommunitymanager": [
+   "我爱卡社区管家",
+   "奶思"
+  ],
+  "whalecloud": [
+   "Whale Cloud (鲸云)",
+   "奶思"
+  ],
+  "wifimasterkey": [
+   "WiFi万能钥匙",
+   "奶思"
+  ],
+  "weico": [
+   "Weico(微博客户端)",
+   "奶思"
+  ],
+  "weidian": [
+   "微店",
+   "奶思"
+  ],
+  "weiphone": [
+   "威锋",
+   "奶思"
+  ],
+  "wechatunlocklinkrestrict": [
+   "微信解除链接限制",
+   "奶思"
+  ],
+  "waps": [
+   "Waps（无线广告交易中心）",
+   "奶思"
+  ],
+  "wechatofficialaccount": [
+   "微信公众号",
+   "奶思"
+  ],
+  "wandoujia": [
+   "豌豆荚",
+   "奶思"
+  ],
+  "wangshangguowang": [
+   "网上国网",
+   "奶思"
+  ],
+  "wanciwang": [
+   "万词王",
+   "奶思"
+  ],
+  "wandacinema": [
+   "万达电影",
+   "奶思"
+  ],
+  "wps-3": [
+   "WPS",
+   "奶思"
+  ],
+  "waimaibawangcan": [
+   "歪麦霸王餐",
+   "奶思"
+  ],
+  "snailsleep": [
+   "蜗牛睡眠",
+   "奶思"
+  ],
+  "vipshop": [
+   "唯品会",
+   "奶思"
+  ],
+  "perfectworldesports": [
+   "完美世界电竞",
+   "奶思"
+  ],
+  "neteaseyanxuan": [
+   "网易严选",
+   "奶思"
+  ],
+  "neteaseyoudaodictionary": [
+   "网易有道词典",
+   "奶思"
+  ],
+  "neteasenews": [
+   "网易新闻",
+   "奶思"
+  ],
+  "neteasesnailreading": [
+   "网易蜗牛读书",
+   "奶思"
+  ],
+  "neteasemail": [
+   "网易邮箱",
+   "奶思"
+  ],
+  "neteasemoney": [
+   "网易有钱",
+   "奶思"
+  ],
+  "neteasedashen": [
+   "网易大神",
+   "奶思"
+  ],
+  "neteasekaola": [
+   "网易考拉",
+   "奶思"
+  ],
+  "netease": [
+   "网易",
+   "奶思"
+  ],
+  "vgtime": [
+   "vgTime",
+   "奶思"
+  ],
+  "vivomall": [
+   "VIVO商城",
+   "奶思"
+  ],
+  "vistakantianxia": [
+   "Vista看天下",
+   "奶思"
+  ],
+  "udnnews": [
+   "udn news",
+   "奶思"
+  ],
+  "vivo": [
+   "Vivo",
+   "奶思"
+  ],
+  "unityads": [
+   "Unity Ads",
+   "奶思"
+  ],
+  "urbanairship": [
+   "Urban Airship",
+   "奶思"
+  ],
+  "ucbrowser": [
+   "UC浏览器",
+   "奶思"
+  ],
+  "ujing": [
+   "U净",
+   "奶思"
+  ],
+  "top-widget": [
+   "Top Widgets",
+   "奶思"
+  ],
+  "twitter": [
+   "Twitter",
+   "奶思"
+  ],
+  "ifind": [
+   "同花顺",
+   "奶思"
+  ],
+  "turn": [
+   "Turn",
+   "奶思"
+  ],
+  "twitch": [
+   "Twitch",
+   "奶思"
+  ],
+  "tumblr": [
+   "Tumblr",
+   "奶思"
+  ],
+  "tuniu": [
+   "途牛",
+   "奶思"
+  ],
+  "tuilan": [
+   "推栏",
+   "奶思"
+  ],
+  "tujiahomestay": [
+   "途家民宿",
+   "奶思"
+  ],
+  "tubemax": [
+   "TubeMax",
+   "奶思"
+  ],
+  "tuhuautocare": [
+   "途虎养车",
+   "奶思"
+  ],
+  "tuanyou": [
+   "团油",
+   "奶思"
+  ],
+  "tongdun": [
+   "同盾",
+   "奶思"
+  ],
+  "truthsocial": [
+   "TruthSocial",
+   "奶思"
+  ],
+  "tmallgenie": [
+   "天猫精灵",
+   "奶思"
+  ],
+  "tongchengtravel": [
+   "同程旅行",
+   "奶思"
+  ],
+  "tianyiclouddrive": [
+   "天翼云盘",
+   "奶思"
+  ],
+  "tmallautocare": [
+   "天猫养车",
+   "奶思"
+  ],
+  "tiantiankankan": [
+   "天天看看",
+   "奶思"
+  ],
+  "tianxingfinance": [
+   "天星金融",
+   "奶思"
+  ],
+  "tianshen": [
+   "天神",
+   "奶思"
+  ],
+  "tiantianfund": [
+   "天天基金",
+   "奶思"
+  ],
+  "tianfutong": [
+   "天府通",
+   "奶思"
+  ],
+  "tianshanyuntv": [
+   "天山云TV",
+   "奶思"
+  ],
+  "tianfumobilebank": [
+   "天府手机银行",
+   "奶思"
+  ],
+  "tianfushiminyun": [
+   "天府市民云",
+   "奶思"
+  ],
+  "tianfubankminiprogram": [
+   "天府银行小程序",
+   "奶思"
+  ],
+  "tencentvideo": [
+   "腾讯视频",
+   "奶思"
+  ],
+  "tencentwisdom": [
+   "腾讯智慧",
+   "奶思"
+  ],
+  "tencentsports": [
+   "腾讯体育",
+   "奶思"
+  ],
+  "tencentnews": [
+   "腾讯新闻",
+   "奶思"
+  ],
+  "tencentridecode": [
+   "腾讯乘车码",
+   "奶思"
+  ],
+  "tencentmaps": [
+   "腾讯地图",
+   "奶思"
+  ],
+  "tencentmobilemanager": [
+   "腾讯手机管家",
+   "奶思"
+  ],
+  "tencentgames": [
+   "腾讯游戏",
+   "奶思"
+  ],
+  "tencentgamescommunity": [
+   "腾讯游戏社区",
+   "奶思"
+  ],
+  "tencent": [
+   "腾讯系",
+   "奶思"
+  ],
+  "tencentads": [
+   "腾讯广告",
+   "奶思"
+  ],
+  "taopiaopiao": [
+   "淘票票",
+   "奶思"
+  ],
+  "taptap": [
+   "TapTap",
+   "奶思"
+  ],
+  "taobao-2": [
+   "淘宝",
+   "奶思"
+  ],
+  "taotaoreading": [
+   "淘淘阅读",
+   "奶思"
+  ],
+  "taotaosou": [
+   "淘淘搜",
+   "奶思"
+  ],
+  "talkatone": [
+   "Talkatone",
+   "奶思"
+  ],
+  "tanwan": [
+   "Tanwan (贪玩)",
+   "奶思"
+  ],
+  "ttvoice": [
+   "TT语音",
+   "奶思"
+  ],
+  "tailingintelligent": [
+   "台铃智能",
+   "奶思"
+  ],
+  "pconlinetech": [
+   "太平洋知科技",
+   "奶思"
+  ],
+  "suning": [
+   "苏宁易购",
+   "奶思"
+  ],
+  "pconline": [
+   "太平洋电脑",
+   "奶思"
+  ],
+  "suzhoudao": [
+   "苏周到",
+   "奶思"
+  ],
+  "sudaxiaoyuanapp": [
+   "苏打校园APP",
+   "奶思"
+  ],
+  "suehang": [
+   "苏e行",
+   "奶思"
+  ],
+  "soudianchongdian": [
+   "搜电充电",
+   "奶思"
+  ],
+  "soul": [
+   "Soul",
+   "奶思"
+  ],
+  "sogouinput": [
+   "搜狗输入法",
+   "奶思"
+  ],
+  "sohu": [
+   "搜狐",
+   "奶思"
+  ],
+  "sogou": [
+   "搜狗",
+   "奶思"
+  ],
+  "sichuanairlines": [
+   "四川航空",
+   "奶思"
+  ],
+  "snapchat": [
+   "Snapchat",
+   "奶思"
+  ],
+  "shuzilm": [
+   "数盟 (Shuzilm)",
+   "奶思"
+  ],
+  "sijixianshangyingshi": [
+   "四季線上影視",
+   "奶思"
+  ],
+  "shouqianba": [
+   "收钱吧",
+   "奶思"
+  ],
+  "shuqinovel": [
+   "书旗小说",
+   "奶思"
+  ],
+  "shihuo": [
+   "识货",
+   "奶思"
+  ],
+  "shouqiyueche": [
+   "首汽约车",
+   "奶思"
+  ],
+  "shengqugames": [
+   "盛趣游戏",
+   "奶思"
+  ],
+  "shengshenghuitouche": [
+   "省省回头车",
+   "奶思"
+  ],
+  "shenma": [
+   "神马",
+   "奶思"
+  ],
+  "shenzhouauto": [
+   "神舟汽车",
+   "奶思"
+  ],
+  "shaoshupai": [
+   "少数派",
+   "奶思"
+  ],
+  "shanmeng": [
+   "闪萌",
+   "奶思"
+  ],
+  "shanxianyixia": [
+   "闪现一下",
+   "奶思"
+  ],
+  "sape": [
+   "Sape",
+   "奶思"
+  ],
+  "shandongxiaoyuan": [
+   "闪动校园",
+   "奶思"
+  ],
+  "samclub": [
+   "山姆会员商店",
+   "奶思"
+  ],
+  "sanlianzhongdu": [
+   "三联中读",
+   "奶思"
+  ],
+  "sfexpressminiprogram": [
+   "顺丰快递小程序",
+   "奶思"
+  ],
+  "smzdm-2": [
+   "什么值得买",
+   "奶思"
+  ],
+  "sfbest": [
+   "顺丰优选",
+   "奶思"
+  ],
+  "sfexpress": [
+   "顺丰快递",
+   "奶思"
+  ],
+  "phonechina": [
+   "手机中国",
+   "奶思"
+  ],
+  "saicvolkswagen": [
+   "上汽大众",
+   "奶思"
+  ],
+  "btghomeinns": [
+   "首旅如家",
+   "奶思"
+  ],
+  "jiayuandating": [
+   "世纪佳缘",
+   "奶思"
+  ],
+  "ririzhu": [
+   "日日煮",
+   "奶思"
+  ],
+  "ritaorenyimen": [
+   "日淘任意门",
+   "奶思"
+  ],
+  "renrenvideo": [
+   "人人视频",
+   "奶思"
+  ],
+  "reddit": [
+   "Reddit",
+   "奶思"
+  ],
+  "peoplesdaily": [
+   "人民日报",
+   "奶思"
+  ],
+  "rarbg": [
+   "RARBG",
+   "奶思"
+  ],
+  "nissanintelligentconnect": [
+   "日产智联",
+   "奶思"
+  ],
+  "peopledaily": [
+   "人民网",
+   "奶思"
+  ],
+  "qunar": [
+   "去哪儿",
+   "奶思"
+  ],
+  "luckincoffee": [
+   "瑞幸咖啡",
+   "奶思"
+  ],
+  "quanmingege": [
+   "全民K歌",
+   "奶思"
+  ],
+  "quannengbrowser": [
+   "全能浏览器",
+   "奶思"
+  ],
+  "quda": [
+   "去哒",
+   "奶思"
+  ],
+  "qiongyou": [
+   "穷游",
+   "奶思"
+  ],
+  "qiumibao": [
+   "球迷报",
+   "奶思"
+  ],
+  "qinbaobao": [
+   "亲宝宝",
+   "奶思"
+  ],
+  "qingtingfm": [
+   "蜻蜓FM",
+   "奶思"
+  ],
+  "qishuimusic": [
+   "汽水音乐",
+   "奶思"
+  ],
+  "qilu": [
+   "齐鲁网",
+   "奶思"
+  ],
+  "qimai": [
+   "企迈 - QMAI(包含: 挪瓦咖啡、林里柠檬茶、霸王茶姬、陈香贵)",
+   "奶思"
+  ],
+  "qimaonovel": [
+   "七猫小说",
+   "奶思"
+  ],
+  "qqwallet": [
+   "QQ钱包",
+   "奶思"
+  ],
+  "qidianreading": [
+   "起点读书",
+   "奶思"
+  ],
+  "qqbrowser": [
+   "QQ浏览器",
+   "奶思"
+  ],
+  "qqmusic": [
+   "QQ音乐",
+   "奶思"
+  ],
+  "globalshoppingknightcard": [
+   "全球购骑士卡",
+   "奶思"
+  ],
+  "cheryauto": [
+   "奇瑞汽车",
+   "奶思"
+  ],
+  "familymart": [
+   "全家便利店",
+   "奶思"
+  ],
+  "51job": [
+   "前程无忧 51Job",
+   "奶思"
+  ],
+  "autohome": [
+   "汽车之家",
+   "奶思"
+  ],
+  "thepapernews": [
+   "澎湃新闻",
+   "奶思"
+  ],
+  "pikpak": [
+   "pikpak",
+   "奶思"
+  ],
+  "pushpluswechatpushad": [
+   "PushPlus微信推送广告",
+   "奶思"
+  ],
+  "spdbank": [
+   "浦发银行",
+   "奶思"
+  ],
+  "pudaxiben": [
+   "浦大喜奔",
+   "奶思"
+  ],
+  "pupusupermarket": [
+   "朴朴超市",
+   "奶思"
+  ],
+  "pingansecurities": [
+   "平安证券",
+   "奶思"
+  ],
+  "pinganyiqianbao": [
+   "平安壹钱包",
+   "奶思"
+  ],
+  "pinganhaochezhu": [
+   "平安好车主",
+   "奶思"
+  ],
+  "pinganpocketbank": [
+   "平安口袋银行",
+   "奶思"
+  ],
+  "pinduoduo": [
+   "拼多多",
+   "奶思"
+  ],
+  "piaogen": [
+   "票根",
+   "奶思"
+  ],
+  "piaoxingqiu": [
+   "票星球",
+   "奶思"
+  ],
+  "pipigaoxiao": [
+   "皮皮搞笑",
+   "奶思"
+  ],
+  "pipixia": [
+   "皮皮虾",
+   "奶思"
+  ],
+  "peanutwifi": [
+   "PeanutWiFi",
+   "奶思"
+  ],
+  "photoable": [
+   "Photoable",
+   "奶思"
+  ],
+  "omofun": [
+   "omofun",
+   "奶思"
+  ],
+  "pptv": [
+   "PPTV",
+   "奶思"
+  ],
+  "outlook": [
+   "Outlook",
+   "奶思"
+  ],
+  "ofobicycle": [
+   "ofo共享单车",
+   "奶思"
+  ],
+  "oupeng": [
+   "Oupeng (欧朋)",
+   "奶思"
+  ],
+  "outfit7": [
+   "Outfit7（会说话的汤姆猫）",
+   "奶思"
+  ],
+  "optimix": [
+   "Optimix（奥迪美）",
+   "奶思"
+  ],
+  "oray": [
+   "Oray",
+   "奶思"
+  ],
+  "oppo": [
+   "OPPO",
+   "奶思"
+  ],
+  "openmultimedia": [
+   "Openmultimedia",
+   "奶思"
+  ],
+  "oxfordald10th": [
+   "牛津高阶词典第十版",
+   "奶思"
+  ],
+  "one": [
+   "ONE",
+   "奶思"
+  ],
+  "niutingting": [
+   "牛听听",
+   "奶思"
+  ],
+  "newrelic": [
+   "New Relic",
+   "奶思"
+  ],
+  "ningju": [
+   "宁聚",
+   "奶思"
+  ],
+  "naifeiyingshi": [
+   "奈菲影视",
+   "奶思"
+  ],
+  "naver": [
+   "Naver",
+   "奶思"
+  ],
+  "chinasouthernairlines": [
+   "南方航空",
+   "奶思"
+  ],
+  "ntplay": [
+   "NTPlay",
+   "奶思"
+  ],
+  "abc": [
+   "农业银行",
+   "奶思"
+  ],
+  "mojiweather": [
+   "墨迹天气",
+   "奶思"
+  ],
+  "mop": [
+   "猫扑 (Mop)",
+   "奶思"
+  ],
+  "moguzufang": [
+   "蘑菇租房",
+   "奶思"
+  ],
+  "mogustreet": [
+   "蘑菇街",
+   "奶思"
+  ],
+  "mijia": [
+   "米家",
+   "奶思"
+  ],
+  "microsoft": [
+   "Microsoft",
+   "奶思"
+  ],
+  "miguvideo": [
+   "咪咕视频",
+   "奶思"
+  ],
+  "meizu": [
+   "魅族 (Meizu)",
+   "奶思"
+  ],
+  "miaopai": [
+   "秒拍",
+   "奶思"
+  ],
+  "meiyou": [
+   "美柚",
+   "奶思"
+  ],
+  "meituanpowerbank": [
+   "美团充电宝小程序",
+   "奶思"
+  ],
+  "meituanzhongbao": [
+   "美团众包",
+   "奶思"
+  ],
+  "meituan-meituanwaimai": [
+   "美团 & 美团外卖",
+   "奶思"
+  ],
+  "meituan-2": [
+   "美团",
+   "奶思"
+  ],
+  "meiyanxiangji": [
+   "美颜相机",
+   "奶思"
+  ],
+  "meituxiuxiu": [
+   "美图秀秀",
+   "奶思"
+  ],
+  "meiriyouxian": [
+   "每日优鲜",
+   "奶思"
+  ],
+  "meiweibuyongdeng": [
+   "美味不用等",
+   "奶思"
+  ],
+  "meirijingxuan": [
+   "每日精选",
+   "奶思"
+  ],
+  "mcdonalds-2": [
+   "麦当劳",
+   "奶思"
+  ],
+  "meilixiuxing": [
+   "美丽修行",
+   "奶思"
+  ],
+  "maoerfm": [
+   "猫耳FM",
+   "奶思"
+  ],
+  "maoyan": [
+   "猫眼",
+   "奶思"
+  ],
+  "mangotv": [
+   "芒果TV",
+   "奶思"
+  ],
+  "mama": [
+   "妈妈网",
+   "奶思"
+  ],
+  "manhuaren-2": [
+   "漫画人",
+   "奶思"
+  ],
+  "makeding": [
+   "Makeding (苏州思杰马克丁)",
+   "奶思"
+  ],
+  "maiduidui": [
+   "埋堆堆",
+   "奶思"
+  ],
+  "maimai": [
+   "脉脉",
+   "奶思"
+  ],
+  "maidanba": [
+   "买单吧",
+   "奶思"
+  ],
+  "mackeeper": [
+   "MacKeeper",
+   "奶思"
+  ],
+  "mafengwo": [
+   "马蜂窝",
+   "奶思"
+  ],
+  "makalongwantu": [
+   "马卡龙玩图",
+   "奶思"
+  ],
+  "mamawangyunyu": [
+   "妈妈网孕育",
+   "奶思"
+  ],
+  "madachuxing": [
+   "马达出行",
+   "奶思"
+  ],
+  "chinaminshengbank": [
+   "民生银行",
+   "奶思"
+  ],
+  "mix": [
+   "MIX",
+   "奶思"
+  ],
+  "lycos": [
+   "Lycos",
+   "奶思"
+  ],
+  "linxi": [
+   "linxi",
+   "奶思"
+  ],
+  "lvfashiyingdi": [
+   "旅法师营地",
+   "奶思"
+  ],
+  "lvtusuishenting": [
+   "旅途随身听",
+   "奶思"
+  ],
+  "luosendiandian": [
+   "罗森点点",
+   "奶思"
+  ],
+  "lubandaojia": [
+   "鲁班到家用户版",
+   "奶思"
+  ],
+  "locsim": [
+   "LocSim",
+   "奶思"
+  ],
+  "lofter": [
+   "lofter",
+   "奶思"
+  ],
+  "linkwifi": [
+   "LinkWiFi",
+   "奶思"
+  ],
+  "linkedin": [
+   "LinkedIn",
+   "奶思"
+  ],
+  "liepin": [
+   "猎聘",
+   "奶思"
+  ],
+  "line": [
+   "Line",
+   "奶思"
+  ],
+  "lenovoprint": [
+   "联想至像打印",
+   "奶思"
+  ],
+  "liangbulu": [
+   "两步路",
+   "奶思"
+  ],
+  "lenovo": [
+   "联想",
+   "奶思"
+  ],
+  "leeco": [
+   "乐视",
+   "奶思"
+  ],
+  "leju": [
+   "乐居",
+   "奶思"
+  ],
+  "leboscreencast": [
+   "乐播投屏",
+   "奶思"
+  ],
+  "lecheng": [
+   "乐橙",
+   "奶思"
+  ],
+  "lantouzi": [
+   "懒投资",
+   "奶思"
+  ],
+  "lebaochaowanguan": [
+   "乐堡潮玩馆小程序",
+   "奶思"
+  ],
+  "lanjie100": [
+   "拦截100",
+   "奶思"
+  ],
+  "lanrentingshu": [
+   "懒人听书",
+   "奶思"
+  ],
+  "lakala": [
+   "拉卡拉",
+   "奶思"
+  ],
+  "lanjiyin-2": [
+   "蓝基因",
+   "奶思"
+  ],
+  "laidian": [
+   "来电",
+   "奶思"
+  ],
+  "laifeng": [
+   "来疯",
+   "奶思"
+  ],
+  "laichong": [
+   "莱充",
+   "奶思"
+  ],
+  "quark": [
+   "夸克",
+   "奶思"
+  ],
+  "lingclub": [
+   "LING Club-原菱菱邦",
+   "奶思"
+  ],
+  "oschina": [
+   "开源中国",
+   "奶思"
+  ],
+  "kuwomusic": [
+   "酷我音乐",
+   "奶思"
+  ],
+  "kuaisuwenyisheng": [
+   "快速问医生",
+   "奶思"
+  ],
+  "kuaishou": [
+   "快手",
+   "奶思"
+  ],
+  "kuaikan": [
+   "快看",
+   "奶思"
+  ],
+  "kuaileguangbo": [
+   "快乐广播",
+   "奶思"
+  ],
+  "kuaidi100": [
+   "快递100",
+   "奶思"
+  ],
+  "kuaidongbaike": [
+   "快懂百科",
+   "奶思"
+  ],
+  "kugoumusic": [
+   "酷狗音乐",
+   "奶思"
+  ],
+  "kuayazip": [
+   "快压zip",
+   "奶思"
+  ],
+  "koudaixiaoyuan": [
+   "口袋校园",
+   "奶思"
+  ],
+  "ku6": [
+   "酷6网",
+   "奶思"
+  ],
+  "keep-2": [
+   "Keep",
+   "奶思"
+  ],
+  "kanlixiang": [
+   "看理想",
+   "奶思"
+  ],
+  "kantianxia": [
+   "看天下",
+   "奶思"
+  ],
+  "kfc": [
+   "肯德基",
+   "奶思"
+  ],
+  "kandongfang": [
+   "看东方（百视TV）",
+   "奶思"
+  ],
+  "coolapk-2": [
+   "酷安",
+   "奶思"
+  ],
+  "adalliance": [
+   "快手联盟,优量汇,穿山甲「广告联盟」",
+   "奶思"
+  ],
+  "kingsoftpowerword": [
+   "金山词霸",
+   "奶思"
+  ],
+  "kingsoftseries": [
+   "金山系 (Kingsoft)",
+   "奶思"
+  ],
+  "jingxi": [
+   "京喜",
+   "奶思"
+  ],
+  "jiucaigongshe": [
+   "韭菜公社",
+   "奶思"
+  ],
+  "jinrongtoutiao": [
+   "今日头条",
+   "奶思"
+  ],
+  "jinshidata": [
+   "金十数据",
+   "奶思"
+  ],
+  "jiemiannews": [
+   "界面新闻",
+   "奶思"
+  ],
+  "jinrishuiyincamera": [
+   "今日水印相机",
+   "奶思"
+  ],
+  "jiedian": [
+   "街电",
+   "奶思"
+  ],
+  "jiayouguangdong": [
+   "加油广东",
+   "奶思"
+  ],
+  "jianxun": [
+   "简讯",
+   "奶思"
+  ],
+  "jiakaobaodian": [
+   "驾考宝典",
+   "奶思"
+  ],
+  "jiaxiaoyidiantong": [
+   "驾校一点通",
+   "奶思"
+  ],
+  "jihewang": [
+   "机核网",
+   "奶思"
+  ],
+  "jijianhuilv-2": [
+   "极简汇率",
+   "奶思"
+  ],
+  "jdreading": [
+   "京东读书",
+   "奶思"
+  ],
+  "jrj": [
+   "金融界",
+   "奶思"
+  ],
+  "jdfinance": [
+   "京东金融",
+   "奶思"
+  ],
+  "jdhealth": [
+   "京东健康",
+   "奶思"
+  ],
+  "jdcloudwifidevice": [
+   "京东云无线宝",
+   "奶思"
+  ],
+  "gionee": [
+   "金立 (Gionee)",
+   "奶思"
+  ],
+  "jd-com": [
+   "京东",
+   "奶思"
+  ],
+  "ccblife": [
+   "建行生活",
+   "奶思"
+  ],
+  "cninfo": [
+   "巨潮资讯",
+   "奶思"
+  ],
+  "bankofjiangsu": [
+   "江苏银行",
+   "奶思"
+  ],
+  "bankofjilin": [
+   "吉林银行",
+   "奶思"
+  ],
+  "i3": [
+   "i3",
+   "奶思"
+  ],
+  "9game": [
+   "九游",
+   "奶思"
+  ],
+  "ithome": [
+   "IT之家",
+   "奶思"
+  ],
+  "wallstreetcn": [
+   "华尔街见闻",
+   "奶思"
+  ],
+  "wasutv": [
+   "华数TV",
+   "奶思"
+  ],
+  "huyalive": [
+   "虎牙直播",
+   "奶思"
+  ],
+  "hupu": [
+   "虎扑",
+   "奶思"
+  ],
+  "huxiu": [
+   "虎嗅",
+   "奶思"
+  ],
+  "hunantv": [
+   "湖南卫视",
+   "奶思"
+  ],
+  "huomao": [
+   "火猫",
+   "奶思"
+  ],
+  "hujiangonlineschool": [
+   "沪江网校",
+   "奶思"
+  ],
+  "huazhuclub": [
+   "华住会",
+   "奶思"
+  ],
+  "huifuworld": [
+   "汇付天下",
+   "奶思"
+  ],
+  "huaweiaspiegelbot": [
+   "Huawei AspiegelBot",
+   "奶思"
+  ],
+  "huaweistore": [
+   "华为商城",
+   "奶思"
+  ],
+  "huangyouxiangji": [
+   "黄油相机",
+   "奶思"
+  ],
+  "huashengtong": [
+   "华盛通",
+   "奶思"
+  ],
+  "huaxiaozhu": [
+   "花小猪",
+   "奶思"
+  ],
+  "huacaishenghuo": [
+   "华彩生活",
+   "奶思"
+  ],
+  "huashengditie": [
+   "花生地铁",
+   "奶思"
+  ],
+  "huchuan": [
+   "互传",
+   "奶思"
+  ],
+  "huabaozhitou": [
+   "华宝智投",
+   "奶思"
+  ],
+  "hexun": [
+   "和讯网",
+   "奶思"
+  ],
+  "hongbanbao": [
+   "红版报",
+   "奶思"
+  ],
+  "hema": [
+   "盒马",
+   "奶思"
+  ],
+  "hengdiancinema": [
+   "横店电影小程序",
+   "奶思"
+  ],
+  "helibaozhanyetong": [
+   "合利宝展业通",
+   "奶思"
+  ],
+  "haoyoukuaibao": [
+   "好游快爆",
+   "奶思"
+  ],
+  "hefengweather": [
+   "和风天气",
+   "奶思"
+  ],
+  "haoqixindaily": [
+   "好奇心日报",
+   "奶思"
+  ],
+  "haoxingtizhongcheng": [
+   "好型体重秤",
+   "奶思"
+  ],
+  "hao123": [
+   "Hao123",
+   "奶思"
+  ],
+  "haohaozhu": [
+   "好好住",
+   "奶思"
+  ],
+  "hangzhoucitizen": [
+   "杭州市民",
+   "奶思"
+  ],
+  "hanglvzongheng": [
+   "航旅纵横",
+   "奶思"
+  ],
+  "hangzhoubus": [
+   "杭州公交",
+   "奶思"
+  ],
+  "hanjutv": [
+   "韩剧TV",
+   "奶思"
+  ],
+  "haixue": [
+   "嗨学",
+   "奶思"
+  ],
+  "haierservice": [
+   "海尔服务小程序",
+   "奶思"
+  ],
+  "haimababi": [
+   "海马爸比",
+   "奶思"
+  ],
+  "haitunyouhui": [
+   "海豚优惠",
+   "奶思"
+  ],
+  "hsbcselect": [
+   "汇丰汇选",
+   "奶思"
+  ],
+  "hafusecurities": [
+   "哈富证券",
+   "奶思"
+  ],
+  "corelvideostudio": [
+   "会声会影",
+   "奶思"
+  ],
+  "globaltimes": [
+   "环球网",
+   "奶思"
+  ],
+  "nmiserviceplatform": [
+   "国家医保服务平台",
+   "奶思"
+  ],
+  "thepalacemuseum": [
+   "故宫博物馆小程序",
+   "奶思"
+  ],
+  "icbcelife": [
+   "工银E生活",
+   "奶思"
+  ],
+  "icbcelifeminiprogram": [
+   "工银e生活小程序",
+   "奶思"
+  ],
+  "guotaijunan": [
+   "国泰君安",
+   "奶思"
+  ],
+  "icbc": [
+   "工商银行",
+   "奶思"
+  ],
+  "guangzhoumetroqrcode": [
+   "广州地铁乘车码",
+   "奶思"
+  ],
+  "guangzhoururalcommercialbank": [
+   "广州农商银行",
+   "奶思"
+  ],
+  "guaishouchongdian": [
+   "怪兽充电",
+   "奶思"
+  ],
+  "guanyu": [
+   "冠寓",
+   "奶思"
+  ],
+  "gridsum": [
+   "国双 (Gridsum)",
+   "奶思"
+  ],
+  "guahaowangweiyi": [
+   "挂号网（微医）",
+   "奶思"
+  ],
+  "gozendata": [
+   "勾正数据（GozenData）",
+   "奶思"
+  ],
+  "google": [
+   "Google",
+   "奶思"
+  ],
+  "gouwudang": [
+   "购物党",
+   "奶思"
+  ],
+  "gongkaoleida": [
+   "公考雷达",
+   "奶思"
+  ],
+  "gongshijilu": [
+   "工时记录",
+   "奶思"
+  ],
+  "go-com": [
+   "Go.com",
+   "奶思"
+  ],
+  "gomeappliances": [
+   "国美电器",
+   "奶思"
+  ],
+  "ganji": [
+   "赶集网",
+   "奶思"
+  ],
+  "gaotieguanjia": [
+   "高铁管家",
+   "奶思"
+  ],
+  "gactrumpchi": [
+   "广汽传祺",
+   "奶思"
+  ],
+  "gaidepaihang": [
+   "盖得排行",
+   "奶思"
+  ],
+  "chinaguangfabank": [
+   "广发银行",
+   "奶思"
+  ],
+  "gachonda": [
+   "广汽本田",
+   "奶思"
+  ],
+  "ceb-sunshinehuilife": [
+   "光大银行 阳光惠生活",
+   "奶思"
+  ],
+  "autonavi": [
+   "高德地图",
+   "奶思"
+  ],
+  "ceb": [
+   "光大银行",
+   "奶思"
+  ],
+  "soufun": [
+   "房天下 (Soufun)",
+   "奶思"
+  ],
+  "variflight": [
+   "飞常准",
+   "奶思"
+  ],
+  "futuniuniu": [
+   "富途牛牛",
+   "奶思"
+  ],
+  "phoenixnewmedia": [
+   "凤凰新媒体",
+   "奶思"
+  ],
+  "fuyouhui": [
+   "复游会微信小程序",
+   "奶思"
+  ],
+  "funshion": [
+   "风行网",
+   "奶思"
+  ],
+  "fuxiangtaiping": [
+   "福享太平",
+   "奶思"
+  ],
+  "fenghuangxiu": [
+   "凤凰秀",
+   "奶思"
+  ],
+  "fliggy": [
+   "飞猪",
+   "奶思"
+  ],
+  "fenqile": [
+   "分期乐",
+   "奶思"
+  ],
+  "fengchao-2": [
+   "丰巢",
+   "奶思"
+  ],
+  "fenbi": [
+   "粉笔",
+   "奶思"
+  ],
+  "feikechaguan": [
+   "飞客茶馆",
+   "奶思"
+  ],
+  "feimaoguanjia": [
+   "飞猫管家",
+   "奶思"
+  ],
+  "fanliwang": [
+   "返利网",
+   "奶思"
+  ],
+  "fanqienovel": [
+   "番茄小说",
+   "奶思"
+  ],
+  "facebook": [
+   "Facebook",
+   "奶思"
+  ],
+  "fandengreading": [
+   "樊登读书",
+   "奶思"
+  ],
+  "edaijia": [
+   "e代驾",
+   "奶思"
+  ],
+  "faxianjingcai": [
+   "发现精彩",
+   "奶思"
+  ],
+  "eleme": [
+   "饿了么",
+   "奶思"
+  ],
+  "echongdian": [
+   "e充电",
+   "奶思"
+  ],
+  "pchome": [
+   "电脑之家",
+   "奶思"
+  ],
+  "tiktok-2": [
+   "抖音",
+   "奶思"
+  ],
+  "duoduoxiuyuanquan": [
+   "朵朵校友圈",
+   "奶思"
+  ],
+  "eastday": [
+   "东方网",
+   "奶思"
+  ],
+  "drpeng": [
+   "Dr.Peng",
+   "奶思"
+  ],
+  "duoduovideo": [
+   "多多视频",
+   "奶思"
+  ],
+  "douban-2": [
+   "豆瓣",
+   "奶思"
+  ],
+  "douyulive": [
+   "斗鱼直播",
+   "奶思"
+  ],
+  "donghuafeng": [
+   "动画疯",
+   "奶思"
+  ],
+  "dongkakongjian": [
+   "动卡空间",
+   "奶思"
+  ],
+  "dingxiangyuan": [
+   "丁香园",
+   "奶思"
+  ],
+  "dongfangcaifu": [
+   "东方财富",
+   "奶思"
+  ],
+  "dingxiangdoctor": [
+   "丁香医生",
+   "奶思"
+  ],
+  "dingtalk": [
+   "钉钉",
+   "奶思"
+  ],
+  "dingdingpai": [
+   "盯盯拍",
+   "奶思"
+  ],
+  "dingdongmaicai": [
+   "叮咚买菜",
+   "奶思"
+  ],
+  "dida": [
+   "叮嗒出行",
+   "奶思"
+  ],
+  "dianshijia": [
+   "电视家",
+   "奶思"
+  ],
+  "dianyinglieshou": [
+   "电影猎手",
+   "奶思"
+  ],
+  "dianebao": [
+   "电E宝",
+   "奶思"
+  ],
+  "dianping": [
+   "大众点评",
+   "奶思"
+  ],
+  "dididaijia": [
+   "滴滴代驾",
+   "奶思"
+  ],
+  "diduanyingshi": [
+   "低端影视",
+   "奶思"
+  ],
+  "didichuxing": [
+   "滴滴出行",
+   "奶思"
+  ],
+  "didachuxing": [
+   "嘀嗒出行",
+   "奶思"
+  ],
+  "didibike": [
+   "滴滴青桔",
+   "奶思"
+  ],
+  "dcar": [
+   "懂车帝",
+   "奶思"
+  ],
+  "dewu": [
+   "得物",
+   "奶思"
+  ],
+  "daomengkongjian": [
+   "到梦空间",
+   "奶思"
+  ],
+  "dangdang": [
+   "当当网",
+   "奶思"
+  ],
+  "dangdangreading": [
+   "当当阅读",
+   "奶思"
+  ],
+  "dazhihui": [
+   "大智慧",
+   "奶思"
+  ],
+  "damai": [
+   "大麦",
+   "奶思"
+  ],
+  "dashixiong": [
+   "大师兄",
+   "奶思"
+  ],
+  "dlabelcloudtag": [
+   "DLabel云标签",
+   "奶思"
+  ],
+  "dadariderversion": [
+   "达达骑士版",
+   "奶思"
+  ],
+  "allfootball": [
+   "懂球帝",
+   "奶思"
+  ],
+  "djistore": [
+   "大疆商城",
+   "奶思"
+  ],
+  "skyworth": [
+   "创维",
+   "奶思"
+  ],
+  "clicli": [
+   "clicli",
+   "奶思"
+  ],
+  "ciweimaoyuedu": [
+   "刺猬猫阅读",
+   "奶思"
+  ],
+  "crunchyroll": [
+   "crunchyroll",
+   "奶思"
+  ],
+  "chelaile": [
+   "车来了",
+   "奶思"
+  ],
+  "chuangketiedesign": [
+   "创客贴设计",
+   "奶思"
+  ],
+  "chaowanyuzhou": [
+   "潮玩宇宙",
+   "奶思"
+  ],
+  "chaoxingxuexitong": [
+   "超星学习通",
+   "奶思"
+  ],
+  "changchenglianjinshu": [
+   "长城炼金术",
+   "奶思"
+  ],
+  "chaojikechengbiao": [
+   "超级课程表",
+   "奶思"
+  ],
+  "camera360": [
+   "Camera360",
+   "奶思"
+  ],
+  "caocaozhuanche": [
+   "曹操专车",
+   "奶思"
+  ],
+  "cailianshe": [
+   "财联社",
+   "奶思"
+  ],
+  "cainiaoguoguo": [
+   "菜鸟裹裹",
+   "奶思"
+  ],
+  "cnn": [
+   "CNN",
+   "奶思"
+  ],
+  "caijingzazhi": [
+   "财经杂志",
+   "奶思"
+  ],
+  "cjmarketing": [
+   "C&J Marketing",
+   "奶思"
+  ],
+  "bilibili-4": [
+   "哔哩哔哩",
+   "奶思"
+  ],
+  "bshare": [
+   "bshare",
+   "奶思"
+  ],
+  "baicizhan": [
+   "百词斩",
+   "奶思"
+  ],
+  "pantum": [
+   "奔图",
+   "奶思"
+  ],
+  "pizzahut": [
+   "必胜客",
+   "奶思"
+  ],
+  "braze": [
+   "Braze",
+   "奶思"
+  ],
+  "honkaiimpact3": [
+   "崩坏3",
+   "奶思"
+  ],
+  "boluobaolightnovel": [
+   "菠萝包轻小说",
+   "奶思"
+  ],
+  "bodianmusic-2": [
+   "波点音乐",
+   "奶思"
+  ],
+  "bohehealth": [
+   "薄荷健康",
+   "奶思"
+  ],
+  "blued-2": [
+   "Blued",
+   "奶思"
+  ],
+  "binance": [
+   "币安",
+   "奶思"
+  ],
+  "bing": [
+   "Bing",
+   "奶思"
+  ],
+  "biteqiuclouddrive": [
+   "比特球云盘",
+   "奶思"
+  ],
+  "bilibilicomics": [
+   "哔哩哔哩漫画",
+   "奶思"
+  ],
+  "bishijie": [
+   "币世界",
+   "奶思"
+  ],
+  "bettykitchen": [
+   "贝太厨房",
+   "奶思"
+  ],
+  "biquge": [
+   "笔趣阁",
+   "奶思"
+  ],
+  "beikezhaofang": [
+   "贝壳找房",
+   "奶思"
+  ],
+  "beijingshouqi": [
+   "北京首汽",
+   "奶思"
+  ],
+  "baomihua": [
+   "爆米花",
+   "奶思"
+  ],
+  "baofengplayer": [
+   "暴风影音",
+   "奶思"
+  ],
+  "bankofbeijing": [
+   "北京银行",
+   "奶思"
+  ],
+  "baixing": [
+   "百姓网",
+   "奶思"
+  ],
+  "banyuetan": [
+   "半月谈",
+   "奶思"
+  ],
+  "baiduwenku": [
+   "百度文库",
+   "奶思"
+  ],
+  "baixinbank": [
+   "百信银行",
+   "奶思"
+  ],
+  "baidutranslation": [
+   "百度翻译",
+   "奶思"
+  ],
+  "baidutieba": [
+   "百度贴吧",
+   "奶思"
+  ],
+  "baidunetdisk": [
+   "百度网盘",
+   "奶思"
+  ],
+  "baiduinputmethod": [
+   "百度输入法",
+   "奶思"
+  ],
+  "baidumaps": [
+   "百度地图",
+   "奶思"
+  ],
+  "baidu": [
+   "百度",
+   "奶思"
+  ],
+  "babytreeparenting": [
+   "宝宝树孕育",
+   "奶思"
+  ],
+  "baiyi": [
+   "百意",
+   "奶思"
+  ],
+  "byddynasty": [
+   "比亚迪王朝",
+   "奶思"
+  ],
+  "babytree": [
+   "宝宝树",
+   "奶思"
+  ],
+  "bbc": [
+   "BBC",
+   "奶思"
+  ],
+  "xcarauto": [
+   "爱卡汽车网",
+   "奶思"
+  ],
+  "iqiyi": [
+   "爱奇艺",
+   "奶思"
+  ],
+  "apple": [
+   "Apple",
+   "奶思"
+  ],
+  "onstar": [
+   "安吉星",
+   "奶思"
+  ],
+  "appso": [
+   "AppSo",
+   "奶思"
+  ],
+  "anhuizhangshang10000": [
+   "安徽掌上10000",
+   "奶思"
+  ],
+  "aomi": [
+   "澳觅",
+   "奶思"
+  ],
+  "amazon": [
+   "Amazon",
+   "奶思"
+  ],
+  "alibabaclouddrive": [
+   "阿里云盘",
+   "奶思"
+  ],
+  "alibabacloud": [
+   "阿里云",
+   "奶思"
+  ],
+  "akamai": [
+   "Akamai",
+   "奶思"
+  ],
+  "alibaba": [
+   "阿里巴巴",
+   "奶思"
+  ],
+  "aitongxiang": [
+   "爱桐乡",
+   "奶思"
+  ],
+  "aiyueshuxiang": [
+   "爱阅书香",
+   "奶思"
+  ],
+  "aiqiangua": [
+   "爱牵挂care",
+   "奶思"
+  ],
+  "aisiassistant": [
+   "爱思助手",
+   "奶思"
+  ],
+  "aipai": [
+   "爱拍",
+   "奶思"
+  ],
+  "aiqicha-2": [
+   "爱企查",
+   "奶思"
+  ],
+  "aimeiju": [
+   "爱美剧",
+   "奶思"
+  ],
+  "adobeflash": [
+   "Adobe Flash China Special Edition",
+   "奶思"
+  ],
+  "aihuishou": [
+   "爱回收",
+   "奶思"
+  ],
+  "acfun": [
+   "AcFun",
+   "奶思"
+  ],
+  "adobe": [
+   "Adobe",
+   "奶思"
+  ],
+  "58tongcheng": [
+   "58同城",
+   "奶思"
+  ],
+  "aol": [
+   "AOL（美国在线）",
+   "奶思"
+  ],
+  "58auto": [
+   "58汽车",
+   "奶思"
+  ],
+  "555yingshi": [
+   "555影视",
+   "奶思"
+  ],
+  "51creditcardmanager": [
+   "51信用卡管家",
+   "奶思"
+  ],
+  "500": [
+   "500",
+   "奶思"
+  ],
+  "51cto": [
+   "51CTO学堂",
+   "奶思"
+  ],
+  "36kr": [
+   "36kr",
+   "奶思"
+  ],
+  "39health": [
+   "39健康网",
+   "奶思"
+  ],
+  "360childguard": [
+   "360儿童卫士",
+   "奶思"
+  ],
+  "365calendar": [
+   "365日历",
+   "奶思"
+  ],
+  "360": [
+   "360",
+   "奶思"
+  ],
+  "2345weatherking": [
+   "2345天气王",
+   "奶思"
+  ],
+  "2345webnavigation": [
+   "2345网址导航",
+   "奶思"
+  ],
+  "1905movienetwork": [
+   "1905电影网",
+   "奶思"
+  ],
+  "21economicnet": [
+   "21经济网",
+   "奶思"
+  ],
+  "178game": [
+   "178游戏网",
+   "奶思"
+  ],
+  "18183game": [
+   "18183游戏网",
+   "奶思"
+  ],
+  "12306": [
+   "12306",
+   "奶思"
+  ],
+  "17173game": [
+   "17173（网络游戏门户网站）",
+   "奶思"
+  ],
+  "12123": [
+   "12123",
+   "奶思"
+  ],
+  "boxjs-2": [
+   "BoxJs",
+   "ChavyLeung"
+  ],
+  "substore-2": [
+   "Sub-Store",
+   "tickmao"
+  ],
+  "tiktok-unlocktw": [
+   "Tiktok Unlock TW🇨🇳🥳",
+   "bunizao"
+  ],
+  "amap-2": [
+   "高德地图去广告",
+   "bunizao"
+  ],
+  "gitproxy": [
+   "全局Github加速访问",
+   "bunizao"
+  ],
+  "reddit-4": [
+   "Reddit 增强",
+   "bunizao"
+  ],
+  "qx-surge": [
+   "Quantumult X转换为Surge适用的格式",
+   "bunizao"
+  ],
+  "rewriteplus": [
+   "RewritePLUS",
+   "bunizao"
+  ],
+  "spotifyunlock": [
+   "Spotify Premium Unlock",
+   "@app2smile"
+  ],
+  "surgepro-3": [
+   "True Surge PRO",
+   "@hututu0 & @bunizao"
+  ],
+  "t-mobile": [
+   "🌐Fix T-mobile Wifi-Calling via DNS",
+   "@hututu0"
+  ],
+  "all-in-one-2-x": [
+   "AD ByeBye+ 2.x",
+   "@hututu0 & Everyone in the community"
+  ],
+  "all-in-one": [
+   "🚫AD ByeBye 1.x",
+   "bunizao"
+  ],
+  "caiyunweather-2": [
+   "彩云天气Notification🥳",
+   "bunizao"
+  ],
+  "funscript": [
+   "本模块已经迁移至 SurgePro.sgmodule",
+   "@hututu0"
+  ],
+  "memory-traffic": [
+   "内存流量Tailscale实时监控",
+   "许舟"
+  ],
+  "kill-active-mcp-v10": [
+   "打断连接 (MCP)",
+   "mickeu"
+  ],
+  "reloc-antisnapback": [
+   "Reloc Anti-Snapback",
+   "mickeu"
+  ],
+  "soulcheckin": [
+   "Soul 自动签到",
+   "mickeu"
+  ],
+  "memorytraffic": [
+   "内存流量Tailscale实时监控",
+   "mickeu"
+  ],
+  "95598": [
+   "网上国网账单",
+   "mickeu"
+  ],
+  "maoyan-2": [
+   "猫眼票房与影讯",
+   "Minis"
+  ],
+  "routing-rules": [
+   "Traffic Routing Rules",
+   "Siriusrry"
+  ],
+  "sub-sync": [
+   "Sub-Sync 订阅同步",
+   "Rabbit-Spec"
+  ],
+  "baidu-tieba-checkin": [
+   "百度贴吧签到",
+   "Minis"
+  ],
+  "adblock4limbo": [
+   "毒奶特供(2026年12月01日更新)",
+   "elnfnoosm"
+  ],
+  "fanqie": [
+   "番茄小说去广告",
+   "许舟"
+  ],
+  "ip-quality": [
+   "IP纯净度，AI流媒体解锁",
+   "mickeu"
+  ],
+  "module-21": [
+   "蛋蛋不语VIP解锁",
+   "mickeu"
+  ],
+  "memorytraffic-nx": [
+   "内存流量Tailscale实时监控",
+   "mickeu"
+  ],
+  "youtube-adblock": [
+   "YouTube 去广告",
+   "devchristian1337 (Minis 转换)"
+  ],
+  "trakt-zh-redirect": [
+   "Trakt 中文与播放器跳转",
+   "6otho (Minis 转换)"
+  ],
+  "wetalk-auto": [
+   "WeTalk 自动助手",
+   "6otho (Minis 转换)"
+  ],
+  "xiaoheihe-checkin": [
+   "小黑盒签到",
+   "6otho (Minis 转换)"
+  ],
+  "xiaohongshu-adblock": [
+   "小红书去广告",
+   "未注明 (Minis 转换)"
+  ],
+  "heiliao-adblock": [
+   "黑料不打烊净化",
+   "怎么肥事 (Minis 转换)"
+  ],
+  "network-info-2": [
+   "网络信息 𝕏",
+   "6otho / xream (Minis 转换)"
+  ],
+  "pako-adblock": [
+   "PAKO 自用去广告",
+   "未提供（Minis 转换）"
+  ],
+  "spotify-enhance": [
+   "Spotify 增强",
+   "6otho, app2smile, 001ProMax (Minis 转换)"
+  ],
+  "adguard-safari-unlock": [
+   "AdGuard Safari 扩展解锁",
+   "chxm1023 (Minis 转换)"
+  ],
+  "apple-push-proxy": [
+   "Apple 推送代理",
+   "未提供（Minis 转换）"
+  ],
+  "github-429-zh-hant": [
+   "GitHub 429 繁中修复",
+   "6otho（Minis 转换）"
+  ],
+  "caiyun-weather": [
+   "彩云天气VIP解锁",
+   "Minis (移植自 6otho/Loon_tool + chxm1023/Rewrite)"
+  ],
+  "pingme-auto": [
+   "PingMe 自动助手",
+   "6otho"
+  ],
+  "streaming": [
+   "流媒体解锁",
+   "许舟"
+  ],
+  "surge-runtime": [
+   "Surge 运行监控",
+   "许舟"
+  ],
+  "taobao": [
+   "淘宝去广告",
+   "Minis"
+  ],
+  "tf-monitor": [
+   "TestFlight 多链接名额监控",
+   "zhiaon"
+  ],
+  "qimao": [
+   "七猫小说去广告",
+   "许舟"
+  ],
+  "pinduoduo-2": [
+   "拼多多去广告",
+   "许舟"
+  ],
+  "salary-widget": [
+   "今日入账",
+   "许舟"
+  ],
+  "release-radar": [
+   "版本更新雷达",
+   "许舟"
+  ],
+  "rss-reader": [
+   "RSS订阅",
+   "许舟"
+  ],
+  "ipinfo": [
+   "网络IP信息",
+   "许舟"
+  ],
+  "jichang": [
+   "机场流量",
+   "许舟"
+  ],
+  "ippurity": [
+   "IP纯净度",
+   "许舟"
+  ],
+  "ikuuu": [
+   "iKuuu 每日签到",
+   "Yjwj205 / 许舟（Surge 移植）"
+  ],
+  "hongguo": [
+   "红果短剧去广告",
+   "许舟"
+  ],
+  "going-out-weather": [
+   "出门天气卡",
+   "许舟"
+  ],
+  "exchange-rates": [
+   "汇率显示面板",
+   "许舟"
+  ],
+  "dnsrefresh": [
+   "DNS 清理缓存",
+   "许舟"
+  ],
+  "dual-ip": [
+   "双出口 IP 面板",
+   "许舟"
+  ],
+  "episode-watch": [
+   "追更提醒",
+   "许舟"
+  ],
+  "earthquake-alert": [
+   "地震速报（中国地震台网）",
+   "Minis"
+  ],
+  "appstore-price-alert": [
+   "App Store降价提醒",
+   "许舟"
+  ],
+  "cf-ip-optimizer": [
+   "CF IP 优选工具",
+   "zhiaon"
+  ],
+  "coolapk-3": [
+   "酷安去广告",
+   "zhiaon"
+  ],
+  "api-balance-overview": [
+   "API余额总览",
+   "许舟"
+  ],
+  "domaincollector": [
+   "Surge域名规则采集器",
+   "zhiaon"
+  ],
+  "pingme": [
+   "PingMe 签到整合版",
+   "mickeu"
+  ],
+  "module-16": [
+   "实时油价",
+   "mickeu"
+  ],
+  "module-20": [
+   "节假日信息",
+   "mickeu"
+  ],
+  "module-29": [
+   "京东比价",
+   "wf021325, githubdulong, mw418（原作者）；mickeu（脚本自托管）"
+  ],
+  "surgemonitor": [
+   "内存",
+   "mickeu"
+  ],
+  "tieba-4": [
+   "百度贴吧签到整合版",
+   "mickeu"
+  ],
+  "unicom-panel": [
+   "中国联通面板",
+   "mickeu"
+  ],
+  "localdeviceloopback": [
+   "Local Device Loopback",
+   "mickeu"
+  ],
+  "module-17": [
+   "打断请求",
+   "mickeu"
+  ],
+  "module-18": [
+   "机场流量信息面板",
+   "mickeu"
+  ],
+  "v3": [
+   "面板合集v3",
+   "ty7817"
+  ],
+  "module-28": [
+   "面板脚本修复合集",
+   "ty7817"
+  ],
+  "module-25": [
+   "流媒体智能选点_优化版",
+   "综合优化版 v3.0 定制版"
+  ],
+  "module-26": [
+   "流量统计面板",
+   "完整版 v3.1"
+  ],
+  "pro-2": [
+   "网络速度优化Pro",
+   "ty7817"
+  ],
+  "module-27": [
+   "节点测速推荐",
+   "v8.1"
+  ],
+  "panel-v3": [
+   "面板合集v3",
+   "ty7817"
+  ],
+  "pro": [
+   "全局速度优化Pro v6",
+   "ty7817"
+  ],
+  "app": [
+   "国内App去广告综合包_增强版",
+   "综合优化版 v2"
+  ],
+  "app-2": [
+   "国内App去广告综合包_稳定版",
+   "综合优化版 v3 稳定版"
+  ],
+  "module-24": [
+   "地区节点综合排名",
+   "定制版 v1.3"
+  ],
+  "tgtwittercheck": [
+   "Twitter/Telegram 检测面板",
+   "ty7817"
+  ],
+  "tgtwitternodepicker": [
+   "TG/X节点测速",
+   "ty7817"
+  ],
+  "tgtwitternodespeedtest": [
+   "TG/X节点测速推荐",
+   "ty7817"
+  ],
+  "twitter-2": [
+   "Twitter(X)画质增强_优化版",
+   "综合优化版 v1.0"
+  ],
+  "jkbd-noads": [
+   "驾考宝典 去广告",
+   "ty7817"
+  ],
+  "telegram-2": [
+   "Telegram访问增强_媒体加速版",
+   "综合优化版 v4 媒体加速版"
+  ],
+  "telegram-3": [
+   "Telegram访问增强_稳定版",
+   "综合优化版 v2 稳定版"
+  ],
+  "telegram-4": [
+   "Telegram访问增强_纯净稳定版",
+   "综合优化版 v7 纯净稳定版"
+  ],
+  "telegram-5": [
+   "Telegram访问增强_自动优化版",
+   "综合优化版 v6.1 流量触发版"
+  ],
+  "telegram-6": [
+   "Telegram访问增强_适配版",
+   "综合优化版 v3 适配版"
+  ],
+  "surge": [
+   "Surge自动测速手动切换优化",
+   "ty7817"
+  ],
+  "telegram-pro-v2": [
+   "Telegram优化Pro v2",
+   "ty7817"
+  ],
+  "telegram-pro": [
+   "Telegram优化Pro",
+   "ty7817"
+  ],
+  "telegram": [
+   "Telegram访问增强",
+   "综合优化版"
+  ],
+  "telegram-pro-2": [
+   "Telegram访问增强_媒体加速Pro版",
+   "综合优化版 v5 媒体加速Pro版"
+  ],
+  "module-23": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "zhibo8-adblock-lite": [
+   "直播吧 · 广告域名补充",
+   "nuvora-f44c84"
+  ],
+  "iringo-siri-spotlight": [
+   "Siri 与聚焦搜索（iRingo）",
+   "VirgilClyne"
+  ],
+  "iringo-testflight-2": [
+   "TestFlight · 区域与通用应用（iRingo）",
+   "VirgilClyne"
+  ],
+  "iringo-weatherkit-us": [
+   "天气 · 美标 AQI（iRingo）",
+   "VirgilClyne"
+  ],
+  "wechat-official-accounts-adblock-lite": [
+   "微信公众号 · 广告过滤",
+   "nuvora-f44c84"
+  ],
+  "xiaoyuzhou-splash-adblock": [
+   "小宇宙广告过滤（测试版）",
+   "nuvora-f44c84"
+  ],
+  "youtube-llm-captions": [
+   "YouTube · LLM 翻译字幕",
+   "nuvora-f44c84"
+  ],
+  "youtube-premium-panel": [
+   "YouTube · Premium 解锁面板",
+   "nuvora-f44c84"
+  ],
+  "douban-splash-adblock": [
+   "豆瓣开屏广告过滤",
+   "nuvora-f44c84"
+  ],
+  "freshippo-adblock-lite": [
+   "盒马 · 广告与页面精简",
+   "nuvora-f44c84"
+  ],
+  "miguvideo-adblock-lite": [
+   "咪咕视频 · 广告域名补充",
+   "nuvora-f44c84"
+  ],
+  "umetrip-adblock-lite": [
+   "航旅纵横 · 去广告",
+   "杏九"
+  ],
+  "wechat-miniprograms-adblock-lite": [
+   "微信小程序 · 广告过滤（无脚本版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-8": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-9": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "didi-adblock-lite": [
+   "滴滴出行 · 广告过滤",
+   "nuvora-f44c84"
+  ],
+  "direct-link": [
+   "外链中转页 · 自动直跳",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-23": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-24": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-6": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-7": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-18": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-19": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-20": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-21": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-22": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-14": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-15": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-16": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-17": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "bilibili-pcdn-block": [
+   "哔哩哔哩 · PCDN 节点屏蔽",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-10": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-11": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-12": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "cf-autorank-0-1-13": [
+   "Cloudflare 一键优选（预览版）",
+   "nuvora-f44c84"
+  ],
+  "12306-adblock-lite": [
+   "铁路 12306 · 广告过滤",
+   "nuvora-f44c84"
+  ],
+  "amap-adblock": [
+   "高德地图推广过滤（测试版）",
+   "nuvora-f44c84"
+  ],
+  "module-19": [
+   "网络信息 𝕏 全开版",
+   "@keywos @xream https://t.me/zhetengsha"
+  ],
+  "module-22": [
+   "Apple证书屏蔽验证",
+   "Salem"
+  ],
+  "tg": [
+   "TG链接重定向",
+   "mickeu"
+  ],
+  "youtube-enhance-2": [
+   "Youtube (Music) Enhance",
+   "mickeu"
+  ],
+  "auto-reconnect": [
+   "断线重连与定时巡检",
+   "mickeu"
+  ],
+  "spotify-4": [
+   "Spotify Premium",
+   "mickeu"
+  ],
+  "miniwatts-realbattery": [
+   "MiniWatts 真实电池",
+   "mickeu"
+  ],
+  "dns-3": [
+   "🍟 Fries: 🌐 DNS enhanced (Optimized)",
+   "VirgilClyne (optimized by Minis)"
+  ],
+  "hide-vpn-icon-4": [
+   "Hide VPN Icon",
+   "mickeu"
+  ],
+  "wechat-2": [
+   "WeChat",
+   "Siriusrry"
+  ],
+  "local-dns-mapping-2": [
+   "Local-DNS-Mapping",
+   "Siriusrry"
+  ],
+  "iqiyi-4": [
+   "iQiyi",
+   "Siriusrry"
+  ],
+  "price": [
+   "京东&淘宝历史价格",
+   "Siriusrry"
+  ],
+  "netflix-ratings": [
+   "Netflix-Ratings",
+   "Siriusrry"
+  ],
+  "tiktok-us": [
+   "TikTok-US",
+   "Siriusrry"
+  ],
+  "vvebo-2": [
+   "VVebo",
+   "Siriusrry"
+  ],
+  "anyrouter": [
+   "AnyRouter",
+   "Siriusrry"
+  ],
+  "apple-list": [
+   " Apple 分流",
+   "Siriusrry"
+  ],
+  "c-anatomy": [
+   "C. Anatomy",
+   "Siriusrry"
+  ],
+  "module-15": [
+   "麦当劳去广告",
+   "MeChenCC"
+  ],
+  "module-9": [
+   "知乎去广告",
+   "MeChenCC"
+  ],
+  "module-10": [
+   "美团去广告",
+   "MeChenCC"
+  ],
+  "module-11": [
+   "肯德基去广告",
+   "MeChenCC"
+  ],
+  "module-12": [
+   "腾讯视频去广告",
+   "MeChenCC"
+  ],
+  "module-13": [
+   "腾讯视频净化",
+   "TG@ZenMoFiShi"
+  ],
+  "module-14": [
+   "虎扑去广告",
+   "树先生, 怎么肥事"
+  ],
+  "module-6": [
+   "WeChat优化",
+   "MeChenCC"
+  ],
+  "module-7": [
+   "捷停车去广告",
+   "Androidcn"
+  ],
+  "module-8": [
+   "淘宝去广告",
+   "MeChenCC"
+  ],
+  "module-3": [
+   "喜马拉雅去广告",
+   "MeChenCC"
+  ],
+  "module-4": [
+   "大众点评去广告",
+   "MeChenCC"
+  ],
+  "module-5": [
+   "广告过滤整理",
+   "MeChenCC"
+  ],
+  "bilibili-3": [
+   "Bilibili 我的页面去广告",
+   "MeChenCC"
+  ],
+  "github-429-rewrite": [
+   "Github 429",
+   "MeChenCC"
+  ],
+  "google-3": [
+   "Google重定向",
+   "MeChenCC"
+  ],
+  "testflight-2": [
+   "TestFlight 解锁",
+   "MeChenCC"
+  ],
+  "missav": [
+   "AV去广告",
+   "MeChenCC"
+  ],
+  "ssh": [
+   "SSH Local",
+   "Cyberenchanter"
+  ],
+  "youtube-shorts-cleanup": [
+   "YouTube Shorts Cleanup",
+   "Cyberenchanter"
+  ],
+  "youtube-shorts-cleanup-mobile": [
+   "YouTube Shorts Cleanup (iOS app)",
+   "Cyberenchanter"
+  ],
+  "zhihu-5": [
+   "Zhihu Web",
+   "Cyberenchanter"
+  ],
+  "google-search-cleanup": [
+   "Google Search Cleanup",
+   "Cyberenchanter"
+  ],
+  "oppo-edl": [
+   "Oppo EDL API Mock",
+   "Cyberenchanter"
+  ],
+  "ad": [
+   "Ad",
+   "Cyberenchanter"
+  ],
+  "apple-news-2": [
+   "Apple News",
+   "Cyberenchanter"
+  ],
+  "blz": [
+   "Blizzard Override",
+   "Cyberenchanter"
+  ],
+  "disney-2": [
+   "Disney Override",
+   "Cyberenchanter"
+  ],
+  "bilibili-feed-cleanup": [
+   "Bilibili Feed Cleanup",
+   "Cyberenchanter"
+  ],
+  "bilibili-global": [
+   "📺 BiliBili: 🌐 Global",
+   "VirgilClyne"
+  ],
+  "bilibili-adblock-2": [
+   "📺 BiliBili: 🛡️ ADBlock",
+   "ClydeTime"
+  ],
+  "iringo-testflight": [
+   " iRingo: ✈ TestFlight",
+   "VirgilClyne"
+  ],
+  "iringo-news": [
+   " iRingo: 📰 News",
+   "VirgilClyne"
+  ],
+  "iringo-maps": [
+   " iRingo: 🗺️ Maps",
+   "VirgilClyne"
+  ],
+  "iringo-siri": [
+   " iRingo: ⭕ Siri",
+   "VirgilClyne"
+  ],
+  "iringo-weatherkit": [
+   " iRingo: 🌤 WeatherKit",
+   "VirgilClyne"
+  ],
+  "worldcup-surge": [
+   "世界杯赛程",
+   "vfelix7"
+  ],
+  "script-bench-surge": [
+   "脚本性能测试",
+   "vfelix7"
+  ],
+  "ip-purity-surge": [
+   "IP 纯净度",
+   "vfelix7"
+  ],
+  "media-ai-unlock-surge": [
+   "流媒体与 AI 解锁",
+   "vfelix7"
+  ],
+  "ippure-surge": [
+   "IP 纯净度 · IPPure",
+   "vfelix7"
+  ],
+  "script-hub-surge": [
+   "Script Hub: 重写 & 规则集转换",
+   "@小白脸 @xream @keywos @ckyb"
+  ],
+  "youtube-5": [
+   "YouTube去广告(>=iOS15)",
+   "app2smile"
+  ],
+  "zhihu-4": [
+   "知乎App去广告",
+   "app2smile"
+  ],
+  "vgtime-2": [
+   "vgTimeApp去广告",
+   "app2smile"
+  ],
+  "tieba-3": [
+   "贴吧去广告(>=iOS15)",
+   "app2smile"
+  ],
+  "tieba-mini": [
+   "贴吧部分去广告",
+   "app2smile"
+  ],
+  "qidian": [
+   "起点App去广告",
+   "app2smile"
+  ],
+  "qqnews": [
+   "腾讯新闻App去广告",
+   "app2smile"
+  ],
+  "bilibili-8": [
+   "bilibili去广告8.13(>=iOS15)",
+   "app2smile"
+  ],
+  "baidumap": [
+   "百度地图去广告(>=iOS15)",
+   "app2smile"
+  ],
+  "adsense": [
+   "广告联盟去广告",
+   "app2smile"
+  ],
+  "baidu-no-redirect": [
+   "百度搜索防跳转AppStore",
+   "app2smile"
+  ],
+  "xxyx": [
+   "晓晓优选",
+   "@Sliverkiss"
+  ],
+  "tuhu-2": [
+   "途虎养车",
+   "@Fokit"
+  ],
+  "tbsearch": [
+   "TB搜索广告再见",
+   "androidcn"
+  ],
+  "tonghuashun": [
+   "同花顺广告再见",
+   "androidcn"
+  ],
+  "samsclub": [
+   "samsclub",
+   "androidcn"
+  ],
+  "naixue": [
+   "奈雪",
+   "androidcn"
+  ],
+  "reddit-3": [
+   "Reddit",
+   "androidcn"
+  ],
+  "mxbc": [
+   "蜜雪冰城",
+   "@Sliverkiss"
+  ],
+  "jparking": [
+   "捷停车签到",
+   "@Fokit"
+  ],
+  "jdsearch": [
+   "JD搜索广告再见",
+   "androidcn"
+  ],
+  "hifini": [
+   "HiFini签到",
+   "androidcn"
+  ],
+  "dml": [
+   "达美乐匹萨",
+   "androidcn"
+  ],
+  "goofish": [
+   "咸鱼广告再见",
+   "androidcn"
+  ],
+  "wechatpay": [
+   "微付金币",
+   "@Fokit"
+  ],
+  "wechatantiad": [
+   "WeChat公众号屏蔽小程序广告",
+   "@Lentin"
+  ],
+  "vvebo-gitlab": [
+   " VVebo",
+   "suiyuran"
+  ],
+  "wanda": [
+   "万达智慧商业",
+   "@leiyiyan"
+  ],
+  "vvebo": [
+   " VVebo",
+   "suiyuran"
+  ],
+  "github429": [
+   "Github 429",
+   "androidcn"
+  ],
+  "vif": [
+   "VIF Excluded Routes",
+   "androidcn"
+  ],
+  "chatgpt-3": [
+   "ChatGPT Desktop",
+   "@Androidcn"
+  ],
+  "cloud189-cookie": [
+   "cloud.189.cn Cookie 提取器",
+   "androidcn"
+  ],
+  "ccblife-2": [
+   "建行生活签到",
+   "@Fokit"
+  ],
+  "httpdns-block": [
+   "🍟 Fries: 🚫 Block HTTPDNS",
+   "VirgilClyne"
+  ],
+  "netflix-beta": [
+   "🍟 Fries: Netflix",
+   "VirgilClyne"
+  ],
+  "httpdns-block-beta": [
+   "🍟 Fries: 🚫 Block HTTPDNS β",
+   "VirgilClyne"
+  ],
+  "general-mac": [
+   "🍟 Fries: 🌐 General Enhanced",
+   "VirgilClyne"
+  ],
+  "general": [
+   "🍟 Fries: 🌐 General Enhanced",
+   "VirgilClyne"
+  ],
+  "general-mac-beta": [
+   "🍟 Fries: 🌐 General Enhanced β",
+   "VirgilClyne"
+  ],
+  "fries-mitm": [
+   "🍟 Fries: 🔓 MitM",
+   "VirgilClyne"
+  ],
+  "general-beta": [
+   "🍟 Fries: 🌐 General Enhanced β",
+   "VirgilClyne"
+  ],
+  "disney-beta": [
+   "🍟 Fries: Disney+ β",
+   "VirgilClyne"
+  ],
+  "disney": [
+   "🍟 Fries: Disney+",
+   "VirgilClyne"
+  ],
+  "dns-2": [
+   "🍟 Fries: 🌐 DNS enhanced",
+   "VirgilClyne"
+  ],
+  "dns-beta": [
+   "🍟 Fries: 🌐 DNS enhanced β",
+   "VirgilClyne"
+  ],
+  "asn-china": [
+   "🍟 Fries: 🌐 ASN China",
+   "VirgilClyne"
+  ],
+  "fries-wechat-beta": [
+   "🍟 Fries: 💬 WeChat β",
+   "VirgilClyne"
+  ],
+  "fries-wechat": [
+   "🍟 Fries: 💬 WeChat",
+   "VirgilClyne"
+  ],
+  "fries-tiktok": [
+   "🍟 Fries: ♪ TikTok",
+   "VirgilClyne"
+  ],
+  "fries-speedtest-beta": [
+   "🍟 Fries: SpeedTest β",
+   "VirgilClyne & R·E"
+  ],
+  "fries-tiktok-beta": [
+   "🍟 Fries: ♪ TikTok β",
+   "VirgilClyne"
+  ],
+  "uris-test": [
+   "URIs",
+   "VirgilClyne"
+  ],
+  "iringo-weatherkit-rewrite": [
+   " iRingo: 🌤 WeatherKit (Rewrite)",
+   "VirgilClyne"
+  ],
+  "apple-tv-en": [
+   " Enable Apple TV app",
+   "NSRingo"
+  ],
+  "apple-tv-beta": [
+   " Enable Apple TV app",
+   "NSRingo"
+  ],
+  "apple-tv": [
+   " Enable Apple TV app",
+   "NSRingo"
+  ],
+  "siri-beta": [
+   " iRingo: ⭕ Siri & Search β",
+   "VirgilClyne"
+  ],
+  "siri-macos-beta": [
+   " iRingo: ⭕ Siri & Spotlight β",
+   "VirgilClyne"
+  ],
+  "siri-v2-macos-beta": [
+   " iRingo: ⭕ Siri β",
+   "VirgilClyne"
+  ],
+  "siri-suggestions-for-uppercase-proxy": [
+   " Enable Siri Suggestions",
+   "NSRingo"
+  ],
+  "siri-v2-beta": [
+   " iRingo: ⭕ Siri β",
+   "VirgilClyne"
+  ],
+  "siri-suggestions-for-surgio": [
+   " Enable Siri Suggestions",
+   "NSRingo"
+  ],
+  "siri-suggestions-for-divineengine": [
+   " Enable Siri Suggestions",
+   "NSRingo"
+  ],
+  "siri-suggestions-for-proxy": [
+   " Enable Siri Suggestions",
+   "NSRingo"
+  ],
+  "siri-suggestions-for-apple": [
+   " Enable Siri Suggestions",
+   "NSRingo"
+  ],
+  "siri-suggestions-for-apple-icon": [
+   " Enable Siri Suggestions",
+   "NSRingo"
+  ],
+  "siri-suggestions-for-acl4ssr": [
+   " Enable Siri Suggestions",
+   "NSRingo"
+  ],
+  "siri-suggestions-us": [
+   " Enable Siri Suggestions 🇺🇸US",
+   "NSRingo"
+  ],
+  "siri-suggestions-jp": [
+   " Enable Siri Suggestions 🇯🇵JP",
+   "NSRingo"
+  ],
+  "siri-suggestions-tw": [
+   " Enable Siri Suggestions 🇹🇼TW",
+   "NSRingo"
+  ],
+  "siri-suggestions": [
+   " Enable Siri Suggestions",
+   "NSRingo"
+  ],
+  "siri-suggestions-beta": [
+   " Enable Siri Suggestions",
+   "NSRingo"
+  ],
+  "apple-news-for-uppercase-proxy": [
+   " Unlock Apple News 🇺🇸US",
+   "NSRingo"
+  ],
+  "apple-news-for-us-icon-beta": [
+   " Unlock Apple News 🇺🇸US",
+   "NSRingo"
+  ],
+  "apple-news-for-us-icon": [
+   " Unlock Apple News 🇺🇸US",
+   "NSRingo"
+  ],
+  "apple-news-for-surgio": [
+   " Unlock Apple News 🇺🇸US",
+   "NSRingo"
+  ],
+  "apple-news-for-divineengine": [
+   " Unlock Apple News 🇺🇸US",
+   "NSRingo"
+  ],
+  "apple-news-for-proxy": [
+   " Unlock Apple News 🇺🇸US",
+   "NSRingo"
+  ],
+  "apple-news-for-apple-icon": [
+   " Unlock Apple News 🇺🇸US",
+   "NSRingo"
+  ],
+  "apple-news-for-apple-blank-icon": [
+   " Unlock Apple News 🇺🇸US",
+   "NSRingo"
+  ],
+  "apple-news-for-apple-news": [
+   " Unlock Apple News 🇺🇸US",
+   "NSRingo"
+  ],
+  "apple-news-for-acl4ssr": [
+   " Unlock Apple News 🇺🇸US",
+   "NSRingo"
+  ],
+  "apple-news-for-apple": [
+   " Unlock Apple News 🇺🇸US",
+   "NSRingo"
+  ],
+  "apple-news-beta": [
+   " Unlock Apple News 🇺🇸US",
+   "NSRingo"
+  ],
+  "apple-news": [
+   " Unlock Apple News 🇺🇸US",
+   "NSRingo"
+  ],
+  "iringo-mapkit-rewrite": [
+   " iRingo: 🗺️ MapKit (Rewrite)",
+   "VirgilClyne"
+  ],
+  "iringo-location": [
+   " iRingo: 📍 Location",
+   "VirgilClyne"
+  ],
+  "location-services": [
+   " Modify Location Services to 🇺🇳I18N",
+   "NSRingo"
+  ],
+  "location-services-beta": [
+   " Modify Location Services to 🇺🇳I18N",
+   "NSRingo"
+  ],
+  "geo-services-us": [
+   " Redirect Geo Services to 🇺🇸US",
+   "NSRingo"
+  ],
+  "geo-services-uk": [
+   " Response Geo Services to 🇬🇧UK",
+   "NSRingo"
+  ],
+  "geo-services-tw": [
+   " Response Geo Services to 🇹🇼TW",
+   "NSRingo"
+  ],
+  "geo-services-jp": [
+   " Response Geo Services to 🇯🇵JP",
+   "NSRingo"
+  ],
+  "geo-services-hk": [
+   " Response Geo Services to 🇭🇰HK",
+   "NSRingo"
+  ],
+  "geo-services-cn": [
+   " Response Geo Services to 🇨🇳CN",
+   "NSRingo"
+  ],
+  "geo-services-au": [
+   " Response Geo Services to 🇦🇺AU",
+   "NSRingo"
+  ],
+  "geo-services": [
+   " Response Geo Services to 🇺🇸US",
+   "NSRingo"
+  ],
+  "apple-maps-cn": [
+   " Redirect Apple Maps to 🇨🇳CN",
+   "NSRingo"
+  ],
+  "apple-maps": [
+   " Redirect Apple Maps to 🇺🇸US",
+   "NSRingo"
+  ],
+  "apple-maps-beta": [
+   " Redirect Apple Maps to 🇺🇳I18N",
+   "NSRingo"
+  ],
+  "weather-2": [
+   "今日天气",
+   "IBL3ND"
+  ],
+  "today-almanac": [
+   "今日黄历",
+   "IBL3ND"
+  ],
+  "netinfo": [
+   "网络信息面板",
+   "IBL3ND"
+  ],
+  "subscription-info": [
+   "机场流量信息",
+   "IBL3ND"
+  ],
+  "itunes": [
+   "iTunes",
+   "@ddm1023"
+  ],
+  "crypto-2": [
+   "加密货币",
+   "IBL3ND"
+  ],
+  "oil-price": [
+   "实时油价模块",
+   "IBL3ND"
+  ],
+  "netspeed": [
+   "NetSpeed",
+   "IBL3ND"
+  ],
+  "chatgpt-2": [
+   "ChatGPT Panel",
+   "keywos wuhu_zz 整点猫咪"
+  ],
+  "get-10000-cookie": [
+   "中国电信 Cookie",
+   "FoKit"
+  ],
+  "get-jd-wskey": [
+   "京东 WSKEY",
+   "FoKit"
+  ],
+  "geocaching-helper": [
+   "Geocaching 助手",
+   "FoKit"
+  ],
+  "dualsubs-youtube-mitm": [
+   "🍿️ DualSubs: ▶️ YouTube 🔓",
+   "VirgilClyne"
+  ],
+  "dualsubs": [
+   "🍿️ DualSubs: 🎦 Streaming Media",
+   "VirgilClyne"
+  ],
+  "dualsubs-universal-mitm": [
+   "🍿️ DualSubs: 🎦 Universal 🔓",
+   "VirgilClyne"
+  ],
+  "dualsubs-mitm": [
+   "🍿️ DualSubs: 🎦 Streaming Media 🔓",
+   "VirgilClyne"
+  ],
+  "dualsubs-apple": [
+   "🍿️ DualSubs: TV & Fitness 兼容模式",
+   "VirgilClyne"
+  ],
+  "dualsubs-apple-beta": [
+   "🍿️ DualSubs: TV & Fitness 兼容模式 β",
+   "VirgilClyne"
+  ],
+  "dualsubs-spotify-transcripts": [
+   "🍿️ DualSubs: 🎵 Spotify Transcripts",
+   "VirgilClyne"
+  ],
+  "dualsubs-spotify-transcripts-beta": [
+   "🍿️ DualSubs: 🎵 Spotify Transcripts β",
+   "VirgilClyne"
+  ],
+  "dualsubs-netflix-mitm": [
+   "🍿️ DualSubs: 🇳 Netflix 🔓",
+   "VirgilClyne"
+  ],
+  "dualsubs-netflix-test": [
+   "🍿️ DualSubs: 🇳 Netflix",
+   "VirgilClyne"
+  ],
+  "bilibili-adblock-workers": [
+   "📺 BiliBili: 🛡️ ADBlock (Rewrite)",
+   "ClydeTime"
+  ],
+  "nobyda": [
+   "NobyDa",
+   "elnfnoosm"
+  ],
+  "youtubeads-2": [
+   "Youtube (Music) Enhance",
+   "elnfnoosm"
+  ],
+  "google-2": [
+   "Google Rewrite",
+   "elnfnoosm"
+  ],
+  "aiqicha": [
+   "爱企查",
+   "@KELI@litieyin"
+  ],
+  "sub-info-2": [
+   "面板-机场信息",
+   "cc63"
+  ],
+  "hide-vpn-icon-3": [
+   "Hide VPN Icon",
+   "blankmagic"
+  ],
+  "jd-price-3": [
+   "京东比价",
+   "funnyzak"
+  ],
+  "youtube-4": [
+   "YouTube RmAd",
+   "ppproxy"
+  ],
+  "weibo-3": [
+   "Weibo",
+   "Tartarus2014"
+  ],
+  "tieba-2": [
+   "贴吧净化",
+   "Rabbit-Spec"
+  ],
+  "jd-2": [
+   "JD iOS Tasks&Cookies Module",
+   "Tartarus2014"
+  ],
+  "netflix-rating-2": [
+   "Display Netflix Ratings",
+   "deezertidal"
+  ],
+  "hide-vpn-icon-2": [
+   "Hide VPN Icon",
+   "Rabbit-Spec"
+  ],
+  "sub-info": [
+   "机场流量信息",
+   "Rabbit-Spec"
+  ],
+  "hide-vpn-icon": [
+   "ASurge: iOS Hide VPN Icon",
+   "Aoang"
+  ],
+  "jd-price": [
+   "京东比价",
+   "BlackSpacee"
+  ],
+  "tieba": [
+   "贴吧去广告",
+   "@app2smile"
+  ],
+  "youtube": [
+   "Youtube (Music) Enhance",
+   "BlackSpacee"
+  ],
+  "coolapk": [
+   "酷安",
+   "@RuCu6"
+  ],
+  "jd": [
+   "京东去广告",
+   "@RuCu6"
+  ],
+  "netflix-rating": [
+   "Netflix IMDB 評分",
+   "Black-Magic-Lab"
+  ],
+  "mitm": [
+   "ASurge: MitM",
+   "Aoang"
+  ],
+  "appremoveads": [
+   "AppRemoveAds",
+   "gys619"
+  ],
+  "bilibili-remove-ads": [
+   "哔哩哔哩去广告",
+   "kokoryh"
+  ],
+  "test": [
+   "面板-流媒体检测",
+   "cc63"
+  ],
+  "mitm-all": [
+   "MitM All",
+   "blankmagic"
+  ],
+  "outbound-mode": [
+   "Auto Outbound Mode",
+   "blankmagic"
+  ],
+  "compatibility-mode": [
+   "TUN Only",
+   "blankmagic"
+  ],
+  "dns": [
+   "DNS",
+   "blankmagic"
+  ],
+  "gamemode": [
+   "Game Console SNAT",
+   "blankmagic"
+  ],
+  "githubprivate": [
+   "Github Private",
+   "blankmagic"
+  ],
+  "redirect": [
+   "Redirect",
+   "blackmatrix7"
+  ],
+  "net-wifi-assist": [
+   "ASurge: WiFi Assist",
+   "Aoang"
+  ],
+  "kuaishou-2": [
+   "kuaishou Rewrite",
+   "yxjxx"
+  ],
+  "tiktok-3": [
+   "TikTok Unlock",
+   "funnyzak"
+  ],
+  "fanqienovel-2": [
+   "番茄小说",
+   "zqzess"
+  ],
+  "caixin": [
+   "财新网",
+   "奶思"
+  ],
+  "csdn": [
+   "CSDN",
+   "奶思"
+  ],
+  "bilibili-7": [
+   "哔哩哔哩增强模组",
+   "zqzess"
+  ],
+  "shenzhentong": [
+   "深圳通",
+   "奶思"
+  ],
+  "tencent-2": [
+   "腾讯大王卡动态免流@prod",
+   "gsons"
+  ],
+  "spotify-3": [
+   "Spotify RmAd",
+   "ppproxy"
+  ],
+  "reddit-2": [
+   "All about Reddit",
+   "ppproxy"
+  ],
+  "smzdm-3": [
+   "Remove some ADs in SMZDM",
+   "blackmatrix7"
+  ],
+  "bing-3": [
+   "Bing",
+   "yxjxx"
+  ],
+  "iqiyi-3": [
+   "爱奇艺签到",
+   "yxjxx"
+  ],
+  "bodianmusic-3": [
+   "波点音乐",
+   "zqzess"
+  ],
+  "zhihu-3": [
+   "知乎增强",
+   "zqzess"
+  ],
+  "wps-4": [
+   "WPS@prod",
+   "gsons"
+  ],
+  "test-emby": [
+   "ASurge: Test Emby",
+   "Aoang"
+  ],
+  "net-all-hybrid": [
+   "ASurge: All Hybrid",
+   "Aoang"
+  ],
+  "skip-proxy-2": [
+   "SkipProxy",
+   "zqzess"
+  ],
+  "exclude-cidr": [
+   "ASurge: Exclude CIDR",
+   "Aoang"
+  ],
+  "google-cn": [
+   "ASurge: 谷歌中国重定向",
+   "Aoang"
+  ],
+  "real-ip": [
+   "ASurge: Real IP",
+   "Aoang"
+  ],
+  "bilibili-6": [
+   "bilibili去广告(iOS15)",
+   "yxjxx"
+  ],
+  "test-pixiv": [
+   "ASurge: Test Pixiv",
+   "Aoang"
+  ],
+  "dns-mapping": [
+   "ASurge: DNS Mapping",
+   "Aoang"
+  ],
+  "news": [
+   "News+",
+   "cc63"
+  ],
+  "google-search-for-ddg-bangs": [
+   "Google Search for !: DuckDuckGo Bangs",
+   "bit-kitchen"
+  ],
+  "google-search-for-bdm": [
+   "Google Search for bdm: map.baidu.com",
+   "bit-kitchen"
+  ],
+  "google-search-for-jdo": [
+   "Google Search for jdo: order.jd.com",
+   "bit-kitchen"
+  ],
+  "google-search-for-hilton": [
+   "Google Search for hilton: www.hilton.com/en/",
+   "bit-kitchen"
+  ],
+  "google-search-for-google": [
+   "Google Search for g: www.google.com",
+   "bit-kitchen"
+  ],
+  "dns-fake-no-ip": [
+   "DNS Fake No IP",
+   "bit-kitchen"
+  ],
+  "dns-fake-ip-gstatic": [
+   "Fake IP for gstatic",
+   "bit-kitchen"
+  ],
+  "google-search-for-ipsb": [
+   "Google Search for IP.SB",
+   "bit-kitchen"
+  ],
+  "firewall": [
+   "app防火墙",
+   "zqzess"
+  ],
+  "google-search-for-ikea": [
+   "Google Search for ikea: www.ikea.cn",
+   "bit-kitchen"
+  ],
+  "google-search-cn-to-com": [
+   "Google Search redirect CN to COM",
+   "bit-kitchen"
+  ],
+  "google-search-for-abbr": [
+   "Google Search for abbr: www.abbreviations.com",
+   "bit-kitchen"
+  ],
+  "daysmatter": [
+   "倒数日",
+   "zqzess"
+  ],
+  "adblock": [
+   "广告屏蔽",
+   "zqzess"
+  ],
+  "bookmarks-ip": [
+   "Bookmarks for IP",
+   "bit-kitchen"
+  ],
+  "google-search-for-ipinfo": [
+   "Google Search for ipinfo: ipinfo.io",
+   "bit-kitchen"
+  ],
+  "covid19": [
+   "COVID-19面板 @zqzess",
+   "zqzess"
+  ],
+  "bing-cn-to-google": [
+   "Bing CN to Google",
+   "bit-kitchen"
+  ],
+  "google-search-for-bing": [
+   "Google Search for bing: www.bing.com",
+   "bit-kitchen"
+  ],
+  "google-search-for-amap": [
+   "Google Search for amap: www.amap.com",
+   "bit-kitchen"
+  ],
+  "bookmarks-ecommerce-cn": [
+   "Bookmarks for E-commerce CN",
+   "bit-kitchen"
+  ],
+  "dns-fake-all-ip": [
+   "DNS Fake All IP",
+   "bit-kitchen"
+  ],
+  "google-search-for-bd": [
+   "Google Search for bd: www.baidu.com",
+   "bit-kitchen"
+  ],
+  "ktv": [
+   "KTV@prod",
+   "gsons"
+  ],
+  "tunonly": [
+   "Tun Only",
+   "zqzess"
+  ],
+  "chipper-usdt": [
+   "Chipper 取得入金地址",
+   "Black-Magic-Lab"
+  ],
+  "mcdonalds-use-point": [
+   "麥當勞自動簽到（花費積分）",
+   "Black-Magic-Lab"
+  ],
+  "pingan": [
+   "平安白云@prod",
+   "gsons"
+  ],
+  "ozan-get-uuid": [
+   "Ozan 取得 UUID",
+   "Black-Magic-Lab"
+  ],
+  "10086-tpl": [
+   "青海移动@${env}",
+   "gsons"
+  ],
+  "qsearchmac": [
+   "聚合搜索mac版 @zqzess",
+   "zqzess"
+  ],
+  "fet-get-token": [
+   "遠傳心生活取得 token",
+   "Black-Magic-Lab"
+  ],
+  "proxyonly": [
+   "ProxyOnly",
+   "zqzess"
+  ],
+  "iphone-check-store": [
+   "iPhone/iPad 直營店庫存檢查",
+   "Black-Magic-Lab"
+  ],
+  "ozan-fake-uuid": [
+   "Ozan 偽造 UUID",
+   "Black-Magic-Lab"
+  ],
+  "bing-2": [
+   "必应@prod",
+   "gsons"
+  ],
+  "gsonhub": [
+   "gsonhub@prod的脚本v=egfr",
+   "gsons"
+  ],
+  "tencent-tpl": [
+   "腾讯大王卡动态免流@${env}",
+   "gsons"
+  ],
+  "timecard-2": [
+   "节假日倒计时",
+   "zqzess"
+  ],
+  "cloud-tpl": [
+   "筋斗云@${env}",
+   "gsons"
+  ],
+  "ptt": [
+   "PTT 跳過年齡驗證",
+   "Black-Magic-Lab"
+  ],
+  "telecom": [
+   "中国电信@prod",
+   "gsons"
+  ],
+  "demo": [
+   "开发示例@prod",
+   "gsons"
+  ],
+  "refix": [
+   "ReFix",
+   "zqzess"
+  ],
+  "unicom-tpl": [
+   "中国联通@${env}",
+   "gsons"
+  ],
+  "wps-2": [
+   "WPS会员",
+   "I-am-R-E"
+  ],
+  "qmusicad": [
+   "qq音乐去广告",
+   "zqzess"
+  ],
+  "boxswitcher": [
+   "Box.js Switcher",
+   "yxjxx"
+  ],
+  "facebook-block-sdk": [
+   "Facebook SDK 阻擋",
+   "Black-Magic-Lab"
+  ],
+  "futadns": [
+   "FutaDNS (futa.gg)",
+   "Black-Magic-Lab"
+  ],
+  "momo-checkin": [
+   "Momo 每日簽到",
+   "Black-Magic-Lab"
+  ],
+  "mcdonalds-token": [
+   "麥當勞取得 token",
+   "Black-Magic-Lab"
+  ],
+  "bing-tpl": [
+   "必应@${env}",
+   "gsons"
+  ],
+  "baiduwp-tpl": [
+   "百度网盘直链@${env}",
+   "gsons"
+  ],
+  "blackssl": [
+   "BlackSSL",
+   "yxjxx"
+  ],
+  "fet-checkin": [
+   "遠傳心生活自動簽到",
+   "Black-Magic-Lab"
+  ],
+  "telecom-tpl": [
+   "中国电信@${env}",
+   "gsons"
+  ],
+  "njtechautologin": [
+   "NjetchAutoLogin",
+   "zqzess"
+  ],
+  "qsearch-2": [
+   "聚合搜索 @zqzess",
+   "zqzess"
+  ],
+  "github-private-repo": [
+   "GitHub Private Access",
+   "@Peng-YM"
+  ],
+  "notification": [
+   "通知推送",
+   "BlackSpacee"
+  ],
+  "autoipv6": [
+   "Auto IPv6",
+   "BlackSpacee"
+  ],
+  "saferedirect": [
+   "SafeRedirect",
+   "blackmatrix7"
+  ],
+  "endlessgoogle": [
+   "Google 搜索自动翻页",
+   "tumpio"
+  ],
+  "wechat110": [
+   "微信外部链接解锁",
+   "@zZPiglet"
+  ],
+  "adrive": [
+   "阿里云盘",
+   "chxm1023"
+  ],
+  "vvebo-repair": [
+   "VVebo时间线修复",
+   "suiyuran"
+  ],
+  "ipv6": [
+   "IPv6",
+   "BlackSpacee"
+  ],
+  "qx-resource-preview": [
+   "预览 QX 资源",
+   "BlackSpacee"
+  ],
+  "testflight-account": [
+   "TestFlight账户管理",
+   "BlackSpacee"
+  ],
+  "googlecaptcha-2": [
+   "Google人机验证",
+   "NobyDa"
+  ],
+  "loonredirect": [
+   "Loon Redirect",
+   "cc63"
+  ],
+  "weather": [
+   "今日天气",
+   "BlackSpacee"
+  ],
+  "adrivecheckin-token": [
+   "阿里网盘token获取",
+   "zqzess"
+  ],
+  "camscanner-2": [
+   "扫描全能王",
+   "NobyDa"
+  ],
+  "skipcheck": [
+   "Skip Proxy Check",
+   "ppproxy"
+  ],
+  "rates": [
+   "当前汇率",
+   "BlackSpacee"
+  ],
+  "network-x": [
+   "网络信息 𝕏",
+   "@keywos @xream https://t.me/zhetengsha"
+  ],
+  "soutushenqi": [
+   "搜图神器",
+   "@chxm1023"
+  ],
+  "adrivecheckin-test": [
+   "阿里网盘签到测试",
+   "zqzess"
+  ],
+  "kill-active": [
+   "打断请求",
+   "BlackSpacee"
+  ],
+  "block-quic": [
+   "Block QUIC Protocol",
+   "ppproxy"
+  ],
+  "skip-proxy-lists": [
+   "Skip Proxy And Real-IP Lists",
+   "BlackSpacee"
+  ],
+  "302": [
+   "302 Rewrite",
+   "ppproxy"
+  ],
+  "adrivecheckin-token-test": [
+   "阿里网盘签到token获取测试",
+   "zqzess"
+  ],
+  "ilovepdf": [
+   "i Love PDF",
+   "Marol62926"
+  ],
+  "crypto": [
+   "Crypto",
+   "@xream https://t.me/zhetengsha"
+  ],
+  "network-speed": [
+   "网络速率",
+   "BlackSpacee"
+  ],
+  "networkfirewall": [
+   "网络防火墙",
+   "BlackSpacee"
+  ],
+  "url-locally-redirect-to-target": [
+   "URL Locally Redirect to Target",
+   "bit-kitchen"
+  ],
+  "allai": [
+   "All about AI",
+   "ppproxy"
+  ],
+  "gasolinepricepanel": [
+   "油价面板",
+   "zqzess"
+  ],
+  "pixelanceai": [
+   "Pixelance",
+   "@89996462"
+  ],
+  "v2freecheckin-cookie": [
+   "v2free机场签到cookie获取 @zqzess",
+   "zqzess"
+  ],
+  "picesw": [
+   "Picsew",
+   "@89996462"
+  ],
+  "rulematchingtime": [
+   "Rule Macthing Time",
+   "001,mieq"
+  ],
+  "google-search-for-ddg-backslash": [
+   "Google Search for \\: DuckDuckGo I'm feeling lucky",
+   "bit-kitchen"
+  ],
+  "baimiao": [
+   "白描",
+   "Hausd0rff"
+  ],
+  "billboard": [
+   "Billboard Ranking",
+   "BlackSpacee"
+  ],
+  "functionstatus": [
+   "Functionstatus",
+   "BlackSpacee"
+  ],
+  "musixmatch": [
+   "Musixmatch",
+   "Marol62926"
+  ],
+  "qinlin": [
+   "Block Qinlin AD",
+   "ppproxy"
+  ],
+  "jdhprice": [
+   "JD historical price",
+   "ppproxy"
+  ],
+  "gaoding": [
+   "稿定设计",
+   "@ios151"
+  ],
+  "flushdns": [
+   "Flush DNS",
+   "BlackSpacee"
+  ],
+  "unicom": [
+   "中国联通@prod",
+   "gsons"
+  ],
+  "kagi": [
+   "Safari Kagi 搜尋",
+   "Black-Magic-Lab"
+  ],
+  "10086-2": [
+   "青海移动@prod",
+   "gsons"
+  ],
+  "youtubead-2": [
+   "Block YouTube Advertising",
+   "zqzess"
+  ],
+  "adblock-lite": [
+   "广告屏蔽lite",
+   "zqzess"
+  ],
+  "qsearchddg": [
+   "Safari聚合搜搜索DuckDuckGo版",
+   "zqzess"
+  ],
+  "sevencat": [
+   "七猫小说",
+   "zqzess"
+  ],
+  "sniff-tpl": [
+   "流媒体资源嗅探@${env}",
+   "gsons"
+  ],
+  "mycookie": [
+   "自用cookie",
+   "zqzess"
+  ],
+  "iphone-get-model": [
+   "iPhone/iPad 直營店庫存檢查 - 獲得機型代碼",
+   "Black-Magic-Lab"
+  ],
+  "cloud": [
+   "筋斗云@prod",
+   "gsons"
+  ],
+  "mywebuse": [
+   "网页使用优化",
+   "zqzess"
+  ],
+  "google-search-for-ddg": [
+   "Google Search for ddg: www.duckduckgo.com",
+   "bit-kitchen"
+  ],
+  "google-search-for-hiltonzh": [
+   "Google Search for hiltonzh: www.hilton.com/zh-hans/",
+   "bit-kitchen"
+  ],
+  "okx-freekick": [
+   "OKX 自由球 2026",
+   "Black-Magic-Lab"
+  ],
+  "pingan-tpl": [
+   "平安白云@${env}",
+   "gsons"
+  ],
+  "surgepro-2": [
+   "SurgePro",
+   "zqzess"
+  ],
+  "binance-price": [
+   "幣安價格面板",
+   "Black-Magic-Lab"
+  ],
+  "google-search-for-gm": [
+   "Google Search for gm: www.google.com/maps/",
+   "bit-kitchen"
+  ],
+  "txdwk": [
+   "腾讯大王卡动态免流@prod",
+   "gsons"
+  ],
+  "sniff": [
+   "流媒体资源嗅探@prod",
+   "gsons"
+  ],
+  "qzoneadblock-2": [
+   "qq空间广告屏蔽",
+   "zqzess"
+  ],
+  "rewrite": [
+   "重定向",
+   "zqzess"
+  ],
+  "hiraku-info": [
+   "皮樂今天翻車了嗎",
+   "Black-Magic-Lab"
+  ],
+  "baiduadblock": [
+   "百度系 @zqzess",
+   "zqzess"
+  ],
+  "line-ad": [
+   "LINE 廣告阻擋",
+   "Black-Magic-Lab"
+  ],
+  "ptt-imgur-fix": [
+   "PTT Imgur 修正",
+   "Black-Magic-Lab"
+  ],
+  "demo-tpl": [
+   "开发示例@${env}",
+   "gsons"
+  ],
+  "opencat-custom-model": [
+   "OpenCat 自訂模型",
+   "Black-Magic-Lab"
+  ],
+  "baiduwp": [
+   "百度网盘直链@prod",
+   "gsons"
+  ],
+  "ktv-tpl": [
+   "KTV@${env}",
+   "gsons"
+  ],
+  "mcdonalds": [
+   "麥當勞自動簽到",
+   "Black-Magic-Lab"
+  ],
+  "check-futadns": [
+   "FutaDNS 檢查面板",
+   "Black-Magic-Lab"
+  ],
+  "mcdonalds-version-bypass": [
+   "麥當勞繞過版本檢查",
+   "Black-Magic-Lab"
+  ],
+  "google-search-for-gt": [
+   "Google Search for gt: translate.google.com",
+   "bit-kitchen"
+  ],
+  "shopee-delivery-bot": [
+   "蝦皮自動追蹤物流",
+   "Black-Magic-Lab"
+  ],
+  "google-search-for-jd": [
+   "Google Search for jd: search.jd.com",
+   "bit-kitchen"
+  ],
+  "threads-image-fix": [
+   "Threads 圖片修復",
+   "Black-Magic-Lab"
+  ],
+  "shopee-auto-crop": [
+   "蝦蝦果園自動搶種子",
+   "Black-Magic-Lab"
+  ],
+  "aliyunpancheckin": [
+   "阿里云盘签到",
+   "yxjxx"
+  ],
+  "surge-check": [
+   "Surge 功能檢查",
+   "Black-Magic-Lab"
+  ],
+  "capturemode": [
+   "captureMode",
+   "yxjxx"
+  ],
+  "ytnoproxy": [
+   "YTNoProxy",
+   "yxjxx"
+  ],
+  "bilibili-lite": [
+   "哔哩哔哩增强模组lite版",
+   "zqzess"
+  ],
+  "shopee-auto-water": [
+   "蝦蝦果園自動化",
+   "Black-Magic-Lab"
+  ],
+  "kuwo": [
+   "酷我增强模组",
+   "zqzess"
+  ],
+  "googlecn2com": [
+   "GoogleCN2COM",
+   "yxjxx"
+  ],
+  "grouppanel": [
+   "groupPanel",
+   "zqzess"
+  ],
+  "trafficstatistics": [
+   "流量统计",
+   "zqzess"
+  ],
+  "shopee-checkin2": [
+   "蝦皮每日自動簽到2",
+   "Black-Magic-Lab"
+  ],
+  "skip-proxy": [
+   "ASurge: Skip Proxy",
+   "Aoang"
+  ],
+  "disneyplus": [
+   "DisneyPlus",
+   "yxjxx"
+  ],
+  "twitter-image": [
+   "Twitter Image Fix",
+   "Black-Magic-Lab"
+  ],
+  "bodianmusic": [
+   "波点音乐",
+   "@chxm1023"
+  ],
+  "dingdong": [
+   "叮咚买菜",
+   "yxjxx"
+  ],
+  "whosis-sayings": [
+   "是誰在講幹話",
+   "Black-Magic-Lab"
+  ],
+  "mimt-all-hostnames": [
+   "MitM All Hostnames",
+   "yxjxx"
+  ],
+  "mtmaicai": [
+   "美团买菜",
+   "yxjxx"
+  ],
+  "fantastical": [
+   "Fantastical",
+   "yxjxx"
+  ],
+  "notability": [
+   "Notability",
+   "yxjxx"
+  ],
+  "shein-checkin": [
+   "SHEIN 每日自動簽到",
+   "Black-Magic-Lab"
+  ],
+  "nicegram-2": [
+   "Nicegram",
+   "yxjxx"
+  ],
+  "wps-tpl": [
+   "WPS@${env}",
+   "gsons"
+  ],
+  "getcookies": [
+   "Get Cookies",
+   "yxjxx"
+  ],
+  "shopee-checkin": [
+   "蝦皮每日自動簽到",
+   "Black-Magic-Lab"
+  ],
+  "shopee-token": [
+   "蝦皮取得 token",
+   "Black-Magic-Lab"
+  ],
+  "panels": [
+   "Panels",
+   "yxjxx"
+  ],
+  "flyert": [
+   "叮咚买菜",
+   "yxjxx"
+  ],
+  "oclean": [
+   "oclean",
+   "yxjxx"
+  ],
+  "hot-film": [
+   "热映电影",
+   "BlackSpacee"
+  ],
+  "interface-info": [
+   "网络接口信息",
+   "@xream https://t.me/zhetengsha"
+  ],
+  "switchgamepricemonitor": [
+   "switch游戏价格监控 @zqzess",
+   "zqzess"
+  ],
+  "ipinfo-mcdasheng": [
+   "ipInfo",
+   "@MCdasheng"
+  ],
+  "surge-takeover-mode-proxy-only": [
+   "Surge Takeover Mode: Proxy Only",
+   "bit-kitchen"
+  ],
+  "jijianhuilv": [
+   "极简汇率解锁",
+   "@chxm1023"
+  ],
+  "keep": [
+   "Keep",
+   "89996462"
+  ],
+  "ipinfo-xream": [
+   "IP 信息",
+   "BlackSpacee"
+  ],
+  "url-rewrite-2": [
+   "URL Rewrite",
+   "funnyzak"
+  ],
+  "xunlei": [
+   "迅雷",
+   "@89996462"
+  ],
+  "chatgpt": [
+   "ChatGPT Panel",
+   "keywos wuhu_zz 整点猫咪"
+  ],
+  "surge-takeover-mode-non-default-route": [
+   "Surge Takeover Mode: Non-Default Route",
+   "bit-kitchen"
+  ],
+  "wechat-image-hotlink-fix": [
+   "微信图片外链修复",
+   "bit-kitchen"
+  ],
+  "local-dns-mapping": [
+   "[Sukka] Local DNS Mapping",
+   "BlackSpacee"
+  ],
+  "renrenshipin": [
+   "人人视频",
+   "chxm1023"
+  ],
+  "zuotangall": [
+   "佐糖",
+   "@89996462"
+  ],
+  "surge-takeover-mode-priority-takeover-by-proxy": [
+   "Surge Takeover Mode: Priority Takeover by Proxy",
+   "bit-kitchen"
+  ],
+  "vscopro": [
+   "VSCO",
+   "chxm1023"
+  ],
+  "gofans": [
+   "AppStore限免APP",
+   "BlackSpacee"
+  ],
+  "icloud-contacts-drop-nx-domains": [
+   "iCloud Contacts Drop Non-Existent Domains",
+   "bit-kitchen"
+  ],
+  "spotify": [
+   "Spotify解锁",
+   "@app2smile"
+  ],
+  "tiebadailybonus": [
+   "🐻 百度贴吧 [签到]",
+   "NobyDa"
+  ],
+  "testflightaccount-2": [
+   "TestFlight账户管理",
+   "NobyDa"
+  ],
+  "wechat": [
+   "WeChat RmAd",
+   "ppproxy"
+  ],
+  "googlecaptcha": [
+   "Google人机验证",
+   "BlackSpacee"
+  ],
+  "bilicomicsdailybonus": [
+   "🐻 哔哩哔哩漫画 [签到]",
+   "NobyDa"
+  ],
+  "imcaht": [
+   "imChat test",
+   "ppproxy"
+  ],
+  "startupads": [
+   "StartUpAds",
+   "gys619"
+  ],
+  "quarkv2": [
+   "quarkV2",
+   "gys619"
+  ],
+  "generalsettings": [
+   "GeneralSettings",
+   "gys619"
+  ],
+  "rewriterules": [
+   "Ad rewrite rules, By NobyDa",
+   "NobyDa"
+  ],
+  "module-2": [
+   "蜜雪冰城签到",
+   "gys619"
+  ],
+  "disneyrating": [
+   "Disney+评分",
+   "NobyDa"
+  ],
+  "getcookie": [
+   "🐻 签到脚本Cookie获取",
+   "NobyDa"
+  ],
+  "openai": [
+   "openai",
+   "ppproxy"
+  ],
+  "black-http-dns": [
+   "拦截httpdns",
+   "gys619"
+  ],
+  "ipa-install": [
+   "IPA应用辅助安装器",
+   "NobyDa"
+  ],
+  "private": [
+   "private ads",
+   "ppproxy"
+  ],
+  "stripe": [
+   "stripe",
+   "ppproxy"
+  ],
+  "kuaikancomicsdailybonus": [
+   "🐻 快看漫画 [签到]",
+   "NobyDa"
+  ],
+  "huijudongmanads": [
+   "荟聚动漫",
+   "NobyDa"
+  ],
+  "ua4edge": [
+   "User-Agent for Edge",
+   "ppproxy"
+  ],
+  "youtube-2": [
+   "Block YouTube Advertising",
+   "blankmagic"
+  ],
+  "bilicomicsexchangepoints": [
+   "🐻 哔哩哔哩漫画 [积分抢购]",
+   "NobyDa"
+  ],
+  "ctripdailybonus": [
+   "🐻 携程旅行 [签到]",
+   "NobyDa"
+  ],
+  "advertising-mitm": [
+   "Advertising MITM",
+   "gys619"
+  ],
+  "newbing": [
+   "New Bing for other browsers",
+   "NobyDa"
+  ],
+  "module": [
+   "奶茶多合一签到",
+   "gys619"
+  ],
+  "bahamutanimeads": [
+   "动画疯",
+   "NobyDa"
+  ],
+  "testflightdownload": [
+   "TestFlight区域限制解除",
+   "NobyDa"
+  ],
+  "dlm": [
+   "dlm",
+   "gys619"
+  ],
+  "pop": [
+   "block pop ads",
+   "ppproxy"
+  ],
+  "iqiyidailybonus": [
+   "🐻 爱奇艺 [会员签到]",
+   "NobyDa"
+  ],
+  "tiktok-kr": [
+   "TikTok Unlock for KR",
+   "ppproxy"
+  ],
+  "bahamutdailybonus": [
+   "🐻 巴哈姆特 [签到]",
+   "NobyDa"
+  ],
+  "urlrewrite4ad": [
+   "Old URL Rewrite rules for Advertising",
+   "ppproxy"
+  ],
+  "qzoneadblock": [
+   "QQ空间广告屏蔽",
+   "@zqzess"
+  ],
+  "10086": [
+   "中国移动 去广告",
+   "BlackSpacee"
+  ],
+  "wechatadblock": [
+   "微信公众号去广告",
+   "@RuCu6"
+  ],
+  "ximalaya": [
+   "喜马拉雅净化",
+   "@ClydeTime"
+  ],
+  "meituan": [
+   "美团",
+   "@RuCu6"
+  ],
+  "mini-program-ddgksf2013": [
+   "顺丰速运",
+   "@ddgksf2013"
+  ],
+  "doubanwebsite": [
+   "豆瓣电影移动版网页优化",
+   "@ddgksf2013 @Neurogram"
+  ],
+  "webadblock": [
+   "影视网站去广告",
+   "@ddgksf2013"
+  ],
+  "keepadblock": [
+   "Keep",
+   "@Maasea"
+  ],
+  "mini-program-fmz200": [
+   "App&小程序净化合集",
+   "@fmz200 @28413761"
+  ],
+  "555ad": [
+   "555电影",
+   "@ddgksf2013"
+  ],
+  "10010": [
+   "中国联通 去广告",
+   "BlackSpacee"
+  ],
+  "cainiao": [
+   "菜鸟",
+   "@ddgksf2013"
+  ],
+  "surge-block-quic-per-policy": [
+   "Surge block-quic: per-policy",
+   "bit-kitchen"
+  ],
+  "surge-takeover-mode-proxy-vif": [
+   "Surge Takeover Mode: Proxy + VIF",
+   "bit-kitchen"
+  ],
+  "google-search-for-tb": [
+   "Google Search for tb: s.taobao.com",
+   "bit-kitchen"
+  ],
+  "google-search-for-ojad": [
+   "Google Search for ojad: www.gavo.t.u-tokyo.ac.jp/ojad/",
+   "bit-kitchen"
+  ],
+  "adrivecrack-test": [
+   "阿里网盘crack 测试 @zqzess",
+   "zqzess"
+  ],
+  "wncalendar": [
+   "黄历面板",
+   "zqzess"
+  ],
+  "surge-block-quic-always-allow": [
+   "Surge block-quic: always-allow",
+   "bit-kitchen"
+  ],
+  "harness-enhance": [
+   "Harness Enhance",
+   "bit-kitchen"
+  ],
+  "google-search-for-pkgs": [
+   "Google Search for pkgs: pkgs.org/search/",
+   "bit-kitchen"
+  ],
+  "surge-block-quic-all": [
+   "Surge block-quic: all",
+   "bit-kitchen"
+  ],
+  "google-search-for-xhs": [
+   "Google Search for xhs: www.xiaohongshu.com",
+   "bit-kitchen"
+  ],
+  "google-search-for-yahoo": [
+   "Google Search for yahoo: search.yahoo.com",
+   "bit-kitchen"
+  ],
+  "gasolineprice": [
+   "今日油价",
+   "zqzess"
+  ],
+  "zhihu": [
+   "知乎去广告及体验增强",
+   "@blackmatrix7"
+  ],
+  "surge-takeover-mode-default": [
+   "Surge Takeover Mode: Default",
+   "bit-kitchen"
+  ],
+  "google-search-for-zdic": [
+   "Google Search for zdic: www.zdic.net",
+   "bit-kitchen"
+  ],
+  "google-search-for-jisho": [
+   "Google Search for jisho: jisho.org",
+   "bit-kitchen"
+  ],
+  "google-search-for-tm": [
+   "Google Search for tm: s.taobao.com",
+   "bit-kitchen"
+  ],
+  "imgur-direct-link": [
+   "Imgur Direct Link",
+   "bit-kitchen"
+  ],
+  "v2freecheckin": [
+   "v2free机场签到 @zqzess",
+   "zqzess"
+  ],
+  "surge-block-quic-all-proxy": [
+   "Surge block-quic: all-proxy",
+   "bit-kitchen"
+  ],
+  "google-simplify-url": [
+   "Google Simplify URL",
+   "bit-kitchen"
+  ],
+  "zhihu-lite": [
+   "知乎",
+   "zqzess"
+  ],
+  "google-search-for-pkgsdl": [
+   "Google Search for pkgsdl: pkgs.org/download/",
+   "bit-kitchen"
+  ],
+  "google-search-for-yp": [
+   "Google Search for yp: www.xiaomiyoupin.com",
+   "bit-kitchen"
+  ],
+  "google-search-for-marriott": [
+   "Google Search for marriott: www.marriott.com",
+   "bit-kitchen"
+  ],
+  "taobao-simplify-url": [
+   "Taobao/Tmall Simplify URL",
+   "bit-kitchen"
+  ],
+  "google-search-for-marriottcn": [
+   "Google Search for marriottcn: www.marriott.com.cn",
+   "bit-kitchen"
+  ],
+  "adrivecheckin": [
+   "阿里网盘签到",
+   "zqzess"
+  ],
+  "jd-price-2": [
+   "京东比价",
+   "Rabbit-Spec"
+  ],
+  "bobtranslate": [
+   "Bob 系统翻译",
+   "funnyzak"
+  ],
+  "camscannerpro": [
+   "CamScanner Pro",
+   "funnyzak"
+  ],
+  "appstore": [
+   "AppStore价格监控",
+   "anyehttp"
+  ],
+  "ipatool": [
+   "应用安装",
+   "anyehttp"
+  ],
+  "wgttd-surge": [
+   "卫岗天天订签到",
+   "anyehttp"
+  ],
+  "tiktokuk": [
+   "TikTok UK",
+   "Tartarus2014"
+  ],
+  "doh": [
+   "DOH",
+   "funnyzak"
+  ],
+  "tiktokjp": [
+   "TikTok JP",
+   "Tartarus2014"
+  ],
+  "wyy-surge": [
+   "网易云svip会员（完全免费不要到处分享）",
+   "暗夜"
+  ],
+  "tiktokkr": [
+   "TikTok KR",
+   "Tartarus2014"
+  ],
+  "zhihuwangye": [
+   "Zhihu",
+   "Tartarus2014"
+  ],
+  "bilibili-2": [
+   "Bilibili",
+   "Tartarus2014"
+  ],
+  "asai-surge": [
+   "阿水ai签到",
+   "anyehttp"
+  ],
+  "tiktoktw": [
+   "TikTok TW",
+   "Tartarus2014"
+  ],
+  "blued": [
+   "blued增强脚本--Eric，转载请注明出处",
+   "anyehttp"
+  ],
+  "xpnc-surge": [
+   "兴攀农场签到",
+   "anyehttp"
+  ],
+  "jd-dailybonus": [
+   "JD DailyBonus",
+   "funnyzak"
+  ],
+  "jd-baitiao": [
+   "JD BaiTiao",
+   "funnyzak"
+  ],
+  "adguard-dns": [
+   "AdGuard DNS",
+   "funnyzak"
+  ],
+  "lccd-surge": [
+   "莱充充电签到",
+   "anyehttp"
+  ],
+  "zhihu-desktop": [
+   "Zhihu_Desktop",
+   "funnyzak"
+  ],
+  "ghs-surge": [
+   "av杀手-看脚本内注释",
+   "anyehttp"
+  ],
+  "manhuaren": [
+   "漫画人",
+   "Tartarus2014"
+  ],
+  "historical-price-2": [
+   "Historical Price",
+   "blankmagic"
+  ],
+  "steampy-surge": [
+   "Steampy监控-自动下单",
+   "anyehttp"
+  ],
+  "10010-surge": [
+   "联通余量(v4.1可编辑参数版)",
+   "anyehttp"
+  ],
+  "q-search": [
+   "Q-Search",
+   "funnyzak"
+  ],
+  "filmix": [
+   "Filmix破解",
+   "anyehttp"
+  ],
+  "hlyl-surge": [
+   "活力伊利签到",
+   "anyehttp"
+  ],
+  "ziwi-surge": [
+   "ziwi签到",
+   "anyehttp"
+  ],
+  "v2ex-surge": [
+   "v2ex签到",
+   "anyehttp"
+  ],
+  "tb-price": [
+   "TaoBao Price",
+   "funnyzak"
+  ],
+  "oly-surge": [
+   "欧莱雅会员俱乐部签到",
+   "anyehttp"
+  ],
+  "tiktokus": [
+   "TikTok US",
+   "Tartarus2014"
+  ],
+  "vidhub-user-agent": [
+   "VidHub替换user-agent",
+   "anyehttp"
+  ],
+  "youtubeads": [
+   "YouTube",
+   "Tartarus2014"
+  ],
+  "all-mitm": [
+   "MitM All Hostnames",
+   "funnyzak"
+  ],
+  "flush-dns": [
+   "Flush DNS",
+   "Rabbit-Spec"
+  ],
+  "advertisingplus": [
+   "Block Advertising Plus",
+   "blankmagic"
+  ],
+  "wikiwand": [
+   "Wikiwand",
+   "blankmagic"
+  ],
+  "wifi-assist": [
+   "Wi-Fi Assist",
+   "blankmagic"
+  ],
+  "tiktok": [
+   "TikTok",
+   "blankmagic"
+  ],
+  "ip-info": [
+   "面板-节点信息",
+   "cc63"
+  ],
+  "youjia-tf": [
+   "面板-汽油价格",
+   "cc63"
+  ],
+  "speed": [
+   "面板-网络测速",
+   "cc63"
+  ],
+  "qiyou": [
+   "面板-汽油价格",
+   "cc63"
+  ],
+  "yj-test": [
+   "面板-汽油价格",
+   "cc63"
+  ],
+  "stream-test": [
+   "面板-流媒体检测",
+   "cc63"
+  ],
+  "historyprice": [
+   "历史价格",
+   "deezertidal"
+  ],
+  "zhihuopt": [
+   "Zhihu",
+   "deezertidal"
+  ],
+  "dns-quic": [
+   "Ali-DoQ",
+   "cc63"
+  ],
+  "sub-info-tf": [
+   "面板-机场流量",
+   "cc63"
+  ],
+  "qsearch": [
+   "聚合搜索",
+   "deezertidal"
+  ],
+  "youtubead": [
+   "YouTube去广告",
+   "Maasea"
+  ],
+  "429": [
+   "GitHub 429",
+   "cc63"
+  ],
+  "google-rewrite": [
+   "Google重定向",
+   "cc63"
+  ],
+  "weiboblock": [
+   "Weibo",
+   "deezertidal"
+  ],
+  "douban": [
+   "豆瓣影视",
+   "deezertidal"
+  ],
+  "baiducloud": [
+   "百度云加速",
+   "NobyDa"
+  ],
+  "cubox": [
+   "Cubox",
+   "89996462"
+  ],
+  "emby": [
+   "EMBY",
+   "Tartarus2014"
+  ],
+  "kuwovip": [
+   "酷我会员",
+   "NobyDa"
+  ],
+  "boxjs": [
+   "BoxJs",
+   "deezertidal"
+  ],
+  "camscanner": [
+   "扫描全能王",
+   "chxm1023"
+  ],
+  "ip-check": [
+   "IP-Check",
+   "Rabbit-Spec"
+  ],
+  "net-lsp-x": [
+   "网络信息 𝕏",
+   "Rabbit-Spec"
+  ],
+  "network-info": [
+   "Network Info Panel",
+   "Rabbit-Spec"
+  ],
+  "interface-info-ncompact": [
+   "网络接口信息",
+   "@xream https://t.me/zhetengsha"
+  ],
+  "stream-all": [
+   "流媒体解锁检测",
+   "Rabbit-Spec"
+  ],
+  "sub-info-max": [
+   "机场流量信息Max",
+   "Rabbit-Spec"
+  ],
+  "stream-all-mini": [
+   "流媒体解锁检测",
+   "Rabbit-Spec"
+  ],
+  "group-panel": [
+   "Group-Panel",
+   "Rabbit-Spec"
+  ],
+  "stream-al-lite": [
+   "流媒体解锁检测Lite",
+   "Rabbit-Spec"
+  ],
+  "surgepro": [
+   "Surge Pro",
+   "Rabbit-Spec"
+  ],
+  "stream-all-lite": [
+   "流媒体解锁检测Lite",
+   "Rabbit-Spec"
+  ],
+  "interface-info-normal": [
+   "网络接口信息",
+   "@xream https://t.me/zhetengsha"
+  ],
+  "bilibili": [
+   "B站净化",
+   "Rabbit-Spec"
+  ],
+  "ali-doq": [
+   "Ali-DNS over QUIC",
+   "Rabbit-Spec"
+  ],
+  "ali-doh": [
+   "Ali-DoH",
+   "Rabbit-Spec"
+  ],
+  "bilibili-login": [
+   "Bilibili签到",
+   "Rabbit-Spec"
+  ],
+  "baidu-index": [
+   "Baidu 首页",
+   "Rabbit-Spec"
+  ],
+  "jd-price-lite": [
+   "京东比价Lite",
+   "Rabbit-Spec"
+  ],
+  "timecard": [
+   "节假日信息",
+   "Rabbit-Spec"
+  ],
+  "testflight": [
+   "TestFlight区域限制解除",
+   "NobyDa"
+  ],
+  "macos-translate": [
+   "macOS翻译",
+   "Rabbit-Spec"
+  ],
+  "smzdm": [
+   "什么值得买",
+   "Rabbit-Spec"
+  ],
+  "googlerewrite": [
+   "Google Rewrite",
+   "Rabbit-Spec"
+  ],
+  "dnspod-doh": [
+   "DNSPod-DoH",
+   "Rabbit-Spec"
+  ],
+  "sub-store": [
+   "Sub-Store",
+   "Rabbit-Spec"
+  ],
+  "testflightaccount": [
+   "TestFlight账户管理",
+   "NobyDa"
+  ],
+  "youtube-enhance": [
+   "Youtube (Music) Enhance",
+   "Maasea"
+  ],
+  "keepads": [
+   "去除 keep 广告",
+   "Maasea"
+  ],
+  "alidns": [
+   "阿里 DNS",
+   "Maasea"
+  ],
+  "bilibili-helper": [
+   "Bilibili Helper",
+   "Maasea"
+  ],
+  "srss": [
+   "SRSS",
+   "Maasea"
+  ],
+  "urlrewrite": [
+   "URL Rewrite",
+   "Maasea"
+  ],
+  "weread": [
+   "微信阅读精简",
+   "Maasea"
+  ]
+ },
  "problems": [
   {
    "slug": "applenewsbilingual",

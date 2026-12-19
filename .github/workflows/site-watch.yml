@@ -11,6 +11,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: site-watch
@@ -40,14 +42,31 @@ jobs:
           python auto_site_fix.py --out fixed/auto \
             --base-url "https://raw.githubusercontent.com/${{ github.repository }}/${{ github.event.repository.default_branch }}"
 
+      - name: Sync install page data
+        run: |
+          mkdir -p docs
+          cp fixed/auto/status.json docs/status.json
+
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add fixed/auto
+          git add fixed/auto docs/status.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: daily site check & auto-fix"
             git push
           else
             echo "No changes"
           fi
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

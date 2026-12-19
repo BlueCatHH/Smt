@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>装模块 · 一键安装 Surge / Egern 模块</title>
+<meta name="description" content="粘贴 son.zhiaon.top 模块链接，自动匹配每日体检与修复结果，一键唤起 Surge 或 Egern 安装。">
+<meta name="theme-color" content="#0b6bcb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="装模块">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{
+  --bg:#f2f6fa; --bg2:#eaf4ef; --card:#ffffff; --text:#12212e; --muted:#5d6f7e;
+  --line:#dfe8ef; --primary:#0b6bcb; --primary-ink:#ffffff; --accent:#0f8a5f;
+  --warn:#b45309; --danger:#b42318; --chip-ok-bg:#e7f6ee; --chip-ok-ink:#0b6b44;
+  --chip-fix-bg:#e8f1ff; --chip-fix-ink:#0b53a8; --chip-fail-bg:#feeceb; --chip-fail-ink:#a12016;
+  --chip-warn-bg:#fff4dd; --chip-warn-ink:#8a4b06; --shadow:0 12px 34px rgba(18,45,70,.10);
+  --radius:20px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0d141b; --bg2:#0f1d1a; --card:#151f29; --text:#edf3f8; --muted:#9fb0bf;
+    --line:#25333f; --primary:#4a9df2; --primary-ink:#06121e; --accent:#3ccf91;
+    --warn:#f0b45a; --danger:#ff8b80; --chip-ok-bg:#123326; --chip-ok-ink:#7ee2b0;
+    --chip-fix-bg:#132c4a; --chip-fix-ink:#8fc1ff; --chip-fail-bg:#3a1c1a; --chip-fail-ink:#ffaaa1;
+    --chip-warn-bg:#3a2a12; --chip-warn-ink:#f3c578; --shadow:0 12px 34px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; color:var(--text); min-height:100vh;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","SF Pro Text","Segoe UI","Microsoft YaHei",sans-serif;
+  background:
+    radial-gradient(900px 460px at 8% -8%, rgba(11,107,203,.16), transparent 62%),
+    radial-gradient(760px 420px at 104% 4%, rgba(15,138,95,.15), transparent 60%),
+    linear-gradient(180deg, var(--bg), var(--bg2));
+  background-attachment:fixed;
+  padding:max(18px, env(safe-area-inset-top)) 16px calc(30px + env(safe-area-inset-bottom));
+  line-height:1.55;
+}
+.wrap{max-width:640px;margin:0 auto}
+header.hero{display:flex;align-items:center;gap:14px;padding:6px 4px 16px}
+.logo{
+  width:52px;height:52px;border-radius:16px;flex:0 0 auto;display:grid;place-items:center;
+  background:linear-gradient(140deg,#0b6bcb,#0f8a5f);color:#fff;font-weight:800;font-size:24px;
+  box-shadow:0 10px 22px rgba(11,107,203,.28);letter-spacing:-1px;
+}
+.hero h1{margin:0;font-size:24px;letter-spacing:-.4px;line-height:1.2}
+.hero p{margin:4px 0 0;font-size:13.5px;color:var(--muted)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:18px;margin-bottom:14px;
+}
+.card h2{margin:0 0 10px;font-size:16px;letter-spacing:-.2px}
+.label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:8px}
+textarea{
+  width:100%;min-height:78px;resize:vertical;border:1.5px solid var(--line);border-radius:14px;
+  padding:12px 13px;font-size:16px;line-height:1.45;color:var(--text);background:transparent;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"PingFang SC",monospace;
+  outline:none;transition:border-color .15s, box-shadow .15s;
+}
+textarea:focus{border-color:var(--primary);box-shadow:0 0 0 4px rgba(11,107,203,.14)}
+textarea::placeholder{color:var(--muted);opacity:.72}
+.mini{
+  border:1px solid var(--line);background:transparent;color:var(--primary);font-weight:600;font-size:13px;
+  padding:5px 11px;border-radius:999px;cursor:pointer;white-space:nowrap;
+}
+.mini:active{transform:scale(.97)}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.btn{
+  appearance:none;border:1.5px solid transparent;border-radius:14px;padding:12px 17px;font-size:15.5px;
+  font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;
+  gap:6px;line-height:1.2;min-height:46px;transition:transform .12s, opacity .15s, background .15s;
+  font-family:inherit;-webkit-tap-highlight-color:transparent;
+}
+.btn:active{transform:scale(.975)}
+.btn.primary{background:var(--primary);color:var(--primary-ink);flex:1 1 190px;box-shadow:0 8px 18px rgba(11,107,203,.24)}
+.btn.secondary{background:transparent;color:var(--primary);border-color:currentColor}
+.btn.ghost{background:transparent;color:var(--muted);border-color:var(--line);font-weight:600}
+.btn.small{min-height:34px;padding:7px 12px;font-size:13px;border-radius:10px}
+.btn[aria-disabled="true"]{opacity:.45;pointer-events:none}
+.hidden{display:none !important}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:2px}
+.stat{background:color-mix(in srgb, var(--card) 72%, transparent);border:1px solid var(--line);border-radius:14px;padding:10px 8px;text-align:center}
+.stat b{display:block;font-size:20px;line-height:1.1;letter-spacing:-.4px;font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:11.5px;color:var(--muted);margin-top:3px}
+.stat.ok b{color:var(--accent)}
+.stat.fix b{color:var(--primary)}
+.stat.fail b{color:var(--danger)}
+.updated{font-size:12px;color:var(--muted);margin-top:9px;text-align:center}
+.banner{
+  border-radius:14px;padding:11px 13px;font-size:13.5px;margin-bottom:12px;border:1px solid transparent;
+}
+.banner.error{background:var(--chip-fail-bg);color:var(--chip-fail-ink);border-color:currentColor}
+.data-strip{display:flex;justify-content:center;align-items:center;gap:6px;flex-wrap:wrap;margin-top:10px;font-size:12.5px;color:var(--muted)}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--accent);display:inline-block}
+.result{padding:0;overflow:hidden}
+.res-body{padding:18px}
+.res-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.chip.ok{background:var(--chip-ok-bg);color:var(--chip-ok-ink)}
+.chip.fixed{background:var(--chip-fix-bg);color:var(--chip-fix-ink)}
+.chip.fail{background:var(--chip-fail-bg);color:var(--chip-fail-ink)}
+.chip.warn{background:var(--chip-warn-bg);color:var(--chip-warn-ink)}
+.res-name{font-size:19px;font-weight:800;letter-spacing:-.3px;margin-top:10px;word-break:break-word}
+.res-meta{font-size:12.5px;color:var(--muted);margin-top:2px;word-break:break-all}
+.msg{font-size:14.5px;margin:11px 0 0;color:var(--text)}
+.detail-list{margin:11px 0 0;padding:11px 13px 11px 30px;background:color-mix(in srgb, var(--bg) 55%, transparent);border-radius:12px;font-size:13px;color:var(--muted);max-height:220px;overflow:auto}
+.detail-list li{margin:3px 0;word-break:break-word}
+.actions{margin-top:15px;padding-top:14px;border-top:1px dashed var(--line)}
+.action-label{font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:.03em;margin-bottom:8px}
+.urlbox{
+  margin-top:10px;font-size:11.5px;color:var(--muted);background:color-mix(in srgb, var(--bg) 60%, transparent);
+  border-radius:10px;padding:8px 10px;word-break:break-all;line-height:1.45;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:12px;overflow:hidden}
+details>summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:700;font-size:14.5px;display:flex;align-items:center;justify-content:space-between;gap:10px;-webkit-tap-highlight-color:transparent}
+details>summary::-webkit-details-marker{display:none}
+details>summary .count{font-size:12px;font-weight:700;color:var(--muted);background:color-mix(in srgb, var(--bg) 80%, transparent);padding:2px 9px;border-radius:999px}
+details>summary .chev{color:var(--muted);font-size:12px;transition:transform .18s}
+details[open]>summary .chev{transform:rotate(90deg)}
+.rows{padding:0 12px 12px;display:flex;flex-direction:column;gap:8px}
+.row{
+  border:1px solid var(--line);border-radius:14px;padding:11px 12px;background:color-mix(in srgb, var(--bg) 35%, transparent);
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+}
+.row-main{min-width:0;flex:1}
+.row-name{font-size:14.5px;font-weight:700;line-height:1.35;word-break:break-word}
+.row-sub{font-size:12px;color:var(--muted);margin-top:2px;word-break:break-all}
+.row-side{display:flex;gap:6px;flex-shrink:0}
+.pill-link{
+  display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:6px 11px;border-radius:10px;
+  font-size:12.5px;font-weight:700;text-decoration:none;border:1.5px solid var(--primary);color:var(--primary);
+  -webkit-tap-highlight-color:transparent;white-space:nowrap;
+}
+.pill-link.solid{background:var(--primary);color:var(--primary-ink);border-color:var(--primary)}
+.pill-link.pick{border-color:var(--line);color:var(--muted);background:transparent;font-family:inherit;cursor:pointer}
+.empty{font-size:13px;color:var(--muted);padding:2px 4px 6px}
+.howto-body{padding:0 16px 16px;font-size:13.5px;color:var(--muted)}
+.howto-body ol{margin:0;padding-left:20px}
+.howto-body li{margin:6px 0}
+.howto-body code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:color-mix(in srgb, var(--bg) 70%, transparent);padding:1px 5px;border-radius:6px;color:var(--text)}
+footer{margin-top:18px;text-align:center;font-size:12px;color:var(--muted);line-height:1.7}
+footer a{color:var(--muted)}
+#toast{
+  position:fixed;left:50%;bottom:calc(26px + env(safe-area-inset-bottom));transform:translate(-50%,16px);
+  background:rgba(18,33,46,.94);color:#fff;padding:10px 16px;border-radius:999px;font-size:13.5px;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .18s, transform .18s;z-index:99;max-width:88vw;text-align:center;
+  box-shadow:0 10px 24px rgba(0,0,0,.22);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:380px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .hero h1{font-size:21px}
+  .btn.primary{flex-basis:100%}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="logo" aria-hidden="true">装</div>
+    <div>
+      <h1>装模块</h1>
+      <p>son.zhiaon.top 每日体检结果 · 一键安装到 Surge / Egern</p>
+    </div>
+  </header>
+
+  <div id="dataBanner" class="banner error hidden" role="alert"></div>
+
+  <section class="card" aria-labelledby="inputTitle">
+    <h2 id="inputTitle">粘贴模块链接</h2>
+    <form id="form" novalidate>
+      <div class="label">
+        <span>在 son.zhiaon.top 复制链接后粘到这里</span>
+        <button id="btnPaste" class="mini" type="button">粘贴</button>
+      </div>
+      <textarea id="input" rows="2" inputmode="url" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="https://son.zhiaon.top/m/xxxx.sgmodule" aria-label="模块链接"></textarea>
+      <div class="btn-row">
+        <button id="btnAnalyze" class="btn primary" type="submit">检查并准备安装</button>
+      </div>
+    </form>
+    <div class="data-strip">
+      <span class="dot" aria-hidden="true"></span>
+      <span id="checkedAt">正在读取体检数据…</span>
+    </div>
+  </section>
+
+  <section class="card" aria-label="全站体检概况">
+    <div class="stats">
+      <div class="stat"><b id="statTotal">–</b><span>全站模块</span></div>
+      <div class="stat ok"><b id="statOk">–</b><span>体检通过</span></div>
+      <div class="stat fix"><b id="statFixed">–</b><span>已自动修复</span></div>
+      <div class="stat fail"><b id="statFail">–</b><span>需人工</span></div>
+    </div>
+    <div class="updated">每日 09:40 自动重跑；没在问题清单里的模块＝体检通过，装原链接即可。</div>
+  </section>
+
+  <section id="result" class="card result hidden" aria-live="polite">
+    <div class="res-body">
+      <div class="res-head"><span id="resChip" class="chip"></span><span id="resAuthor" class="res-meta"></span></div>
+      <div id="resName" class="res-name"></div>
+      <div id="resMeta" class="res-meta"></div>
+      <p id="resMsg" class="msg"></p>
+      <ul id="resList" class="detail-list hidden"></ul>
+
+      <div id="resActions" class="actions hidden">
+        <div class="action-label">选择要安装到的客户端</div>
+        <div class="btn-row">
+          <a id="btnSurge" class="btn primary" href="#">安装到 Surge</a>
+          <a id="btnEgern" class="btn secondary" href="#">安装到 Egern</a>
+        </div>
+        <div class="btn-row">
+          <button id="btnCopy" class="btn ghost" type="button">复制安装链接</button>
+          <button id="btnCopyRaw" class="btn ghost hidden" type="button">复制原链接</button>
+        </div>
+        <div id="resUrl" class="urlbox"></div>
+      </div>
+
+      <div id="resFailActions" class="actions hidden">
+        <div class="action-label">这个模块暂时装不了</div>
+        <div class="btn-row">
+          <a id="btnIssue" class="btn secondary" href="#" target="_blank" rel="noopener">提交人工处理</a>
+          <button id="btnFailCopyRaw" class="btn ghost" type="button">复制原链接（不推荐）</button>
+        </div>
+        <div id="resFailUrl" class="urlbox"></div>
+      </div>
+    </div>
+  </section>
+
+  <details id="fixedBox">
+    <summary><span>本次已自动修复 · 可直接装</span><span class="count" id="fixedCount">–</span></summary>
+    <div id="fixedRows" class="rows"></div>
+  </details>
+
+  <details id="failBox">
+    <summary><span>自动修不了 · 先别装</span><span class="count" id="failCount">–</span></summary>
+    <div id="failRows" class="rows"></div>
+  </details>
+
+  <details id="howto">
+    <summary><span>怎么用 / 怎么添加到主屏幕</span><span class="chev">›</span></summary>
+    <div class="howto-body">
+      <ol>
+        <li>在 <code>son.zhiaon.top</code> 点模块的复制按钮，拿到 <code>.sgmodule</code> 链接。</li>
+        <li>回到本页，点「粘贴」再点「检查并准备安装」。</li>
+        <li>点「安装到 Surge」或「安装到 Egern」，系统弹窗点「打开」即可。</li>
+        <li>想少点一下：Safari 点分享 → 「添加到主屏幕」，以后像 App 一样打开本页。</li>
+        <li>Egern 第一次装模块时请用 Egern 自己生成的 CA；Surge 的 CA 不能给 Egern 用。</li>
+      </ol>
+      <p style="margin:10px 0 0">说明：数据来自仓库每日 09:40 的全站体检（静态检查占位符、写死参数、Loon/QuanX 残留，不执行脚本）。页面在你点按钮时才联网读取最新结果；体检之后才上架的新模块会被当成「体检通过」，装之前请留意。</p>
+    </div>
+  </details>
+
+  <footer>
+    <div>体检数据每日更新 · 链接指向 <a href="https://github.com/BlueCatHH/Smt" rel="noopener">BlueCatHH/Smt</a></div>
+    <div>只装你信任来源的模块；模块可以查看并改写 HTTPS 流量。</div>
+  </footer>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  var $ = function (s) { return document.querySelector(s); };
+  var STATUS = null;
+  var loading = null;
+  var current = null;
+  var toastTimer = null;
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function toast(msg) {
+    var el = $('#toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove('show'); }, 2200);
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () {
+        toast('已复制安装链接');
+      }).catch(function () { fallbackCopy(text); });
+    } else {
+      fallbackCopy(text);
+    }
+  }
+
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, 99999);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    toast(ok ? '已复制安装链接' : '复制失败，请长按链接手动复制');
+  }
+
+  function extractUrl(raw) {
+    var t = String(raw || '').trim();
+    if (!t) return '';
+    var m = t.match(/https?:\/\/[^\s<>"'\u3000]+/i);
+    return (m ? m[0] : t).replace(/[)）\]】,，。；;]+$/, '');
+  }
+
+  function parseSlug(url) {
+    var m = url.match(/son\.zhiaon\.top\/m\/([^/?#\s]+)/i);
+    if (!m) return '';
+    var s = m[1];
+    try { s = decodeURIComponent(s); } catch (e) {}
+    return s.replace(/\.sgmodule$/i, '');
+  }
+
+  function hostOf(url) {
+    try { return new URL(url).hostname; } catch (e) { return '外部链接'; }
+  }
+
+  function surgeLink(url) {
+    return 'surge:///install-module?url=' + encodeURIComponent(url);
+  }
+
+  function egernLink(name, url) {
+    return 'egern:/modules/new?name=' + encodeURIComponent(name || 'module') + '&url=' + encodeURIComponent(url);
+  }
+
+  function loadStatus() {
+    if (STATUS) return Promise.resolve(STATUS);
+    if (loading) return loading;
+    loading = fetch('status.json?t=' + Date.now(), { cache: 'no-store' }).then(function (res) {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.json();
+    }).then(function (data) {
+      if (!data || !Array.isArray(data.problems)) throw new Error('数据格式不对');
+      STATUS = data;
+      renderSummary();
+      renderLists();
+      $('#dataBanner').classList.add('hidden');
+      return data;
+    }).catch(function (err) {
+      var b = $('#dataBanner');
+      b.textContent = '体检数据没加载出来（' + err.message + '）。请检查网络后下拉刷新本页再试。';
+      b.classList.remove('hidden');
+      throw err;
+    }).finally(function () { loading = null; });
+    return loading;
+  }
+
+  function renderSummary() {
+    var fixed = 0;
+    STATUS.problems.forEach(function (p) { if (p.status === 'FIXED') fixed++; });
+    $('#statTotal').textContent = STATUS.total;
+    $('#statOk').textContent = STATUS.ok;
+    $('#statFixed').textContent = fixed;
+    $('#statFail').textContent = STATUS.problems.length - fixed;
+    $('#checkedAt').textContent = '最近体检：' + STATUS.checked_at + '（北京时间）';
+  }
+
+  function installLinksHtml(name, url) {
+    return '<a class="pill-link solid" href="' + esc(surgeLink(url)) + '" rel="noopener">Surge</a>' +
+      '<a class="pill-link" href="' + esc(egernLink(name, url)) + '" rel="noopener">Egern</a>';
+  }
+
+  function renderLists() {
+    var fixed = STATUS.problems.filter(function (p) { return p.status === 'FIXED'; });
+    var fail = STATUS.problems.filter(function (p) { return p.status !== 'FIXED'; });
+    $('#fixedCount').textContent = fixed.length;
+    $('#failCount').textContent = fail.length;
+
+    var fixedBox = $('#fixedRows');
+    if (!fixed.length) {
+      fixedBox.innerHTML = '<div class="empty">本次体检没有需要修复的模块。</div>';
+    } else {
+      fixedBox.innerHTML = fixed.map(function (p) {
+        var url = p.install_url || ('https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/' + p.slug + '.fixed.sgmodule');
+        var sub = (p.changes || []).slice(0, 2).join('；');
+        if ((p.changes || []).length > 2) sub += ' 等 ' + p.changes.length + ' 项';
+        return '<div class="row">' +
+          '<div class="row-main">' +
+            '<div class="row-name">' + esc(p.name || p.slug) + '</div>' +
+            '<div class="row-sub">' + esc(p.slug) + (sub ? ' · ' + esc(sub) : '') + '</div>' +
+          '</div>' +
+          '<div class="row-side">' + installLinksHtml(p.name || p.slug, url) + '</div>' +
+        '</div>';
+      }).join('');
+    }
+
+    var failBox = $('#failRows');
+    if (!fail.length) {
+      failBox.innerHTML = '<div class="empty">本次体检没有被卡住的模块。</div>';
+    } else {
+      failBox.innerHTML = fail.map(function (p) {
+        var sub = (p.errors || []).slice(0, 1).join('');
+        return '<div class="row">' +
+          '<div class="row-main">' +
+            '<div class="row-name">' + esc(p.name || p.slug) + '</div>' +
+            '<div class="row-sub">' + esc(p.slug) + (sub ? ' · ' + esc(sub) : '') + '</div>' +
+          '</div>' +
+          '<div class="row-side">' +
+            '<button class="pill-link pick" type="button" data-slug="' + esc(p.slug) + '">看原因</button>' +
+          '</div>' +
+        '</div>';
+      }).join('');
+    }
+  }
+
+  function setList(items, limit) {
+    var ul = $('#resList');
+    if (!items || !items.length) {
+      ul.classList.add('hidden');
+      ul.innerHTML = '';
+      return;
+    }
+    var shown = items.slice(0, limit);
+    var extra = items.length - shown.length;
+    ul.innerHTML = shown.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') +
+      (extra > 0 ? '<li>…还有 ' + extra + ' 项</li>' : '');
+    ul.classList.remove('hidden');
+  }
+
+  function renderResult(r) {
+    current = r;
+    var card = $('#result');
+    card.classList.remove('hidden');
+    var chip = $('#resChip');
+    chip.className = 'chip ' + r.chipClass;
+    chip.textContent = r.chipText;
+    $('#resName').textContent = r.name || r.slug || '模块';
+    $('#resAuthor').textContent = r.author ? '作者：' + r.author : '';
+    $('#resMeta').textContent = r.meta || '';
+    $('#resMsg').textContent = r.msg;
+
+    setList(r.list, 12);
+
+    var actions = $('#resActions');
+    var failActions = $('#resFailActions');
+    if (r.installUrl) {
+      actions.classList.remove('hidden');
+      failActions.classList.add('hidden');
+      $('#btnSurge').href = surgeLink(r.installUrl);
+      $('#btnEgern').href = egernLink(r.name || r.slug || 'module', r.installUrl);
+      $('#resUrl').textContent = r.installUrl;
+      var rawBtn = $('#btnCopyRaw');
+      if (r.rawUrl && r.rawUrl !== r.installUrl) {
+        rawBtn.classList.remove('hidden');
+        rawBtn.onclick = function () { copyText(r.rawUrl); };
+      } else {
+        rawBtn.classList.add('hidden');
+        rawBtn.onclick = null;
+      }
+    } else {
+      actions.classList.add('hidden');
+      failActions.classList.remove('hidden');
+      $('#btnIssue').href = r.issueUrl || '#';
+      $('#resFailUrl').textContent = r.rawUrl || '';
+      $('#btnFailCopyRaw').onclick = function () { copyText(r.rawUrl || ''); };
+    }
+    card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function analyze(raw) {
+    var url = extractUrl(raw);
+    if (!url) { toast('先粘贴一个模块链接'); return; }
+    if (!/^https?:\/\//i.test(url)) { toast('链接要以 http:// 或 https:// 开头'); return; }
+    loadStatus().then(function (data) {
+      var slug = parseSlug(url);
+      var r;
+      if (slug) {
+        var p = null;
+        for (var i = 0; i < data.problems.length; i++) {
+          if (String(data.problems[i].slug || '').toLowerCase() === slug.toLowerCase()) { p = data.problems[i]; break; }
+        }
+        if (p && p.status === 'FIXED') {
+          var fixedUrl = p.install_url || ('https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/' + p.slug + '.fixed.sgmodule');
+          r = {
+            chipClass: 'fixed', chipText: '已自动修复', name: p.name || p.slug, author: p.author,
+            meta: p.slug + ' · 修复后可直接安装', msg: '原模块有转换或参数问题，已自动修复并发布成品。装修复版即可；以后作者更新脚本，点模块的「更新」就能同步。',
+            list: p.changes || [], installUrl: fixedUrl, rawUrl: url
+          };
+        } else if (p) {
+          r = {
+            chipClass: 'fail', chipText: '需人工处理', name: p.name || p.slug, author: p.author,
+            meta: p.slug + ' · 自动转换未通过', msg: '这个模块自动转换还有残留问题，自动修不了，先不要装原版。可以提交人工处理（会打开 GitHub 新建 Issue）。',
+            list: p.errors || [], installUrl: '', rawUrl: 'https://son.zhiaon.top/m/' + encodeURIComponent(p.slug) + '.sgmodule',
+            issueUrl: 'https://github.com/BlueCatHH/Smt/issues/new?title=' +
+              encodeURIComponent('人工处理：' + (p.name || p.slug) + ' (' + p.slug + ')') +
+              '&body=' + encodeURIComponent('https://son.zhiaon.top/m/' + p.slug + '.sgmodule')
+          };
+        } else {
+          var info = null;
+          if (data.modules) {
+            for (var k in data.modules) {
+              if (Object.prototype.hasOwnProperty.call(data.modules, k) && k.toLowerCase() === slug.toLowerCase()) { info = data.modules[k]; break; }
+            }
+          }
+          if (info) {
+            r = {
+              chipClass: 'ok', chipText: '体检通过', name: info[0] || slug, author: info[1] || '',
+              meta: slug + ' · 最近体检没发现问题',
+              msg: '截至 ' + data.checked_at + ' 的每日体检没发现参数或格式问题，可以直接安装站里的原链接。',
+              list: [], installUrl: 'https://son.zhiaon.top/m/' + encodeURIComponent(slug) + '.sgmodule', rawUrl: url
+            };
+          } else {
+            r = {
+              chipClass: 'warn', chipText: '体检未收录', name: slug, author: '',
+              meta: slug + ' · 不在 ' + data.checked_at + ' 的体检名单里',
+              msg: '这个模块不在本次体检名单里（可能是体检后新上架，或链接有误），无法确认原版能不能用。可以先按原链接安装；如果装完不生效，再来提交人工检查。',
+              list: [], installUrl: 'https://son.zhiaon.top/m/' + encodeURIComponent(slug) + '.sgmodule', rawUrl: url
+            };
+          }
+        }
+      } else if (/\/fixed\/[^?#]*\.sgmodule/i.test(url)) {
+        r = {
+          chipClass: 'fixed', chipText: '已转换成品', name: '已转换模块', author: '',
+          meta: hostOf(url), msg: '你粘贴的是已转换或已修复的成品链接，可直接安装。',
+          list: [], installUrl: url, rawUrl: ''
+        };
+      } else {
+        r = {
+          chipClass: 'warn', chipText: '外部链接 · 未体检', name: hostOf(url), author: '',
+          meta: url.length > 90 ? url.slice(0, 90) + '…' : url,
+          msg: '这个链接不在 son.zhiaon.top 的每日体检范围内，没有做参数验证，按原链接直接安装。若装完不生效，保留链接做人工检查。',
+          list: [], installUrl: url, rawUrl: ''
+        };
+      }
+      renderResult(r);
+    }).catch(function () {
+      toast('体检数据没加载出来，稍后再试');
+    });
+  }
+
+  function init() {
+    var form = $('#form');
+    var input = $('#input');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      analyze(input.value);
+    });
+
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) {
+        e.preventDefault();
+        analyze(input.value);
+      }
+    });
+
+    input.addEventListener('paste', function () {
+      setTimeout(function () { analyze(input.value); }, 40);
+    });
+
+    $('#btnPaste').addEventListener('click', function () {
+      if (!navigator.clipboard || !navigator.clipboard.readText) {
+        input.focus();
+        toast('请长按输入框手动粘贴');
+        return;
+      }
+      navigator.clipboard.readText().then(function (text) {
+        if (!text || !text.trim()) { toast('剪贴板是空的'); return; }
+        input.value = text.trim();
+        analyze(input.value);
+      }).catch(function () {
+        input.focus();
+        toast('浏览器不让读剪贴板，请长按输入框粘贴');
+      });
+    });
+
+    $('#btnCopy').addEventListener('click', function () {
+      if (current && current.installUrl) copyText(current.installUrl);
+    });
+
+    document.addEventListener('click', function (e) {
+      var btn = e.target.closest ? e.target.closest('.pick') : null;
+      if (!btn) return;
+      var slug = btn.getAttribute('data-slug');
+      if (!slug) return;
+      input.value = 'https://son.zhiaon.top/m/' + encodeURIComponent(slug) + '.sgmodule';
+      analyze(input.value);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    loadStatus().catch(function () {});
+
+    try {
+      var params = new URLSearchParams(location.search);
+      var pre = params.get('u') || '';
+      if (!pre && location.hash && location.hash.length > 1) {
+        pre = decodeURIComponent(location.hash.slice(1));
+      }
+      if (pre && /^https?:\/\//i.test(pre)) {
+        input.value = pre;
+        analyze(pre);
+      }
+    } catch (e) {}
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+</body>
+</html>
