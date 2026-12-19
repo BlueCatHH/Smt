@@ -1,11 +1,211 @@
 {
- "checked_at": "2026-12-19 14:43",
- "total": 1499,
- "ok": 1485,
+ "checked_at": "2026-12-19 14:55",
+ "total": 1549,
+ "ok": 1535,
  "modules": {
+  "module-32": [
+   "三七模块合集",
+   "贾维斯（合并）/ 各原模块作者"
+  ],
+  "datareport-slim": [
+   "美团安全数据捕获（瘦身版）",
+   "sanqi37777"
+  ],
+  "s3plus-watch": [
+   "美团录音上传盯梢",
+   "sanqi37777"
+  ],
+  "sfexpress-2": [
+   "Paperclip · 顺丰速运签到",
+   "MaYIHEI；三七/三仔维护 Surge 模块"
+  ],
+  "sgcc": [
+   "Paperclip · 网上国网签到",
+   "MaYIHEI；三七/三仔维护 Surge 模块"
+  ],
+  "smzdm-4": [
+   "什么值得买签到（抓包试点）",
+   "Muse (审计自 DM-1107/smzdm-checkin 与 hex-ci/smzdm_script)"
+  ],
+  "unicom-adblock": [
+   "中国联通 去广告",
+   "sanqi37777"
+  ],
+  "unicom-2": [
+   "Paperclip · 中国联通签到",
+   "MaYIHEI；三七/三仔维护 Surge 模块"
+  ],
+  "unicom-checkin": [
+   "中国联通首页签到",
+   "sanqi37777"
+  ],
+  "nodeseek-2": [
+   "Paperclip · NodeSeek签到",
+   "MaYIHEI；三七/三仔维护 Surge 模块"
+  ],
+  "pingme-2": [
+   "PingMe 签到",
+   "sanqi37777"
+  ],
+  "qqmusic-2": [
+   "Paperclip · QQ音乐签到",
+   "MaYIHEI；三七/三仔维护 Surge 模块"
+  ],
+  "quark-2": [
+   "夸克网盘每日签到",
+   "Muse (移植自 LDP924/auto-checkin)"
+  ],
+  "sanqi-adblock": [
+   "三七去广告",
+   "阿紫"
+  ],
+  "fengniao-checkin": [
+   "蜂鸟众包自动签到（正式版）",
+   "sanqi37777"
+  ],
+  "fengniao-mall-rush": [
+   "蜂鸟商城话费红包自动抢购",
+   "sanqi37777"
+  ],
+  "lhtj": [
+   "Paperclip · 龙湖天街签到",
+   "MaYIHEI；三七/三仔维护 Surge 模块"
+  ],
+  "meituan-adblock": [
+   "美团App去广告",
+   "TG@ZenMoFiShi"
+  ],
+  "mishop": [
+   "Paperclip · 小米商城签到",
+   "MaYIHEI；三七/三仔维护 Surge 模块"
+  ],
+  "agentrouter": [
+   "AgentRouter 每日签到",
+   "Muse"
+  ],
+  "amap-3": [
+   "Paperclip · 高德地图签到",
+   "MaYIHEI；三七/三仔维护 Surge 模块"
+  ],
+  "blockads-no-meituan": [
+   "广告拦截&净化合集（去美团）",
+   "奶思"
+  ],
+  "caiyun": [
+   "彩云天气",
+   "wf021325（原作）"
+  ],
+  "emby-direct": [
+   "Emby 公益服直连",
+   "sanqi37777"
+  ],
+  "iqoo": [
+   "🐻 IQOO社区【签到】",
+   "sanqi37777"
+  ],
+  "iqoo-2": [
+   "🐻 IQOO社区【兑换】",
+   "sanqi37777"
+  ],
+  "panvod": [
+   "网盘追剧 & 玩偶资源站直连",
+   "eulac-dev"
+  ],
+  "rokid": [
+   "Rokid每日任务",
+   "sanqi37777"
+  ],
+  "sub-store-2": [
+   "Sub-Store",
+   "sanqi37777"
+  ],
+  "tieba-5": [
+   "🐻 百度贴吧 [签到] (重写版)",
+   "sanqi37777 (重写) / sazs34, NobyDa (原脚本)"
+  ],
+  "boxjs-3": [
+   "BoxJs",
+   "chavyleung"
+  ],
+  "cfmoto": [
+   "🏍️ 春风摩托【每日任务】",
+   "sanqi37777"
+  ],
+  "jarvisai-perks-checkin": [
+   "JarvisAI 每日签到与令牌自动保存",
+   "neeko8"
+  ],
+  "nodeseek": [
+   "NodeSeek🍗签到（多账号版）",
+   "zhiaon (多账号改造)"
+  ],
+  "ysd425-page": [
+   "云时代电竞 · 微信页面空位提醒 v3",
+   "neeko8"
+  ],
+  "ysd425": [
+   "云时代电竞 · 自选空位提醒",
+   "neeko8"
+  ],
+  "apifuli-checkin": [
+   "APIFULI 每日签到",
+   "neeko8"
+  ],
+  "google307": [
+   "谷歌中国重定向",
+   "Orion"
+  ],
+  "ippure": [
+   "IPPure 纯净度检测",
+   "Orion"
+  ],
+  "ireloc-anti-snapback": [
+   "iReloc Anti-Snapback",
+   "Orion"
+  ],
+  "telegram302": [
+   "Telegram302",
+   "pandaX (Upstream) / Orion"
+  ],
   "xiaocanpure": [
    "Hey小蚕霸王餐！",
    "Hey-sayiwanna"
+  ],
+  "wifi": [
+   "WiFi直连",
+   "ConsHorGod"
+  ],
+  "ipv6-2": [
+   "ipv6開關模塊",
+   "ConsHorGod"
+  ],
+  "module-30": [
+   "網絡接管模式+系统通知",
+   "ConsHorGod"
+  ],
+  "module-31": [
+   "路由器接管模式",
+   "ConsHorGod"
+  ],
+  "vpn": [
+   "隐藏状态栏VPN图标",
+   "ConsHorGod"
+  ],
+  "mitm-2": [
+   "[MitM]排除域名",
+   "ConsHorGod"
+  ],
+  "reddit-5": [
+   "Reddit去廣告增強",
+   "ConsHorGod"
+  ],
+  "telegram-7": [
+   "Telegram优化Pro v2",
+   "ConsHorGod"
+  ],
+  "twitter-3": [
+   "Twitter最高畫質",
+   "综合优化版 v1.0"
   ],
   "nodeseek-checkin": [
    "NodeSeek签到",
