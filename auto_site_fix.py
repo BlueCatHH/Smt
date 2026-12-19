@@ -19,6 +19,7 @@ import concurrent.futures
 import datetime
 import json
 import os
+import re
 import sys
 import traceback
 import urllib.request
@@ -102,6 +103,61 @@ def esc(s: str) -> str:
     return (s or "").replace("|", "\\|").replace("\n", " ")
 
 
+def one_line(s, limit: int = 140) -> str:
+    s = re.sub(r"\s+", " ", str(s or "")).strip()
+    return s if len(s) <= limit else s[:limit - 1] + "…"
+
+
+def build_catalog(now: str, index, problems, ok: int, checked=None):
+    """给安装页用的全量模块目录：名称/作者/分类/标签/描述 + 体检状态。"""
+    prob = {e["slug"]: e for e in problems}
+    items = []
+    cat_count = {}
+    fixed_n = fail_n = unknown_n = 0
+    for m in index:
+        slug = m.get("slug")
+        if not slug:
+            continue
+        cat = ((m.get("category") or {}).get("name") or "其他").strip() or "其他"
+        tags = [str(t) for t in (m.get("tags") or [])][:8]
+        item = {
+            "slug": slug,
+            "name": (m.get("name") or slug).strip(),
+            "author": author_of(m),
+            "category": cat,
+            "tags": tags,
+            "desc": one_line(m.get("description"), 140),
+        }
+        e = prob.get(slug)
+        if e and e.get("status") == "FIXED":
+            item["status"] = "FIXED"
+            item["install_url"] = e.get("install_url") or ""
+            item["changes"] = e.get("changes") or []
+            fixed_n += 1
+        elif e:
+            item["status"] = "FAIL"
+            item["errors"] = e.get("errors") or []
+            fail_n += 1
+        elif checked is not None and slug not in checked:
+            item["status"] = "UNKNOWN"
+            unknown_n += 1
+        else:
+            item["status"] = "OK"
+        cat_count[cat] = cat_count.get(cat, 0) + 1
+        items.append(item)
+    categories = [{"name": k, "count": v} for k, v in sorted(cat_count.items(), key=lambda kv: (-kv[1], kv[0]))]
+    return {
+        "checked_at": now,
+        "total": len(items),
+        "ok": ok,
+        "fixed": fixed_n,
+        "fail": fail_n,
+        "unknown": unknown_n,
+        "categories": categories,
+        "items": items,
+    }
+
+
 def run(index, mods_dir: str, out_dir: str, base_url: str):
     # GitHub runner 是 UTC；页面和 INDEX 面向北京时间，统一按 UTC+8 记录
     now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M")
@@ -115,6 +171,7 @@ def run(index, mods_dir: str, out_dir: str, base_url: str):
     problems = []
     ok = 0
     modules = {}
+    checked = set()
     for m in index:
         slug = m["slug"]
         modules[slug] = [m.get("name") or slug, author_of(m)]
@@ -123,6 +180,7 @@ def run(index, mods_dir: str, out_dir: str, base_url: str):
             text = open(p, encoding="utf-8", errors="replace").read()
         except FileNotFoundError:
             continue
+        checked.add(slug)
         issues = check(text)
         errs = [i for i in issues if i.level == "ERROR"]
         if not errs:
@@ -218,9 +276,13 @@ def run(index, mods_dir: str, out_dir: str, base_url: str):
         json.dump({"checked_at": now, "total": len(index), "ok": ok,
                    "modules": modules, "problems": problems}, f, ensure_ascii=False, indent=1)
         f.write("\n")
+    catalog = build_catalog(now, index, problems, ok, checked)
+    with open(os.path.join(out_dir, "catalog.json"), "w", encoding="utf-8", newline="\n") as f:
+        json.dump(catalog, f, ensure_ascii=False, separators=(",", ":"))
+        f.write("\n")
     return {
         "total": len(index), "ok": ok, "problems": len(problems),
-        "fixed": len(fixed), "fail": len(fail),
+        "fixed": len(fixed), "fail": len(fail), "unknown": catalog["unknown"],
     }
 
 

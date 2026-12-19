@@ -1,7 +1,7 @@
 {
-  "name": "装模块 · Surge / Egern 一键安装",
+  "name": "装模块 · Surge / Egern 模块库与一键安装",
   "short_name": "装模块",
-  "description": "粘贴 son.zhiaon.top 模块链接，自动匹配每日体检与修复结果，一键唤起 Surge / Egern 安装。",
+  "description": "全站 1900+ 模块每日体检，搜索/按分类浏览并一键安装到 Surge 或 Egern。",
   "lang": "zh-CN",
   "start_url": "./",
   "scope": "./",
