@@ -1,7 +1,7 @@
 {
-  "name": "装模块 · Surge / Egern 模块库与一键安装",
+  "name": "装模块",
   "short_name": "装模块",
-  "description": "全站 1900+ 模块每日体检，搜索/按分类浏览并一键安装到 Surge 或 Egern。",
+  "description": "个人自用",
   "lang": "zh-CN",
   "start_url": "./",
   "scope": "./",
