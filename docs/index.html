@@ -246,9 +246,7 @@ footer a{color:var(--muted)}
       <div class="action-label">这个模块暂时装不了</div>
       <div class="btn-row">
         <a id="btnIssue" class="btn secondary" href="#" target="_blank" rel="noopener">提交人工处理</a>
-        <button id="btnFailCopyRaw" class="btn ghost" type="button">复制原链接（不推荐）</button>
       </div>
-      <div id="resFailUrl" class="urlbox"></div>
     </div>
   </section>
 
@@ -256,7 +254,7 @@ footer a{color:var(--muted)}
     <div class="stats">
       <div class="stat"><b id="statTotal">–</b><span>全站模块</span></div>
       <div class="stat ok"><b id="statOk">–</b><span>体检通过</span></div>
-      <div class="stat fix"><b id="statFixed">–</b><span>已自动修复</span></div>
+      <div class="stat fix"><b id="statFixed">–</b><span>已转换</span></div>
       <div class="stat fail"><b id="statFail">–</b><span>需人工</span></div>
     </div>
     <div class="updated" id="updatedNote">每日 09:40 自动重跑；体检通过的模块直接点下方列表安装，不用再开 son.zhiaon.top。</div>
@@ -281,7 +279,7 @@ footer a{color:var(--muted)}
     <div class="howto-body">
       <ol>
         <li><b>直接用列表：</b>在「模块库」搜索或点分类，找到模块后点 <b>Surge</b> 或 <b>Egern</b> 按钮，系统弹窗点「打开」即可。不用再打开 son.zhiaon.top。</li>
-        <li>点模块名可看详情（作者、分类、修复内容、体检问题）。标「已修复」的会自动装修复版；标「需人工」的先别装。</li>
+        <li>点模块名可看详情（作者、分类、转换内容、体检问题）。标「已转换」的会给转换后的可用链接；标「需人工」的先别装。</li>
         <li><b>其他站点链接：</b>在上方输入框粘贴链接 →「检查这个链接」→ 按体检结果给出安装链接或提示。</li>
         <li>想少点一下：Safari 分享 →「添加到主屏幕」，以后像 App 一样打开本页。</li>
         <li>Egern 第一次装模块时请用 Egern 自己生成的 CA；Surge 的 CA 不能给 Egern 用。</li>
@@ -370,6 +368,16 @@ footer a{color:var(--muted)}
     try { return new URL(url).hostname; } catch (e) { return '外部链接'; }
   }
 
+  function normUrl(u) {
+    u = String(u || '').trim();
+    try {
+      var x = new URL(u);
+      return (x.hostname + x.pathname).replace(/\/+$/, '').toLowerCase();
+    } catch (e) {
+      return u.replace(/^https?:\/\//i, '').replace(/[?#].*$/, '').replace(/\/+$/, '').toLowerCase();
+    }
+  }
+
   function sourceUrl(slug) {
     return 'https://son.zhiaon.top/m/' + encodeURIComponent(slug) + '.sgmodule';
   }
@@ -407,12 +415,19 @@ footer a{color:var(--muted)}
       if (!data || !Array.isArray(data.items)) throw new Error('数据格式不对');
       data._bySlug = {};
       data._hay = {};
+      data._aliases = [];
       for (var i = 0; i < data.items.length; i++) {
         var it = data.items[i];
         if (!it || !it.slug) continue;
         var tags = (it.tags || []).join(' ');
         data._bySlug[String(it.slug).toLowerCase()] = it;
         data._hay[it.slug] = [it.name, it.slug, it.author, it.category, tags, it.desc].join(' ').toLowerCase();
+        if (it.aliases && it.aliases.length) {
+          for (var j = 0; j < it.aliases.length; j++) {
+            var a = normUrl(it.aliases[j]);
+            if (a) data._aliases.push({ url: a, slug: it.slug });
+          }
+        }
       }
       DATA = data;
       renderSummary();
@@ -434,6 +449,16 @@ footer a{color:var(--muted)}
     return DATA._bySlug[String(slug).toLowerCase()] || null;
   }
 
+  function itemByAlias(url) {
+    if (!DATA || !DATA._aliases || !url) return null;
+    var n = normUrl(url);
+    for (var i = 0; i < DATA._aliases.length; i++) {
+      var a = DATA._aliases[i];
+      if (n === a.url || n.indexOf(a.url) !== -1) return itemBySlug(a.slug);
+    }
+    return null;
+  }
+
   function renderSummary() {
     $('#statTotal').textContent = DATA.total;
     $('#statOk').textContent = DATA.ok;
@@ -448,7 +473,7 @@ footer a{color:var(--muted)}
   function renderChips() {
     var chips = [
       { key: 'all', label: '全部', count: DATA.total },
-      { key: 'fixed', label: '已修复', count: DATA.fixed },
+      { key: 'fixed', label: '已转换', count: DATA.fixed },
       { key: 'fail', label: '需人工', count: DATA.fail }
     ];
     (DATA.categories || []).forEach(function (c) {
@@ -466,7 +491,7 @@ footer a{color:var(--muted)}
     var badge = '';
     var side = '';
     if (it.status === 'FIXED') {
-      badge = '<span class="tag fix">已修复</span>';
+      badge = '<span class="tag fix">已转换</span>';
       side = '<a class="pill-link solid" href="' + esc(surgeLink(url)) + '" rel="noopener">Surge</a>' +
         '<a class="pill-link" href="' + esc(egernLink(it.name, url)) + '" rel="noopener">Egern</a>';
     } else if (it.status === 'FAIL') {
@@ -537,10 +562,10 @@ footer a{color:var(--muted)}
   function resultForItem(it, rawUrl) {
     if (it.status === 'FIXED') {
       return {
-        chipClass: 'fixed', chipText: '已自动修复', name: it.name || it.slug, author: it.author,
-        meta: it.slug + ' · ' + (it.category || '其他') + ' · 修复后可直接安装',
-        msg: '原模块有转换或参数问题，已自动修复并发布成品。装修复版即可；以后作者更新脚本，点模块的「更新」就能同步。',
-        list: it.changes || [], installUrl: it.install_url || fixedUrl(it.slug), rawUrl: rawUrl || sourceUrl(it.slug)
+        chipClass: 'fixed', chipText: '已转换 · 可直接安装', name: it.name || it.slug, author: it.author,
+        meta: it.slug + ' · ' + (it.category || '其他') + ' · 下面给的是转换后的可用链接',
+        msg: '这个模块原版有转换或参数问题，已处理好并发布可用成品。直接安装下面的转换版链接即可，不需要再装原链接；以后作者更新脚本，点模块的「更新」就能同步。',
+        list: it.changes || [], installUrl: it.install_url || fixedUrl(it.slug), rawUrl: ''
       };
     }
     if (it.status === 'FAIL') {
@@ -548,7 +573,7 @@ footer a{color:var(--muted)}
         chipClass: 'fail', chipText: '需人工处理', name: it.name || it.slug, author: it.author,
         meta: it.slug + ' · ' + (it.category || '其他') + ' · 自动转换未通过',
         msg: '这个模块自动转换还有残留问题，自动修不了，先不要装原版。可以提交人工处理（会打开 GitHub 新建 Issue）。',
-        list: it.errors || [], installUrl: '', rawUrl: rawUrl || sourceUrl(it.slug), issueUrl: issueUrlFor(it)
+        list: it.errors || [], installUrl: '', rawUrl: '', issueUrl: issueUrlFor(it)
       };
     }
     if (it.status === 'UNKNOWN') {
@@ -620,8 +645,6 @@ footer a{color:var(--muted)}
       actions.classList.add('hidden');
       failActions.classList.remove('hidden');
       $('#btnIssue').href = r.issueUrl || '#';
-      $('#resFailUrl').textContent = r.rawUrl || '';
-      $('#btnFailCopyRaw').onclick = function () { copyText(r.rawUrl || ''); };
     }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
@@ -632,19 +655,18 @@ footer a{color:var(--muted)}
     if (!/^https?:\/\//i.test(url)) { toast('链接要以 http:// 或 https:// 开头'); return; }
     loadData().then(function () {
       var slug = parseSlug(url);
-      var r;
-      if (slug) {
-        var it = itemBySlug(slug);
-        if (it) {
-          r = resultForItem(it, url);
-        } else {
-          r = {
-            chipClass: 'warn', chipText: '体检未收录', name: slug, author: '',
-            meta: slug + ' · 不在 ' + DATA.checked_at + ' 的体检名单里',
-            msg: '这个链接指向的模块不在本次体检名单里（可能是刚上架，或链接有误），无法确认原版能不能用。可以先按原链接安装；如果装完不生效，再来提交人工检查。',
-            list: [], installUrl: sourceUrl(slug), rawUrl: url
-          };
-        }
+      var r = null;
+      var it = slug ? itemBySlug(slug) : null;
+      if (!it) it = itemByAlias(url);
+      if (it) {
+        r = resultForItem(it, url);
+      } else if (slug) {
+        r = {
+          chipClass: 'warn', chipText: '体检未收录', name: slug, author: '',
+          meta: slug + ' · 不在 ' + DATA.checked_at + ' 的体检名单里',
+          msg: '这个链接指向的模块不在本次体检名单里（可能是刚上架，或链接有误），无法确认原版能不能用。可以先按原链接安装；如果装完不生效，再来提交人工检查。',
+          list: [], installUrl: sourceUrl(slug), rawUrl: ''
+        };
       } else if (/\/fixed\/[^?#]*\.sgmodule/i.test(url)) {
         r = {
           chipClass: 'fixed', chipText: '已转换成品', name: '已转换模块', author: '',

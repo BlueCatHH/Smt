@@ -108,7 +108,18 @@ def one_line(s, limit: int = 140) -> str:
     return s if len(s) <= limit else s[:limit - 1] + "…"
 
 
-def build_catalog(now: str, index, problems, ok: int, checked=None):
+def load_extras(path: str):
+    """手动维护的额外条目（不在 son.zhiaon.top 索引里、但已转换好的模块）。"""
+    if not path or not os.path.exists(path):
+        return []
+    try:
+        data = json.load(open(path, encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return []
+    return data if isinstance(data, list) else []
+
+
+def build_catalog(now: str, index, problems, ok: int, checked=None, extras=None):
     """给安装页用的全量模块目录：名称/作者/分类/标签/描述 + 体检状态。"""
     prob = {e["slug"]: e for e in problems}
     items = []
@@ -145,6 +156,44 @@ def build_catalog(now: str, index, problems, ok: int, checked=None):
             item["status"] = "OK"
         cat_count[cat] = cat_count.get(cat, 0) + 1
         items.append(item)
+
+    # 额外收录：不在 son 索引里、但已经人工/工具转换好的模块（排在最前面）
+    seen = {it["slug"] for it in items}
+    extra_items = []
+    for x in (extras or []):
+        slug = x.get("slug")
+        if not slug or slug in seen:
+            continue
+        seen.add(slug)
+        cat = (x.get("category") or "其他").strip() or "其他"
+        status = x.get("status") or "FIXED"
+        item = {
+            "slug": slug,
+            "name": (x.get("name") or slug).strip(),
+            "author": x.get("author") or "",
+            "category": cat,
+            "tags": [str(t) for t in (x.get("tags") or [])][:8],
+            "desc": one_line(x.get("desc"), 140),
+            "status": status,
+            "extra": True,
+        }
+        if status == "FIXED":
+            item["install_url"] = x.get("install_url") or ""
+            item["changes"] = x.get("changes") or []
+            if x.get("aliases"):
+                item["aliases"] = x.get("aliases") or []
+            if x.get("source_url"):
+                item["source_url"] = x.get("source_url")
+            fixed_n += 1
+        elif status == "FAIL":
+            item["errors"] = x.get("errors") or []
+            fail_n += 1
+        else:
+            unknown_n += 1
+        cat_count[cat] = cat_count.get(cat, 0) + 1
+        extra_items.append(item)
+
+    items = extra_items + items
     categories = [{"name": k, "count": v} for k, v in sorted(cat_count.items(), key=lambda kv: (-kv[1], kv[0]))]
     return {
         "checked_at": now,
@@ -158,7 +207,7 @@ def build_catalog(now: str, index, problems, ok: int, checked=None):
     }
 
 
-def run(index, mods_dir: str, out_dir: str, base_url: str):
+def run(index, mods_dir: str, out_dir: str, base_url: str, extras=None):
     # GitHub runner 是 UTC；页面和 INDEX 面向北京时间，统一按 UTC+8 记录
     now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M")
     base = base_url.rstrip("/")
@@ -276,7 +325,7 @@ def run(index, mods_dir: str, out_dir: str, base_url: str):
         json.dump({"checked_at": now, "total": len(index), "ok": ok,
                    "modules": modules, "problems": problems}, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    catalog = build_catalog(now, index, problems, ok, checked)
+    catalog = build_catalog(now, index, problems, ok, checked, extras=extras)
     with open(os.path.join(out_dir, "catalog.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(catalog, f, ensure_ascii=False, separators=(",", ":"))
         f.write("\n")
@@ -295,12 +344,14 @@ def main():
     ap.add_argument("--refresh", action="store_true")
     ap.add_argument("--out", default="fixed/auto")
     ap.add_argument("--base-url", default="https://raw.githubusercontent.com/BlueCatHH/Smt/main")
+    ap.add_argument("--extras", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "extras.json"))
     args = ap.parse_args()
 
     index = load_index(args.index_url, args.index_file)
     stats, errs = sync_mods(index, args.mods_dir, args.meta_file, refresh=args.refresh)
     print("sync:", stats, ("download errors: %d" % len(errs)) if errs else "")
-    s = run(index, args.mods_dir, args.out, args.base_url)
+    extras = load_extras(args.extras)
+    s = run(index, args.mods_dir, args.out, args.base_url, extras=extras)
     print("result:", s)
 
 
