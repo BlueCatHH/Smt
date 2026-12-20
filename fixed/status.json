@@ -11,7 +11,7 @@
   "path": "fixed/applenewsbilingual.fixed.sgmodule",
   "source": "applenewsbilingual",
   "status": "FIXED",
-  "updated_at": "2026-12-19 08:21"
+  "updated_at": "2026-12-20 07:03"
  },
  "interface-info-ncompact": {
   "changes": [
@@ -24,7 +24,7 @@
   "path": "fixed/interface-info-ncompact.fixed.sgmodule",
   "source": "interface-info-ncompact",
   "status": "FIXED",
-  "updated_at": "2026-12-19 08:21"
+  "updated_at": "2026-12-20 07:03"
  },
  "interface-info-normal": {
   "changes": [
@@ -37,7 +37,7 @@
   "path": "fixed/interface-info-normal.fixed.sgmodule",
   "source": "interface-info-normal",
   "status": "FIXED",
-  "updated_at": "2026-12-19 08:21"
+  "updated_at": "2026-12-20 07:03"
  },
  "taobao-2": {
   "changes": [],
@@ -46,7 +46,7 @@
   "path": "fixed/taobao-2.fixed.sgmodule",
   "source": "https://son.zhiaon.top/m/taobao-2.sgmodule",
   "status": "OK",
-  "updated_at": "2026-12-19 08:21"
+  "updated_at": "2026-12-20 07:03"
  },
  "vidhub-user-agent": {
   "changes": [
@@ -58,6 +58,6 @@
   "path": "fixed/vidhub-user-agent.fixed.sgmodule",
   "source": "vidhub-user-agent",
   "status": "FIXED",
-  "updated_at": "2026-12-19 08:21"
+  "updated_at": "2026-12-20 07:03"
  }
 }
