@@ -1,171 +1,27 @@
 {
- "checked_at": "2026-12-19 16:21",
- "total": 1903,
- "ok": 1886,
+ "checked_at": "2026-12-21 15:51",
+ "total": 1871,
+ "ok": 1840,
  "modules": {
-  "wps-checkin-2": [
-   "WPS签到",
-   "stobhk"
+  "dns-4": [
+   "[顶部]DNS防泄露",
+   "Servant9527"
   ],
-  "xiaomi-2": [
-   "小米抽奖签到",
-   "stobhk"
+  "surgemonitor-2": [
+   "𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 · 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 · 𝒲𝒢",
+   "Hellow2026"
   ],
-  "yilirupin": [
-   "伊利乳品每日积分",
-   "stobhk"
+  "module-33": [
+   "百度贴吧去广告",
+   "Kefat"
   ],
-  "hub": [
-   "解析转换",
-   "stobhk"
+  "surge-wgloopback": [
+   "𝒲𝒾𝓇𝑒𝒢𝓊𝒶𝓇𝒹 𝐿𝑜𝑜𝓅𝒷𝒶𝒸𝓀",
+   "Hellow2026"
   ],
-  "pptingche": [
-   "PP停车",
-   "stobhk"
-  ],
-  "tieba-signin": [
-   "百度贴吧",
-   "stobhk"
-  ],
-  "tuhusign": [
-   "途虎养车获取积分",
-   "stobhk"
-  ],
-  "v2ex-checkin": [
-   "V2EX 每日签到",
-   "参考 jckling/Daily-Bonus 的 checkin/v2ex.py 改写"
-  ],
-  "weibosign": [
-   "新浪微博签到",
-   "stobhk"
-  ],
-  "weifengsign": [
-   "威锋论坛签到",
-   "stobhk"
-  ],
-  "wxzhifu": [
-   "微信支付有优惠-领金币",
-   "stobhk"
-  ],
-  "ccblive": [
-   "建行生活签到领取",
-   "stobhk"
-  ],
-  "hxek": [
-   "鸿星尔克签到",
-   "stobhk"
-  ],
-  "ikuuu-2": [
-   "iKuuu 每日签到",
-   "Yjwj205 / Minis（Surge 模块整理）"
-  ],
-  "jietingche": [
-   "捷停车签到",
-   "stobhk"
-  ],
-  "kugousign": [
-   "酷狗概念版自动领取VIP",
-   "stobhk"
-  ],
-  "meituan-sign": [
-   "美团签到",
-   "stobhk"
-  ],
-  "timecard-4": [
-   "节假日信息",
-   "stobhk"
-  ],
-  "115-checkin": [
-   "115 网盘自动签到",
-   "参考 cdlongbow/115StrmTool 的登录与签到逻辑改写"
-  ],
-  "52pojiesign": [
-   "52Pojie签到",
-   "stobhk"
-  ],
-  "talkatone-3": [
-   "Talkatone",
-   "stobhk"
-  ],
-  "pingmesign": [
-   "PingMe签到",
-   "stobhk"
-  ],
-  "aliyunpan": [
-   "阿里云盘签到",
-   "stobhk"
-  ],
-  "aliyunpan2": [
-   "阿里云盘签到(樱花版)",
-   "stobhk"
-  ],
-  "vpninfo05": [
-   "机场流量05",
-   "stobhk"
-  ],
-  "vpninfo98": [
-   "机场流量98",
-   "stobhk"
-  ],
-  "vpninfo99": [
-   "机场流量99",
-   "stobhk"
-  ],
-  "github429-2": [
-   "Github 429",
-   "stobhk"
-  ],
-  "netofficial": [
-   "网络信息𝕏",
-   "@keywos @xream https://t.me/zhetengsha"
-  ],
-  "oil": [
-   "油价",
-   "stobhk"
-  ],
-  "streamlite": [
-   "流媒体解锁检测Lite",
-   "stobhk"
-  ],
-  "group-panel-2": [
-   "Group-Panel",
-   "stobhk"
-  ],
-  "surgelicdate": [
-   "Surge Pro",
-   "stobhk"
-  ],
-  "vpninfo01": [
-   "机场流量01",
-   "stobhk"
-  ],
-  "vpninfo02": [
-   "机场流量02",
-   "stobhk"
-  ],
-  "vpninfo03": [
-   "机场流量03",
-   "stobhk"
-  ],
-  "vpninfo04": [
-   "机场流量04",
-   "stobhk"
-  ],
-  "cloudflare-1-1-1-1": [
-   "WARP信息",
-   "VirgilClyne & R·E"
-  ],
-  "iringo-locationservice": [
-   " iRingo: 📍 LocationService.sgmodule",
-   "VirgilClyne"
-  ],
-  "iringo-news-2": [
-   " iRingo: 📰 News.sgmodule",
-   "VirgilClyne"
-  ],
-  "claude-cookie-clean": [
-   "Claude Login Reset",
-   "Codex"
+  "surge-memory-panel": [
+   "Surge 运行状态面板",
+   "vfelix7"
   ],
   "fries-dns": [
    "🍟 Fries: 🌐 DNS (定制)",
@@ -174,6 +30,122 @@
   "fries-general": [
    "🍟 Fries: 🌐 General (Apple 分流)",
    "VirgilClyne (upstream), adapted"
+  ],
+  "claude-cookiecleaner": [
+   "Claude Login Reset",
+   "Codex"
+  ],
+  "module-36": [
+   "虎扑去广告·纯净版",
+   "LHC"
+  ],
+  "bilibili-11": [
+   "哔哩哔哩增强 (28c47d9)",
+   "neeko8"
+  ],
+  "spotify-2": [
+   "Spotify",
+   "奶思"
+  ],
+  "tencentvideoadblock": [
+   "Hey腾讯视频！",
+   "Hey-sayiwanna"
+  ],
+  "tencentvideohd-ipad": [
+   "Hey腾讯视频HD！",
+   "Hey-sayiwanna"
+  ],
+  "module-18": [
+   "机场流量信息面板",
+   "mickeu"
+  ],
+  "kill-active-mcp-v10": [
+   "打断连接 (MCP)",
+   "mickeu"
+  ],
+  "youtube-enhance-2": [
+   "Youtube (Music) Enhance",
+   "mickeu"
+  ],
+  "reloc-antisnapback": [
+   "Reloc Anti-Snapback",
+   "mickeu"
+  ],
+  "memorytraffic": [
+   "内存流量Tailscale实时监控",
+   "mickeu"
+  ],
+  "memorytraffic-nx": [
+   "内存流量Tailscale实时监控",
+   "mickeu"
+  ],
+  "localdeviceloopback": [
+   "Local Device Loopback",
+   "mickeu"
+  ],
+  "vps-traffic": [
+   "VPS流量监控",
+   "Servant9527"
+  ],
+  "xiaocanpure": [
+   "Hey小蚕霸王餐！",
+   "Hey-sayiwanna"
+  ],
+  "module-38": [
+   "拼多多打卡（自动获取 CK）",
+   "TG@ZenMoFiShi（QX 原版）/ mickeu（Surge 移植）"
+  ],
+  "pdd-checkin-points": [
+   "拼多多打卡积分",
+   "zhiaon"
+  ],
+  "pdddk": [
+   "拼多多打卡 · 可配置版",
+   "TG@ZenMoFiShi / Patato-H"
+  ],
+  "laoniangjiu": [
+   "老娘舅签到 · 可配置版",
+   "Patato-H"
+  ],
+  "lbx": [
+   "老百姓大药房签到 · 可配置版",
+   "Patato-H"
+  ],
+  "pingme-3": [
+   "PingMe签到 · 可配置版",
+   "Patato-H"
+  ],
+  "wetalk": [
+   "WeTalk签到 · 可配置版",
+   "Patato-H"
+  ],
+  "guoquan": [
+   "锅圈食汇签到 · 可配置版",
+   "Patato-H"
+  ],
+  "nodeseek-checkin": [
+   "NodeSeek签到",
+   "zhiaon"
+  ],
+  "xianyupure": [
+   "Hey闲鱼！",
+   "Hey-sayiwanna"
+  ],
+  "taobaoglobal": [
+   "Hey淘宝Global！",
+   "Hey-sayiwanna"
+  ],
+  "surge-self-loopback": [
+   "𝓦𝓖𝓛𝓸𝓸𝓹𝓫𝓪𝓬𝓴",
+   "Hellow2026"
+  ],
+  "iringo-locationservice": [
+   " iRingo: 📍 LocationService.sgmodule",
+   "VirgilClyne"
+  ],
+  "iringo-news-2": [
+   " iRingo: 📰 News.sgmodule",
+   "VirgilClyne"
   ],
   "task-3": [
    "自己收藏脚本",
@@ -269,10 +241,6 @@
   ],
   "zuiyou-remove-ads": [
    "最右去广告",
-   "Servant9527"
-  ],
-  "dns-4": [
-   "[顶部]DNS防泄露",
    "Servant9527"
   ],
   "adultraplus": [
@@ -473,10 +441,6 @@
   ],
   "unnooquan-remove-watermark": [
    "知识星球去水印",
-   "Servant9527"
-  ],
-  "vps-traffic": [
-   "VPS流量监控",
    "Servant9527"
   ],
   "vvebo-repair-2": [
@@ -1347,21 +1311,9 @@
    "京东比价",
    "wf021325, githubdulong, mw418（原作者）；mickeu（脚本自托管）；修正 LHC"
   ],
-  "module-36": [
-   "虎扑去广告",
-   "LHC"
-  ],
-  "official": [
-   "2.去除小程序和其他应用广告",
-   "Kefat"
-  ],
   "beta": [
    "爱奇艺去广告",
    "RuCu6"
-  ],
-  "module-33": [
-   "百度贴吧去广告",
-   "Kefat"
   ],
   "ads": [
    "喜马拉雅去顶部直播",
@@ -1395,14 +1347,6 @@
    "酷我音乐",
    "Kefat"
   ],
-  "wloc": [
-   "Apple WLOC 定位修改",
-   "Yu9191 Rewrite"
-  ],
-  "weibo-5": [
-   "微博净化",
-   "Kefat"
-  ],
   "12306-2": [
    "12306去广告",
    "Kefat"
@@ -1410,10 +1354,6 @@
   "bilibili-9": [
    "哔哩哔哩去广告",
    "kokoryh"
-  ],
-  "surge-self-loopback": [
-   "Surge 同机双 WireGuard 回环",
-   "Hellow2026"
   ],
   "surgeloopback": [
    "Local Device Loopback",
@@ -1503,10 +1443,6 @@
    "Paperclip · 高德地图签到",
    "MaYIHEI；三七/三仔维护 Surge 模块"
   ],
-  "blockads-no-meituan": [
-   "广告拦截&净化合集（去美团）",
-   "奶思"
-  ],
   "caiyun": [
    "彩云天气",
    "wf021325（原作）"
@@ -1583,10 +1519,6 @@
    "Telegram302",
    "pandaX (Upstream) / Orion"
   ],
-  "xiaocanpure": [
-   "Hey小蚕霸王餐！",
-   "Hey-sayiwanna"
-  ],
   "wifi": [
    "WiFi直连",
    "ConsHorGod"
@@ -1623,22 +1555,6 @@
    "Twitter最高畫質",
    "综合优化版 v1.0"
   ],
-  "nodeseek-checkin": [
-   "NodeSeek签到",
-   "zhiaon"
-  ],
-  "xianyupure": [
-   "Hey闲鱼！",
-   "Hey-sayiwanna"
-  ],
-  "tencentvideohd-ipad": [
-   "Hey腾讯视频HD！",
-   "Hey-sayiwanna"
-  ],
-  "tencentvideoadblock": [
-   "Hey腾讯视频！",
-   "Hey-sayiwanna"
-  ],
   "appledirect": [
    "Hey苹果直连！",
    "Hey-sayiwanna"
@@ -1650,10 +1566,6 @@
   "po0-firewall-offset": [
    "po0 防火墙自动加白",
    "reallinzc"
-  ],
-  "taobaoglobal": [
-   "Hey淘宝Global！",
-   "Hey-sayiwanna"
   ],
   "taobaoflashpure-2": [
    "Hey淘宝闪购！",
@@ -4647,26 +4559,6 @@
    "内存流量Tailscale实时监控",
    "许舟"
   ],
-  "kill-active-mcp-v10": [
-   "打断连接 (MCP)",
-   "mickeu"
-  ],
-  "reloc-antisnapback": [
-   "Reloc Anti-Snapback",
-   "mickeu"
-  ],
-  "soulcheckin": [
-   "Soul 自动签到",
-   "mickeu"
-  ],
-  "memorytraffic": [
-   "内存流量Tailscale实时监控",
-   "mickeu"
-  ],
-  "95598": [
-   "网上国网账单",
-   "mickeu"
-  ],
   "maoyan-2": [
    "猫眼票房与影讯",
    "Minis"
@@ -4693,14 +4585,6 @@
   ],
   "ip-quality": [
    "IP纯净度，AI流媒体解锁",
-   "mickeu"
-  ],
-  "module-21": [
-   "蛋蛋不语VIP解锁",
-   "mickeu"
-  ],
-  "memorytraffic-nx": [
-   "内存流量Tailscale实时监控",
    "mickeu"
   ],
   "youtube-adblock": [
@@ -4887,16 +4771,8 @@
    "中国联通面板",
    "mickeu"
   ],
-  "localdeviceloopback": [
-   "Local Device Loopback",
-   "mickeu"
-  ],
   "module-17": [
    "打断请求",
-   "mickeu"
-  ],
-  "module-18": [
-   "机场流量信息面板",
    "mickeu"
   ],
   "v3": [
@@ -5169,10 +5045,6 @@
   ],
   "tg": [
    "TG链接重定向",
-   "mickeu"
-  ],
-  "youtube-enhance-2": [
-   "Youtube (Music) Enhance",
    "mickeu"
   ],
   "auto-reconnect": [
