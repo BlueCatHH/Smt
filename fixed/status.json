@@ -1,17 +1,12 @@
 {
  "applenewsbilingual": {
-  "changes": [
-   "{{繁体中文}} -> {{{繁体中文}}}",
-   "{{翻译引擎}} -> {{{翻译引擎}}}",
-   "{{翻译出口策略}} -> {{{翻译出口策略}}}",
-   "{{译文样式}} -> {{{译文样式}}}"
-  ],
+  "changes": [],
   "errors": [],
   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/applenewsbilingual.fixed.sgmodule",
   "path": "fixed/applenewsbilingual.fixed.sgmodule",
   "source": "applenewsbilingual",
-  "status": "FIXED",
-  "updated_at": "2026-12-23 07:48"
+  "status": "OK",
+  "updated_at": "2026-12-24 07:51"
  },
  "interface-info-ncompact": {
   "changes": [
@@ -24,7 +19,7 @@
   "path": "fixed/interface-info-ncompact.fixed.sgmodule",
   "source": "interface-info-ncompact",
   "status": "FIXED",
-  "updated_at": "2026-12-23 07:48"
+  "updated_at": "2026-12-24 07:51"
  },
  "interface-info-normal": {
   "changes": [
@@ -37,7 +32,7 @@
   "path": "fixed/interface-info-normal.fixed.sgmodule",
   "source": "interface-info-normal",
   "status": "FIXED",
-  "updated_at": "2026-12-23 07:48"
+  "updated_at": "2026-12-24 07:51"
  },
  "taobao-2": {
   "changes": [],
@@ -46,7 +41,7 @@
   "path": "fixed/taobao-2.fixed.sgmodule",
   "source": "https://son.zhiaon.top/m/taobao-2.sgmodule",
   "status": "OK",
-  "updated_at": "2026-12-23 07:48"
+  "updated_at": "2026-12-24 07:51"
  },
  "vidhub-user-agent": {
   "changes": [
@@ -58,6 +53,6 @@
   "path": "fixed/vidhub-user-agent.fixed.sgmodule",
   "source": "vidhub-user-agent",
   "status": "FIXED",
-  "updated_at": "2026-12-23 07:48"
+  "updated_at": "2026-12-24 07:51"
  }
 }
