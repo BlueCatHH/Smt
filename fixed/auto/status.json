@@ -1,10 +1,222 @@
 {
- "checked_at": "2026-12-21 15:51",
- "total": 1871,
- "ok": 1840,
+ "checked_at": "2026-12-24 15:50",
+ "total": 1867,
+ "ok": 1834,
  "modules": {
-  "dns-4": [
-   "[顶部]DNS防泄露",
+  "applenewsbilingual": [
+   "Hey News！",
+   "Hey-sayiwanna"
+  ],
+  "bilibili-10": [
+   "哔哩哔哩合集",
+   "Servant9527"
+  ],
+  "pinduoduo-remove-ads": [
+   "拼多多去广告",
+   "Servant9527"
+  ],
+  "neteasecloudmusic-remove-ads": [
+   "网易云音乐去广告",
+   "Servant9527"
+  ],
+  "spotify-ios15": [
+   "Spotify会员解锁(>=iOS15)",
+   "Servant9527"
+  ],
+  "tieba-6": [
+   "百度贴吧去广告",
+   "Servant9527"
+  ],
+  "ithome-remove-ads": [
+   "IT之家去广告",
+   "Servant9527"
+  ],
+  "colorfulclouds-remove-ads": [
+   "彩云天气去广告",
+   "Servant9527"
+  ],
+  "baidunetdisk-remove-ads": [
+   "百度网盘去广告",
+   "Servant9527"
+  ],
+  "pdddk": [
+   "拼多多打卡 · 可配置版",
+   "TG@ZenMoFiShi / Patato-H"
+  ],
+  "autohome-remove-ads": [
+   "汽车之家去广告",
+   "Servant9527"
+  ],
+  "youtube-remove-ads": [
+   "YouTube去广告",
+   "Servant9527"
+  ],
+  "talkatone-2": [
+   "Talkatone分流及去广告",
+   "Servant9527"
+  ],
+  "weixin": [
+   "微信合集",
+   "Servant9527"
+  ],
+  "network-radar": [
+   "网络诊断雷达",
+   "三仔"
+  ],
+  "fengniao-mall-rush": [
+   "蜂鸟商城话费红包自动抢购",
+   "sanqi37777"
+  ],
+  "sanqi-adblock": [
+   "三七去广告",
+   "阿紫"
+  ],
+  "unicom-checkin": [
+   "中国联通首页签到",
+   "sanqi37777"
+  ],
+  "iqoo-2": [
+   "🐻 IQOO社区【兑换】",
+   "sanqi37777"
+  ],
+  "rokid": [
+   "Rokid每日任务",
+   "sanqi37777"
+  ],
+  "iringo-locationservice": [
+   " iRingo: 📍 LocationService.sgmodule",
+   "VirgilClyne"
+  ],
+  "adultraplus": [
+   "[底部]APP启动页去广告ultra+",
+   "Servant9527"
+  ],
+  "vps-traffic": [
+   "VPS流量监控",
+   "Servant9527"
+  ],
+  "youtube-enhance-3": [
+   "YouTube（music）增强",
+   "Servant9527"
+  ],
+  "module-36": [
+   "虎扑去广告·纯净版",
+   "LHC"
+  ],
+  "module-21": [
+   "懂球帝去广告",
+   "#!category=去广告"
+  ],
+  "module-39": [
+   "自用去开屏广告",
+   "#!category=去广告"
+  ],
+  "dualsubs-universal-mitm": [
+   "🍿️ DualSubs: 🎦 Universal 🔓",
+   "VirgilClyne"
+  ],
+  "iringo-news-2": [
+   " iRingo: 📰 News.sgmodule",
+   "VirgilClyne"
+  ],
+  "fries-general": [
+   "🍟 Fries: 🌐 General (Apple 分流)",
+   "VirgilClyne (upstream), adapted"
+  ],
+  "task-3": [
+   "自己收藏脚本",
+   "WenJunDuan"
+  ],
+  "fries-dns": [
+   "🍟 Fries: 🌐 DNS (定制)",
+   "VirgilClyne (upstream), adapted"
+  ],
+  "claude-cookiecleaner": [
+   "Claude Login Reset",
+   "Codex"
+  ],
+  "routing-rules": [
+   "Traffic Routing Rules",
+   "Siriusrry"
+  ],
+  "skip-proxy-lists-2": [
+   "跳过代理列表",
+   "Servant9527"
+  ],
+  "blockads-2": [
+   "广告拦截&净化合集",
+   "奶思"
+  ],
+  "youku-video-remove-ads": [
+   "优酷视频去广告",
+   "Servant9527"
+  ],
+  "zongheng-remove-ads": [
+   "纵横小说去广告",
+   "Servant9527"
+  ],
+  "vvebo-repair-2": [
+   "VVebo时间线修复",
+   "Servant9527"
+  ],
+  "weidian-remove-ads": [
+   "微店去广告",
+   "Servant9527"
+  ],
+  "testflightdownload-2": [
+   "TestFlight直连",
+   "Servant9527"
+  ],
+  "pupumall-remove-ads": [
+   "朴朴超市去广告",
+   "Servant9527"
+  ],
+  "sinastock-remove-ads": [
+   "新浪财经去广告",
+   "Servant9527"
+  ],
+  "neteasenews-remove-ads": [
+   "网易新闻去广告",
+   "Servant9527"
+  ],
+  "mangotv-remove-ads": [
+   "芒果TV去广告",
+   "Servant9527"
+  ],
+  "mkz-remove-ads": [
+   "漫客栈去广告",
+   "Servant9527"
+  ],
+  "kebidadushu-remove-ads": [
+   "帆书去广告",
+   "Servant9527"
+  ],
+  "kuaikancomic-remove-ads": [
+   "快看漫画去广告",
+   "Servant9527"
+  ],
+  "guiderank-remove-ads": [
+   "盖得排行去广告",
+   "Servant9527"
+  ],
+  "hupu-remove-ads": [
+   "虎扑去广告",
+   "Servant9527"
+  ],
+  "caixinmedia-remove-ads": [
+   "财新去广告",
+   "Servant9527"
+  ],
+  "dewu-remove-ads": [
+   "得物去广告",
+   "Servant9527"
+  ],
+  "aliyundrive-remove-ads": [
+   "阿里云盘去广告",
+   "Servant9527"
+  ],
+  "bilicomic-remove-ads": [
+   "哔哩哔哩漫画去广告",
    "Servant9527"
   ],
   "surgemonitor-2": [
@@ -22,22 +234,6 @@
   "surge-memory-panel": [
    "Surge 运行状态面板",
    "vfelix7"
-  ],
-  "fries-dns": [
-   "🍟 Fries: 🌐 DNS (定制)",
-   "VirgilClyne (upstream), adapted"
-  ],
-  "fries-general": [
-   "🍟 Fries: 🌐 General (Apple 分流)",
-   "VirgilClyne (upstream), adapted"
-  ],
-  "claude-cookiecleaner": [
-   "Claude Login Reset",
-   "Codex"
-  ],
-  "module-36": [
-   "虎扑去广告·纯净版",
-   "LHC"
   ],
   "bilibili-11": [
    "哔哩哔哩增强 (28c47d9)",
@@ -83,10 +279,6 @@
    "Local Device Loopback",
    "mickeu"
   ],
-  "vps-traffic": [
-   "VPS流量监控",
-   "Servant9527"
-  ],
   "xiaocanpure": [
    "Hey小蚕霸王餐！",
    "Hey-sayiwanna"
@@ -98,10 +290,6 @@
   "pdd-checkin-points": [
    "拼多多打卡积分",
    "zhiaon"
-  ],
-  "pdddk": [
-   "拼多多打卡 · 可配置版",
-   "TG@ZenMoFiShi / Patato-H"
   ],
   "laoniangjiu": [
    "老娘舅签到 · 可配置版",
@@ -139,18 +327,6 @@
    "𝓦𝓖𝓛𝓸𝓸𝓹𝓫𝓪𝓬𝓴",
    "Hellow2026"
   ],
-  "iringo-locationservice": [
-   " iRingo: 📍 LocationService.sgmodule",
-   "VirgilClyne"
-  ],
-  "iringo-news-2": [
-   " iRingo: 📰 News.sgmodule",
-   "VirgilClyne"
-  ],
-  "task-3": [
-   "自己收藏脚本",
-   "WenJunDuan"
-  ],
   "mihoyobbs-remove-ads": [
    "米游社去广告",
    "Servant9527"
@@ -159,20 +335,8 @@
    "中国移动云盘去广告",
    "Servant9527"
   ],
-  "script-hub-surge-2": [
-   "Script-Hub",
-   "Servant9527"
-  ],
-  "skip-proxy-lists-2": [
-   "跳过代理列表",
-   "Servant9527"
-  ],
   "smzdm-remove-ads": [
    "什么值得买去广告",
-   "Servant9527"
-  ],
-  "tieba-6": [
-   "百度贴吧去广告",
    "Servant9527"
   ],
   "module-37": [
@@ -207,14 +371,6 @@
    "马克水印相机去广告",
    "Servant9527"
   ],
-  "blockads-2": [
-   "广告拦截&净化合集",
-   "奶思"
-  ],
-  "boxjs-rewrite-surge": [
-   "BoxJs",
-   "Servant9527"
-  ],
   "dev-loopback": [
    "Local Device Loopback",
    "bb"
@@ -227,24 +383,12 @@
    "爱奇艺去广告",
    "Servant9527"
   ],
-  "zhihu-remove-ads": [
-   "知乎去广告",
-   "Servant9527"
-  ],
   "zhuanzhuan-remove-ads": [
    "转转去广告",
    "Servant9527"
   ],
-  "zongheng-remove-ads": [
-   "纵横小说去广告",
-   "Servant9527"
-  ],
   "zuiyou-remove-ads": [
    "最右去广告",
-   "Servant9527"
-  ],
-  "adultraplus": [
-   "[底部]APP启动页去广告ultra+",
    "Servant9527"
   ],
   "yueyou-remove-ads": [
@@ -273,10 +417,6 @@
   ],
   "youtubesubtitlestranslation": [
    "YouTube双语翻译",
-   "Servant9527"
-  ],
-  "youtube-remove-ads": [
-   "YouTube去广告",
    "Servant9527"
   ],
   "youdaodict-remove-ads": [
@@ -315,14 +455,6 @@
    "一甜相机去广告",
    "Servant9527"
   ],
-  "youku-video-remove-ads": [
-   "优酷视频去广告",
-   "Servant9527"
-  ],
-  "youtube-enhance-3": [
-   "YouTube（music）增强",
-   "Servant9527"
-  ],
   "xiaocan-remove-ads": [
    "小蚕霸王餐去广告",
    "Servant9527"
@@ -351,16 +483,8 @@
    "微博去广告",
    "Servant9527"
   ],
-  "weidian-remove-ads": [
-   "微店去广告",
-   "Servant9527"
-  ],
   "weimai-remove-ads": [
    "微脉圈去广告",
-   "Servant9527"
-  ],
-  "weixin": [
-   "微信合集",
    "Servant9527"
   ],
   "wutacamera-remove-ads": [
@@ -443,24 +567,12 @@
    "知识星球去水印",
    "Servant9527"
   ],
-  "vvebo-repair-2": [
-   "VVebo时间线修复",
-   "Servant9527"
-  ],
-  "testflightdownload-2": [
-   "TestFlight直连",
-   "Servant9527"
-  ],
   "testflightregionunlock": [
    "TestFlight地区解锁",
    "Servant9527"
   ],
   "tianqitong-remove-ads": [
    "天气通去广告",
-   "Servant9527"
-  ],
-  "tieba-remove-ads": [
-   "百度贴吧去广告",
    "Servant9527"
   ],
   "timecard-3": [
@@ -523,10 +635,6 @@
    "腾讯文档去广告",
    "Servant9527"
   ],
-  "talkatone-2": [
-   "Talkatone分流及去广告",
-   "Servant9527"
-  ],
   "snowball-remove-ads": [
    "雪球去广告",
    "Servant9527"
@@ -541,10 +649,6 @@
   ],
   "soul-remove-ads": [
    "Soul去广告",
-   "Servant9527"
-  ],
-  "spotify-ios15": [
-   "Spotify会员解锁(>=iOS15)",
    "Servant9527"
   ],
   "spotify-lyrics-translation": [
@@ -565,10 +669,6 @@
   ],
   "shuqicenterreader-remove-ads": [
    "书旗小说去广告",
-   "Servant9527"
-  ],
-  "sinastock-remove-ads": [
-   "新浪财经去广告",
    "Servant9527"
   ],
   "skyworthdigitalpicamera-remove-ads": [
@@ -667,14 +767,6 @@
    "快捷搜索",
    "Servant9527"
   ],
-  "prevent-dns-leaks": [
-   "DNS防泄露",
-   "Servant9527"
-  ],
-  "pupumall-remove-ads": [
-   "朴朴超市去广告",
-   "Servant9527"
-  ],
   "qqksong-remove-ads": [
    "全民K歌去广告",
    "Servant9527"
@@ -715,20 +807,8 @@
    "皮皮虾去广告",
    "Servant9527"
   ],
-  "pinduoduo-remove-ads": [
-   "拼多多去广告",
-   "Servant9527"
-  ],
   "pinterest-remove-ads": [
    "Pinterest去广告",
-   "Servant9527"
-  ],
-  "neteasecloudmusic-remove-ads": [
-   "网易云音乐去广告",
-   "Servant9527"
-  ],
-  "neteasenews-remove-ads": [
-   "网易新闻去广告",
    "Servant9527"
   ],
   "nodelinkcheck": [
@@ -815,10 +895,6 @@
    "瑞幸咖啡去广告",
    "Servant9527"
   ],
-  "mkz-remove-ads": [
-   "漫客栈去广告",
-   "Servant9527"
-  ],
   "mafengwo-remove-ads": [
    "马蜂窝去广告",
    "Servant9527"
@@ -829,10 +905,6 @@
   ],
   "mailmaster-remove-ads": [
    "网易邮箱大师去广告",
-   "Servant9527"
-  ],
-  "mangotv-remove-ads": [
-   "芒果TV去广告",
    "Servant9527"
   ],
   "kurobbs-remove-ads": [
@@ -879,10 +951,6 @@
    "快对去广告",
    "Servant9527"
   ],
-  "kuaikancomic-remove-ads": [
-   "快看漫画去广告",
-   "Servant9527"
-  ],
   "kuaishou-remove-ads": [
    "快手去广告",
    "Servant9527"
@@ -903,20 +971,12 @@
    "KOOK去广告",
    "Servant9527"
   ],
-  "kebidadushu-remove-ads": [
-   "帆书去广告",
-   "Servant9527"
-  ],
   "keep-remove-ads": [
    "Keep去广告",
    "Servant9527"
   ],
   "ipatool-3": [
    "IPA工具箱助手",
-   "Servant9527"
-  ],
-  "ithome-remove-ads": [
-   "IT之家去广告",
    "Servant9527"
   ],
   "jdwaimai-remove-ads": [
@@ -979,16 +1039,8 @@
    "Google搜索重定向",
    "Servant9527"
   ],
-  "guiderank-remove-ads": [
-   "盖得排行去广告",
-   "Servant9527"
-  ],
   "hkdouyin-remove-ads": [
    "香港抖音去广告",
-   "Servant9527"
-  ],
-  "hupu-remove-ads": [
-   "虎扑去广告",
    "Servant9527"
   ],
   "fc-box-remove-ads": [
@@ -1087,10 +1139,6 @@
    "大姨妈月经期助手去广告",
    "Servant9527"
   ],
-  "dewu-remove-ads": [
-   "得物去广告",
-   "Servant9527"
-  ],
   "didi-remove-ads": [
    "滴滴去广告",
    "Servant9527"
@@ -1139,16 +1187,8 @@
    "触站去广告",
    "Servant9527"
   ],
-  "colorfulclouds-remove-ads": [
-   "彩云天气去广告",
-   "Servant9527"
-  ],
   "boohee-remove-ads": [
    "薄荷健康去广告",
-   "Servant9527"
-  ],
-  "boxjs-4": [
-   "BoxJs",
    "Servant9527"
   ],
   "cclive-remove-ads": [
@@ -1163,20 +1203,8 @@
    "菜鸟去广告",
    "Servant9527"
   ],
-  "caixinmedia-remove-ads": [
-   "财新去广告",
-   "Servant9527"
-  ],
   "catearfm-remove-ads": [
    "猫耳FM去广告",
-   "Servant9527"
-  ],
-  "bilicomic-remove-ads": [
-   "哔哩哔哩漫画去广告",
-   "Servant9527"
-  ],
-  "bilibili-10": [
-   "哔哩哔哩合集",
    "Servant9527"
   ],
   "bitqiupan-remove-ads": [
@@ -1193,10 +1221,6 @@
   ],
   "bodianmusic-remove-ads": [
    "波点音乐去广告",
-   "Servant9527"
-  ],
-  "baidunetdisk-remove-ads": [
-   "百度网盘去广告",
    "Servant9527"
   ],
   "baiduphoto-remove-ads": [
@@ -1229,10 +1253,6 @@
   ],
   "appleweatherenhancer": [
    "Apple天气增强",
-   "Servant9527"
-  ],
-  "autohome-remove-ads": [
-   "汽车之家去广告",
    "Servant9527"
   ],
   "auto-join-tf": [
@@ -1269,10 +1289,6 @@
   ],
   "alcidaevideo-remove-ads": [
    "海雀去广告",
-   "Servant9527"
-  ],
-  "aliyundrive-remove-ads": [
-   "阿里云盘去广告",
    "Servant9527"
   ],
   "12306-remove-ads": [
@@ -1391,10 +1407,6 @@
    "Paperclip · 中国联通签到",
    "MaYIHEI；三七/三仔维护 Surge 模块"
   ],
-  "unicom-checkin": [
-   "中国联通首页签到",
-   "sanqi37777"
-  ],
   "nodeseek-2": [
    "Paperclip · NodeSeek签到",
    "MaYIHEI；三七/三仔维护 Surge 模块"
@@ -1411,16 +1423,8 @@
    "夸克网盘每日签到",
    "Muse (移植自 LDP924/auto-checkin)"
   ],
-  "sanqi-adblock": [
-   "三七去广告",
-   "阿紫"
-  ],
   "fengniao-checkin": [
    "蜂鸟众包自动签到（正式版）",
-   "sanqi37777"
-  ],
-  "fengniao-mall-rush": [
-   "蜂鸟商城话费红包自动抢购",
    "sanqi37777"
   ],
   "lhtj": [
@@ -1455,17 +1459,9 @@
    "🐻 IQOO社区【签到】",
    "sanqi37777"
   ],
-  "iqoo-2": [
-   "🐻 IQOO社区【兑换】",
-   "sanqi37777"
-  ],
   "panvod": [
    "网盘追剧 & 玩偶资源站直连",
    "eulac-dev"
-  ],
-  "rokid": [
-   "Rokid每日任务",
-   "sanqi37777"
   ],
   "sub-store-2": [
    "Sub-Store",
@@ -1557,10 +1553,6 @@
   ],
   "appledirect": [
    "Hey苹果直连！",
-   "Hey-sayiwanna"
-  ],
-  "applenewsbilingual": [
-   "Hey News！",
    "Hey-sayiwanna"
   ],
   "po0-firewall-offset": [
@@ -4563,10 +4555,6 @@
    "猫眼票房与影讯",
    "Minis"
   ],
-  "routing-rules": [
-   "Traffic Routing Rules",
-   "Siriusrry"
-  ],
   "sub-sync": [
    "Sub-Sync 订阅同步",
    "Rabbit-Spec"
@@ -5733,10 +5721,6 @@
   ],
   "dualsubs": [
    "🍿️ DualSubs: 🎦 Streaming Media",
-   "VirgilClyne"
-  ],
-  "dualsubs-universal-mitm": [
-   "🍿️ DualSubs: 🎦 Universal 🔓",
    "VirgilClyne"
   ],
   "dualsubs-mitm": [
@@ -7490,6 +7474,25 @@
  },
  "problems": [
   {
+   "slug": "applenewsbilingual",
+   "name": "Hey News！",
+   "author": "Hey-sayiwanna",
+   "source": "https://son.zhiaon.top/m/applenewsbilingual.sgmodule",
+   "original_errors": [
+    "PARAM_DOUBLE_BRACE"
+   ],
+   "changes": [
+    "{{繁体中文}} -> {{{繁体中文}}}",
+    "{{翻译引擎}} -> {{{翻译引擎}}}",
+    "{{翻译出口策略}} -> {{{翻译出口策略}}}",
+    "{{译文样式}} -> {{{译文样式}}}"
+   ],
+   "status": "FIXED",
+   "errors": [],
+   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/applenewsbilingual.fixed.sgmodule",
+   "path": "fixed/auto/applenewsbilingual.fixed.sgmodule"
+  },
+  {
    "slug": "blockads-2",
    "name": "广告拦截&净化合集",
    "author": "奶思",
@@ -7530,25 +7533,6 @@
    ],
    "install_url": "",
    "path": "fixed/auto/needs-manual/module-34.sgmodule"
-  },
-  {
-   "slug": "applenewsbilingual",
-   "name": "Hey News！",
-   "author": "Hey-sayiwanna",
-   "source": "https://son.zhiaon.top/m/applenewsbilingual.sgmodule",
-   "original_errors": [
-    "PARAM_DOUBLE_BRACE"
-   ],
-   "changes": [
-    "{{繁体中文}} -> {{{繁体中文}}}",
-    "{{翻译引擎}} -> {{{翻译引擎}}}",
-    "{{翻译出口策略}} -> {{{翻译出口策略}}}",
-    "{{译文样式}} -> {{{译文样式}}}"
-   ],
-   "status": "FIXED",
-   "errors": [],
-   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/applenewsbilingual.fixed.sgmodule",
-   "path": "fixed/auto/applenewsbilingual.fixed.sgmodule"
   },
   {
    "slug": "neteasecloudmusic",
