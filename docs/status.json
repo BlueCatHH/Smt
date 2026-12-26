@@ -1,8 +1,220 @@
 {
- "checked_at": "2026-12-24 15:50",
- "total": 1867,
- "ok": 1834,
+ "checked_at": "2026-12-26 15:32",
+ "total": 1869,
+ "ok": 1833,
  "modules": {
+  "xiaocanpure": [
+   "Hey小蚕霸王餐！",
+   "Hey-sayiwanna"
+  ],
+  "xianyupure": [
+   "Hey闲鱼！",
+   "Hey-sayiwanna"
+  ],
+  "amappure": [
+   "Hey高德地图！",
+   "Hey-sayiwanna"
+  ],
+  "twitter-3": [
+   "Twitter最高畫質",
+   "综合优化版 v1.0"
+  ],
+  "xiaohongshu-adblock": [
+   "小红书去广告",
+   "zhiaon"
+  ],
+  "youtube-adblock": [
+   "YouTube 去广告",
+   "zhiaon"
+  ],
+  "xiaoheihe-checkin": [
+   "小黑盒签到",
+   "zhiaon"
+  ],
+  "wetalk-auto": [
+   "WeTalk 自动助手",
+   "zhiaon"
+  ],
+  "trakt-zh-redirect": [
+   "Trakt 中文与播放器跳转",
+   "zhiaon"
+  ],
+  "tf-monitor": [
+   "TestFlight 多链接名额监控",
+   "zhiaon"
+  ],
+  "taobao": [
+   "淘宝去广告",
+   "zhiaon"
+  ],
+  "spotify-enhance": [
+   "Spotify 增强",
+   "zhiaon"
+  ],
+  "pingme-auto": [
+   "PingMe 自动助手",
+   "zhiaon"
+  ],
+  "network-info-2": [
+   "网络信息 𝕏",
+   "zhiaon"
+  ],
+  "pako-adblock": [
+   "PAKO 自用去广告",
+   "zhiaon"
+  ],
+  "maoyan-2": [
+   "猫眼票房与影讯",
+   "zhiaon"
+  ],
+  "ikuuu": [
+   "iKuuu 每日签到",
+   "zhiaon"
+  ],
+  "heiliao-adblock": [
+   "黑料不打烊净化",
+   "zhiaon"
+  ],
+  "github-429-zh-hant": [
+   "GitHub 429 繁中修复",
+   "zhiaon"
+  ],
+  "earthquake-alert": [
+   "地震速报（中国地震台网）",
+   "zhiaon"
+  ],
+  "coolapk-3": [
+   "酷安去广告",
+   "zhiaon"
+  ],
+  "cf-ip-optimizer": [
+   "CF IP 优选工具",
+   "zhiaon"
+  ],
+  "caiyun-weather": [
+   "彩云天气VIP解锁",
+   "zhiaon"
+  ],
+  "baidu-tieba-checkin": [
+   "百度贴吧签到",
+   "zhiaon"
+  ],
+  "apple-push-proxy": [
+   "Apple 推送代理",
+   "zhiaon"
+  ],
+  "adguard-safari-unlock": [
+   "AdGuard Safari 扩展解锁",
+   "zhiaon"
+  ],
+  "domaincollector": [
+   "Surge域名规则采集器",
+   "zhiaon"
+  ],
+  "huya-splash-adblock": [
+   "虎牙开屏广告屏蔽",
+   "Muse"
+  ],
+  "module-40": [
+   "自用去广告合集",
+   "#!category=去广告"
+  ],
+  "surge-runtime": [
+   "Surge 运行监控",
+   "zhiaon"
+  ],
+  "streaming": [
+   "流媒体解锁",
+   "zhiaon"
+  ],
+  "salary-widget": [
+   "今日入账",
+   "zhiaon"
+  ],
+  "rss-reader": [
+   "RSS订阅",
+   "zhiaon"
+  ],
+  "qimao": [
+   "七猫小说去广告",
+   "zhiaon"
+  ],
+  "release-radar": [
+   "版本更新雷达",
+   "zhiaon"
+  ],
+  "pinduoduo-2": [
+   "拼多多去广告",
+   "zhiaon"
+  ],
+  "memory-traffic": [
+   "内存流量Tailscale实时监控",
+   "zhiaon"
+  ],
+  "jichang": [
+   "机场流量",
+   "zhiaon"
+  ],
+  "ippurity": [
+   "IP纯净度",
+   "zhiaon"
+  ],
+  "ipinfo": [
+   "网络IP信息",
+   "zhiaon"
+  ],
+  "hongguo": [
+   "红果短剧去广告",
+   "zhiaon"
+  ],
+  "going-out-weather": [
+   "出门天气卡",
+   "zhiaon"
+  ],
+  "fanqie": [
+   "番茄小说去广告",
+   "zhiaon"
+  ],
+  "exchange-rates": [
+   "汇率显示面板",
+   "zhiaon"
+  ],
+  "dual-ip": [
+   "双出口 IP 面板",
+   "zhiaon"
+  ],
+  "episode-watch": [
+   "追更提醒",
+   "zhiaon"
+  ],
+  "dnsrefresh": [
+   "DNS 清理缓存",
+   "zhiaon"
+  ],
+  "appstore-price-alert": [
+   "App Store降价提醒",
+   "zhiaon"
+  ],
+  "api-balance-overview": [
+   "API余额总览",
+   "zhiaon"
+  ],
+  "ipinfo-panel": [
+   "网络IP信息",
+   "许舟"
+  ],
+  "dns-split-cn": [
+   "国内外DNS分流",
+   "zhiaon"
+  ],
+  "module-33": [
+   "百度贴吧去广告",
+   "Kefat"
+  ],
+  "nodeseek-checkin": [
+   "NodeSeek签到",
+   "zhiaon"
+  ],
   "applenewsbilingual": [
    "Hey News！",
    "Hey-sayiwanna"
@@ -102,14 +314,6 @@
   "module-36": [
    "虎扑去广告·纯净版",
    "LHC"
-  ],
-  "module-21": [
-   "懂球帝去广告",
-   "#!category=去广告"
-  ],
-  "module-39": [
-   "自用去开屏广告",
-   "#!category=去广告"
   ],
   "dualsubs-universal-mitm": [
    "🍿️ DualSubs: 🎦 Universal 🔓",
@@ -223,10 +427,6 @@
    "𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 · 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 · 𝒲𝒢",
    "Hellow2026"
   ],
-  "module-33": [
-   "百度贴吧去广告",
-   "Kefat"
-  ],
   "surge-wgloopback": [
    "𝒲𝒾𝓇𝑒𝒢𝓊𝒶𝓇𝒹 𝐿𝑜𝑜𝓅𝒷𝒶𝒸𝓀",
    "Hellow2026"
@@ -279,10 +479,6 @@
    "Local Device Loopback",
    "mickeu"
   ],
-  "xiaocanpure": [
-   "Hey小蚕霸王餐！",
-   "Hey-sayiwanna"
-  ],
   "module-38": [
    "拼多多打卡（自动获取 CK）",
    "TG@ZenMoFiShi（QX 原版）/ mickeu（Surge 移植）"
@@ -310,14 +506,6 @@
   "guoquan": [
    "锅圈食汇签到 · 可配置版",
    "Patato-H"
-  ],
-  "nodeseek-checkin": [
-   "NodeSeek签到",
-   "zhiaon"
-  ],
-  "xianyupure": [
-   "Hey闲鱼！",
-   "Hey-sayiwanna"
   ],
   "taobaoglobal": [
    "Hey淘宝Global！",
@@ -1547,10 +1735,6 @@
    "Telegram优化Pro v2",
    "ConsHorGod"
   ],
-  "twitter-3": [
-   "Twitter最高畫質",
-   "综合优化版 v1.0"
-  ],
   "appledirect": [
    "Hey苹果直连！",
    "Hey-sayiwanna"
@@ -1581,10 +1765,6 @@
   ],
   "weibopure": [
    "Hey微博！",
-   "Hey-sayiwanna"
-  ],
-  "amappure": [
-   "Hey高德地图！",
    "Hey-sayiwanna"
   ],
   "zhangshangjingcai": [
@@ -4547,189 +4727,17 @@
    "本模块已经迁移至 SurgePro.sgmodule",
    "@hututu0"
   ],
-  "memory-traffic": [
-   "内存流量Tailscale实时监控",
-   "许舟"
-  ],
-  "maoyan-2": [
-   "猫眼票房与影讯",
-   "Minis"
-  ],
   "sub-sync": [
    "Sub-Sync 订阅同步",
    "Rabbit-Spec"
-  ],
-  "baidu-tieba-checkin": [
-   "百度贴吧签到",
-   "Minis"
   ],
   "adblock4limbo": [
    "毒奶特供(2026年12月01日更新)",
    "elnfnoosm"
   ],
-  "fanqie": [
-   "番茄小说去广告",
-   "许舟"
-  ],
   "ip-quality": [
    "IP纯净度，AI流媒体解锁",
    "mickeu"
-  ],
-  "youtube-adblock": [
-   "YouTube 去广告",
-   "devchristian1337 (Minis 转换)"
-  ],
-  "trakt-zh-redirect": [
-   "Trakt 中文与播放器跳转",
-   "6otho (Minis 转换)"
-  ],
-  "wetalk-auto": [
-   "WeTalk 自动助手",
-   "6otho (Minis 转换)"
-  ],
-  "xiaoheihe-checkin": [
-   "小黑盒签到",
-   "6otho (Minis 转换)"
-  ],
-  "xiaohongshu-adblock": [
-   "小红书去广告",
-   "未注明 (Minis 转换)"
-  ],
-  "heiliao-adblock": [
-   "黑料不打烊净化",
-   "怎么肥事 (Minis 转换)"
-  ],
-  "network-info-2": [
-   "网络信息 𝕏",
-   "6otho / xream (Minis 转换)"
-  ],
-  "pako-adblock": [
-   "PAKO 自用去广告",
-   "未提供（Minis 转换）"
-  ],
-  "spotify-enhance": [
-   "Spotify 增强",
-   "6otho, app2smile, 001ProMax (Minis 转换)"
-  ],
-  "adguard-safari-unlock": [
-   "AdGuard Safari 扩展解锁",
-   "chxm1023 (Minis 转换)"
-  ],
-  "apple-push-proxy": [
-   "Apple 推送代理",
-   "未提供（Minis 转换）"
-  ],
-  "github-429-zh-hant": [
-   "GitHub 429 繁中修复",
-   "6otho（Minis 转换）"
-  ],
-  "caiyun-weather": [
-   "彩云天气VIP解锁",
-   "Minis (移植自 6otho/Loon_tool + chxm1023/Rewrite)"
-  ],
-  "pingme-auto": [
-   "PingMe 自动助手",
-   "6otho"
-  ],
-  "streaming": [
-   "流媒体解锁",
-   "许舟"
-  ],
-  "surge-runtime": [
-   "Surge 运行监控",
-   "许舟"
-  ],
-  "taobao": [
-   "淘宝去广告",
-   "Minis"
-  ],
-  "tf-monitor": [
-   "TestFlight 多链接名额监控",
-   "zhiaon"
-  ],
-  "qimao": [
-   "七猫小说去广告",
-   "许舟"
-  ],
-  "pinduoduo-2": [
-   "拼多多去广告",
-   "许舟"
-  ],
-  "salary-widget": [
-   "今日入账",
-   "许舟"
-  ],
-  "release-radar": [
-   "版本更新雷达",
-   "许舟"
-  ],
-  "rss-reader": [
-   "RSS订阅",
-   "许舟"
-  ],
-  "ipinfo": [
-   "网络IP信息",
-   "许舟"
-  ],
-  "jichang": [
-   "机场流量",
-   "许舟"
-  ],
-  "ippurity": [
-   "IP纯净度",
-   "许舟"
-  ],
-  "ikuuu": [
-   "iKuuu 每日签到",
-   "Yjwj205 / 许舟（Surge 移植）"
-  ],
-  "hongguo": [
-   "红果短剧去广告",
-   "许舟"
-  ],
-  "going-out-weather": [
-   "出门天气卡",
-   "许舟"
-  ],
-  "exchange-rates": [
-   "汇率显示面板",
-   "许舟"
-  ],
-  "dnsrefresh": [
-   "DNS 清理缓存",
-   "许舟"
-  ],
-  "dual-ip": [
-   "双出口 IP 面板",
-   "许舟"
-  ],
-  "episode-watch": [
-   "追更提醒",
-   "许舟"
-  ],
-  "earthquake-alert": [
-   "地震速报（中国地震台网）",
-   "Minis"
-  ],
-  "appstore-price-alert": [
-   "App Store降价提醒",
-   "许舟"
-  ],
-  "cf-ip-optimizer": [
-   "CF IP 优选工具",
-   "zhiaon"
-  ],
-  "coolapk-3": [
-   "酷安去广告",
-   "zhiaon"
-  ],
-  "api-balance-overview": [
-   "API余额总览",
-   "许舟"
-  ],
-  "domaincollector": [
-   "Surge域名规则采集器",
-   "zhiaon"
   ],
   "pingme": [
    "PingMe 签到整合版",
