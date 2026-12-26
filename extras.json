@@ -7,7 +7,7 @@
     "tags": ["电商", "去广告", "已转换"],
     "desc": "杏九原版 Loon 模块转成的 Surge 版：去开屏/弹窗/信息流广告，可自定义首页频道。需保留外卖入口时，把淘宝地区设为「中国」，并在模块参数里关闭 hide_home_icon_bar、tab_hide_shangou。",
     "status": "FIXED",
-    "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/taobao-xingjiu.fixed.sgmodule",
+    "install_url": "https://raw.githubusercontent.com/PurrDuet/Smt/main/fixed/taobao-xingjiu.fixed.sgmodule",
     "source_url": "https://raw.githubusercontent.com/xingjiu29/Taobao/main/Taobao.sgmodule",
     "aliases": [
       "https://raw.githubusercontent.com/xingjiu29/Taobao/main/Taobao.sgmodule",

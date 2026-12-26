@@ -9,7 +9,7 @@
 - 同时写 fixed/auto/status.json 记录最近一次检查
 
 用法:
-    python auto_site_fix.py --out fixed/auto --base-url https://raw.githubusercontent.com/BlueCatHH/Smt/main
+    python auto_site_fix.py --out fixed/auto --base-url https://raw.githubusercontent.com/PurrDuet/Smt/main
     python auto_site_fix.py --index-file ../son_modules.json --mods-dir ../son_mods   # 离线测试
 """
 from __future__ import annotations
@@ -343,7 +343,7 @@ def main():
     ap.add_argument("--meta-file", default="cache/meta.json")
     ap.add_argument("--refresh", action="store_true")
     ap.add_argument("--out", default="fixed/auto")
-    ap.add_argument("--base-url", default="https://raw.githubusercontent.com/BlueCatHH/Smt/main")
+    ap.add_argument("--base-url", default="https://raw.githubusercontent.com/PurrDuet/Smt/main")
     ap.add_argument("--extras", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "extras.json"))
     args = ap.parse_args()
 

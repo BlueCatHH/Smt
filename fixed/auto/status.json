@@ -7489,7 +7489,7 @@
    ],
    "status": "FIXED",
    "errors": [],
-   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/applenewsbilingual.fixed.sgmodule",
+   "install_url": "https://raw.githubusercontent.com/PurrDuet/Smt/main/fixed/auto/applenewsbilingual.fixed.sgmodule",
    "path": "fixed/auto/applenewsbilingual.fixed.sgmodule"
   },
   {
@@ -7604,7 +7604,7 @@
    ],
    "status": "FIXED",
    "errors": [],
-   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/adblock4limbo.fixed.sgmodule",
+   "install_url": "https://raw.githubusercontent.com/PurrDuet/Smt/main/fixed/auto/adblock4limbo.fixed.sgmodule",
    "path": "fixed/auto/adblock4limbo.fixed.sgmodule"
   },
   {
@@ -7620,7 +7620,7 @@
    ],
    "status": "FIXED",
    "errors": [],
-   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/dns-2.fixed.sgmodule",
+   "install_url": "https://raw.githubusercontent.com/PurrDuet/Smt/main/fixed/auto/dns-2.fixed.sgmodule",
    "path": "fixed/auto/dns-2.fixed.sgmodule"
   },
   {
@@ -7636,7 +7636,7 @@
    ],
    "status": "FIXED",
    "errors": [],
-   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/dns-beta.fixed.sgmodule",
+   "install_url": "https://raw.githubusercontent.com/PurrDuet/Smt/main/fixed/auto/dns-beta.fixed.sgmodule",
    "path": "fixed/auto/dns-beta.fixed.sgmodule"
   },
   {
@@ -7671,7 +7671,7 @@
    ],
    "status": "FIXED",
    "errors": [],
-   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/local-dns-mapping.fixed.sgmodule",
+   "install_url": "https://raw.githubusercontent.com/PurrDuet/Smt/main/fixed/auto/local-dns-mapping.fixed.sgmodule",
    "path": "fixed/auto/local-dns-mapping.fixed.sgmodule"
   },
   {
@@ -7687,7 +7687,7 @@
    ],
    "status": "FIXED",
    "errors": [],
-   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/generalsettings.fixed.sgmodule",
+   "install_url": "https://raw.githubusercontent.com/PurrDuet/Smt/main/fixed/auto/generalsettings.fixed.sgmodule",
    "path": "fixed/auto/generalsettings.fixed.sgmodule"
   },
   {
@@ -7704,7 +7704,7 @@
    ],
    "status": "FIXED",
    "errors": [],
-   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/vidhub-user-agent.fixed.sgmodule",
+   "install_url": "https://raw.githubusercontent.com/PurrDuet/Smt/main/fixed/auto/vidhub-user-agent.fixed.sgmodule",
    "path": "fixed/auto/vidhub-user-agent.fixed.sgmodule"
   },
   {
@@ -7738,7 +7738,7 @@
    ],
    "status": "FIXED",
    "errors": [],
-   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/interface-info-ncompact.fixed.sgmodule",
+   "install_url": "https://raw.githubusercontent.com/PurrDuet/Smt/main/fixed/auto/interface-info-ncompact.fixed.sgmodule",
    "path": "fixed/auto/interface-info-ncompact.fixed.sgmodule"
   },
   {
@@ -7772,7 +7772,7 @@
    ],
    "status": "FIXED",
    "errors": [],
-   "install_url": "https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/interface-info-normal.fixed.sgmodule",
+   "install_url": "https://raw.githubusercontent.com/PurrDuet/Smt/main/fixed/auto/interface-info-normal.fixed.sgmodule",
    "path": "fixed/auto/interface-info-normal.fixed.sgmodule"
   }
  ]

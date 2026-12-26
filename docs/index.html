@@ -290,7 +290,7 @@ footer a{color:var(--muted)}
   </details>
 
   <footer>
-    <div>体检数据每日更新 · 链接指向 <a href="https://github.com/BlueCatHH/Smt" rel="noopener">BlueCatHH/Smt</a></div>
+    <div>体检数据每日更新 · 链接指向 <a href="https://github.com/PurrDuet/Smt" rel="noopener">PurrDuet/Smt</a></div>
     <div>只装你信任来源的模块；模块可以查看并改写 HTTPS 流量。</div>
   </footer>
 </div>
@@ -384,7 +384,7 @@ footer a{color:var(--muted)}
   }
 
   function fixedUrl(slug) {
-    return 'https://raw.githubusercontent.com/BlueCatHH/Smt/main/fixed/auto/' + encodeURIComponent(slug) + '.fixed.sgmodule';
+    return 'https://raw.githubusercontent.com/PurrDuet/Smt/main/fixed/auto/' + encodeURIComponent(slug) + '.fixed.sgmodule';
   }
 
   function surgeLink(url) {
@@ -396,7 +396,7 @@ footer a{color:var(--muted)}
   }
 
   function issueUrlFor(it) {
-    return 'https://github.com/BlueCatHH/Smt/issues/new?title=' +
+    return 'https://github.com/PurrDuet/Smt/issues/new?title=' +
       encodeURIComponent('人工处理：' + (it.name || it.slug) + ' (' + it.slug + ')') +
       '&body=' + encodeURIComponent(sourceUrl(it.slug));
   }
